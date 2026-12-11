@@ -25,57 +25,57 @@ define WordAsLetter  []
   ; # English: a|A;   # will be pronounced as a letter sequence if not in use as a word
 
 define Hyphen 
-  %- : [minus] | #  U+002D  hyphen-minus
-  %‐ : [bindestrëch] ;  # U+2010 Hyphen
+  %- : [Minuszeechen] | #  U+002D  hyphen-minus
+  %‐ : [Bindestréch] ;  # U+2010 Hyphen
 
 define Dash 
- %― : [stréch] | #  U+2015 Horizontal Bar
- %– : [stréch] | #  U+2013 En Dash
- %— : [stréch] ; # U+2014 Em Dash
+ %― : [laange Stréch] | #  U+2015 Horizontal Bar
+ %– : [Gedankestréch] | #  U+2013 En Dash
+ %— : [laange Gedankestréch] ; # U+2014 Em Dash
 
 define SilentBetweenSpace 
- %_ :  ënnersträich | 
+ %_ :  Ënnerstréch | 
  Hyphen | Dash;
 
 define openQuote  
- [%" | %“ | %«] : [ufanks zitatiouns zeechen] ; 
+ [%" | %“ | %«] : [Guillemet op] ; 
 
 define SilentBeforeSpace 
- %: : [doppelpunkt] | 
- %; : [stréchpunkt] ; 
+ %: : [Doppelpunkt] | 
+ %; : [Stréchpunkt] ; 
 
  define closeQuote 
- [%" |  %” | %» | %„] : [schluss zitatiouns zeechen] ; 
+ [%" |  %” | %» | %„] : [Guillemet zou] ; 
 
 define SilentEndSentence 
-	%? : [frage zeechen] | 
-	%! : [ausrufe zeechen] | 
-  %: : [doppelpunkt] | 
-  %. : punkt | 
-  %; : [stréchpunkt] ; 
+	%? : [Fragezeechen] | 
+	%! : [Ausruffzeechen] | 
+  %: : [Doppelpunkt] | 
+  %. : Punkt | 
+  %; : [Stréchpunkt] ; 
 
 define openParen 
- %( : [klammer opmaachen] | 
- %{ : [akkolad lénks ] | 
- %[ : [eckeg klamer lénks] ; 
+ %( : [Klammer op] | 
+ %{ : [Geschwonge Klammer op] | 
+ %[ : [Eckeg Klammer op] ; 
 
 define closeParen 
- %) : [schlussklammer] | 
- %} : [Akkolad riets] | 
- %] : [eckeg klamer reies] ; 
+ %) : [Klammer zou] | 
+ %} : [Geschwonge Klammer zou] | 
+ %] : [Eckeg Klammer zou] ; 
 
 define comma %,;
 
 define pauseSymbol  openQuote | closeQuote | openParen | closeParen | comma ;
 
 define AlwaysSilent 
- [%'|%’] : apostroph ;
+ [%'|%’] : Apostroph ;
  
 define AlwaysSilentPause 
   Dash | 
-	%… : [ellips] | 
- %• : [punktzuel] | 
- %, : komma ;
+	%… : [Dräi Punkten] | 
+ %• : [Opzielungspunkt] | 
+ %, : Komma ;
   
 define SilentPunctuation 
 	AlwaysSilentPause | SilentBetweenSpace | SilentAfterSpace | SilentBeforeSpace | SilentEndSentence | openParen | closeParen | openQuote | closeQuote | AlwaysSilent;
