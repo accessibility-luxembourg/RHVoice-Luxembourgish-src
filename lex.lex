@@ -272,9 +272,9 @@ abberdéngegen	a1 b er0 d e0 ng ax0 zz ax0 n
 Abberzuel	a1 b er0 ts ue0 l
 abdiquéieren	a0 b d i0 k ei1 ax0 r ax0 n
 abdiquéiere	a0 b d i0 k ei1 ax0 r ax0
-abdiquéier	a0 b d i0 k ei1 ax0
-abdiquéiers	a0 b d i0 k ei1 ax0 s
-abdiquéiert	a0 b d i0 k ei1 ax0 t
+abdiquéier	a0 b d i0 k ei1 er0
+abdiquéiers	a0 b d i0 k ei1 er0 s
+abdiquéiert	a0 b d i0 k ei1 er0 t
 abee	a0 b ee1
 abeezen	a1 b ee0 ts ax0 n
 abeeze	a1 b ee0 ts ax0
@@ -401,7 +401,6 @@ ablennen	a1 b l ae0 n ax0 n
 ablenne	a1 b l ae0 n ax0
 ageblennt	a1 g ax0 b l ax0 n t
 blenn	b l ae1 n
-blennen	b l ax1 n ax0 n
 blenns	b l ae1 n s
 blennt	b l ae1 n t
 Abo	a1 b oo0
@@ -455,7 +454,6 @@ abrennen	a1 b r ae0 n ax0 n
 abrenne	a1 b r ae0 n ax0
 agebrannt	a1 g ax0 b r a0 n t
 brenn	b r ae1 n
-brennen	b r ax1 n ax0 n
 brenns	b r ae1 n s
 brennt	b r ae1 n t
 abriechen	a1 b r ie0 ch ax0 n
@@ -568,7 +566,7 @@ buddels	b u1 d ax0 l s
 buddelt	b u1 d ax0 l t
 Abus	a0 b yy1
 Abuse	a0 b yy1 ax0
-Abusen	a0 b uu1 ax0 n
+Abusen	a0 b yy1 ax0 n
 abuséieren	a0 b y0 z ei1 ax0 r ax0 n
 abuséiere	a0 b y0 z ei1 ax0 r ax0
 abuséier	a0 b y0 z ei1 er0
@@ -616,7 +614,7 @@ Accès	a1 k s aae0
 accessibel	a0 k s ae0 s ii1 b ax0 l
 Accessoire	a0 k s ae0 s w aa1 r
 Accessoirë	a0 k s ae0 s w aa1 r
-Accessoiren	a0 k s ae0 s w aa1 r n
+Accessoiren	a0 k s ae0 s w aa1 r ax0 n
 Accident	a0 k s i0 d ae1 n t
 Accidenter	a0 k s i0 d ae1 n t er0
 accidentéiert	a0 k s i0 d ae0 n t ei1 er0 t
@@ -631,9 +629,9 @@ acclaméiers	a0 k l a0 m ei1 er0 s
 acclaméiert	a0 k l a0 m ei1 er0 t
 accompagnéieren	a0 k on0 m p a0 nh ei1 ax0 r ax0 n
 accompagnéiere	a0 k on0 m p a0 nh ei1 ax0 r ax0
-accompagnéier	a0 k on0 m p a0 nh ei1 ax0
-accompagnéiers	a0 k on0 m p a0 nh ei1 ax0 s
-accompagnéiert	a0 k on0 m p a0 nh ei1 ax0 t
+accompagnéier	a0 k on0 m p a0 nh ei1 er0
+accompagnéiers	a0 k on0 m p a0 nh ei1 er0 s
+accompagnéiert	a0 k on0 m p a0 nh ei1 er0 t
 Accord	a0 k oo1 r
 Accorden	a0 k oo1 r ax0 n
 Accorde	a0 k oo1 r ax0
@@ -653,8 +651,8 @@ Account	ax0 k au1 n t
 Accounten	ax0 k au1 n t ax0 n
 Accounte	ax0 k au1 n t ax0
 Accueil	a0 k ooe1 j
-Accueilen	a0 k ii1 j ax0 n
-Accueile	a0 k ii1 j ax0
+Accueilen	a0 k ooe1 j ax0 n
+Accueile	a0 k ooe1 j ax0
 Accumulatioun	a0 k y0 m y0 l a0 s j o1 w n
 Accumulatiounen	a0 k y0 m y0 l a0 s j o1 w n ax0 n
 Accumulatioune	a0 k y0 m y0 l a0 s j o1 w n ax0
@@ -691,7 +689,7 @@ achtzegmol	a0 xh ts ax0 ch m oo1 l
 achtzegst	a1 xh ts ax0 ch s t
 achtzegste	a1 xh ts ax0 ch s t ax0
 Acompte	a1 k on0 t
-Acompten	a1 k on0 t n
+Acompten	a1 k on0 t ax0 n
 Acomptë	a1 k on0 t
 Acquis	a0 k ii1
 Acquise	a0 k ii1 ax0
@@ -717,12 +715,12 @@ Acteure	a1 k t ooe0 r ax0
 Acteuren	a1 k t ooe0 r ax0 n
 Actinium	a0 k t ii1 n j u0 m
 Actinoid	a0 k t i0 n o0 ii1 t
-Actinoide	a1 k t i0 n o0 d ax0
+Actinoide	a1 k t i0 n o0 ii1 d ax0
 Actinoiden	a0 k t i0 n o0 ii1 d ax0 n
 Actionfilm	ae1 k t sh ax0 n f i0 l m
-Actionfilmer	ae1 k sh ax0 n f i0 l m er0
+Actionfilmer	ae1 k t sh ax0 n f i0 l m er0
 Actionnaire	a0 k s j o0 n aae1 r
-Actionnairen	a0 k s j o0 n aae1 r n
+Actionnairen	a0 k s j o0 n aae1 r ax0 n
 Actionnairë	a0 k s j o0 n aae1 r
 Actionnairesversammlung	a0 k s j o0 n aer1 s f er0 z a0 m l u0 ng
 Actionnairesversammlungen	a0 k s j o0 n aer1 s f er0 z a0 m l u0 ng ax0 n
@@ -800,7 +798,7 @@ Administratioun	a0 t m i0 n i0 s t r a0 s j o1 w n
 administrativ	a0 t m i0 n i0 s t r a0 t ii1 f
 administrativen	a0 t m i0 n i0 s t r a0 t ii1 v ax0 n
 Administratrice	a0 t m i0 n i0 s t r a0 t r i1 s
-Administratricen	a0 t m i0 n i0 s t r a0 t r i1 s n
+Administratricen	a0 t m i0 n i0 s t r a0 t r i1 s ax0 n
 Administratricë	a0 t m i0 n i0 s t r a0 t r i1 s
 administréieren	a0 t m i0 n i0 s t r ei1 ax0 r ax0 n
 administréiere	a0 t m i0 n i0 s t r ei1 ax0 r ax0
@@ -906,7 +904,6 @@ Aerobic	aae0 r o1 b i0 k
 Aerosol	aa0 e0 r oo0 s o1 l
 Aerosolle	aa0 e0 r oo0 s o1 l ax0
 Aerosollen	aa0 e0 r oo0 s o1 l ax0 n
-Aerosol	aae0 r o0 z oo1 l
 Aerosolen	aae0 r o0 z oo1 l ax0 n
 Aerosole	aae0 r o0 z oo1 l ax0
 äert	aer1 t
@@ -943,7 +940,7 @@ afannen	a1 f a0 n ax0 n
 afanne	a1 f a0 n ax0
 afonnt	a1 f o0 n t
 fann	f a1 n
-fanne	f a1 n ax0
+fanne	f ae1 n ax0
 fannen	f a1 n ax0 n
 fannt	f a1 n t
 fënns	f ax1 n s
@@ -983,7 +980,7 @@ fett	f ae1 t
 fetten	f ax1 t ax0 n
 fetts	f ae1 t s
 Affaire	a0 f aae1 r
-Affairen	a0 f aae1 r n
+Affairen	a0 f aae1 r ax0 n
 Affairë	a0 f aae1 r
 Affär	a0 f aae1 r
 Affären	a0 f aae1 r ax0 n
@@ -1023,10 +1020,10 @@ geaffert	g ax0 a1 f er0 t
 Afferstack	a1 f er0 sh t a0 k
 Afferstäck	a1 f er0 sh t ae0 k
 Affichage	a0 f i0 sh aa1 sh
-Affichagen	a0 f i0 sh aa1 sh n
+Affichagen	a0 f i0 sh aa1 zh ax0 n
 Affichagë	a0 f i0 sh aa1 sh
 Affiche	a0 f i1 sh
-Affichen	a0 f i1 sh n
+Affichen	a0 f i1 sh ax0 n
 Affichë	a0 f i1 sh
 affichéieren	a0 f i0 sh ei1 ax0 r ax0 n
 affichéiere	a0 f i0 sh ei1 ax0 r ax0
@@ -1121,7 +1118,7 @@ After	a1 f t er0
 Afteren	a1 f t ax0 r ax0 n
 Aftere	a1 f t ax0 r ax0
 Aftershave	aa1 f t er0 sh ei0 f
-Aftershaven	aa1 f t er0 sh ei0 f n
+Aftershaven	aa1 f t er0 sh ei0 v ax0 n
 Aftershavë	aa1 f t er0 sh a0 f
 afuerderen	a1 f uer0 d ax0 r ax0 n
 afuerdere	a1 f uer0 d ax0 r ax0
@@ -1133,10 +1130,8 @@ fuerdert	f uer1 d er0 t
 afügen	a1 f yy0 zz ax0 n
 afüge	a1 f yy0 zz ax0
 agefüügt	a1 g ax0 f yy0 zz t
-füg	f y1 ch
-fügen	f y1 zz ax0 n
-füügs	f yy1 zz s
-füügt	f yy1 zz t
+füügs	f yy1 ch s
+füügt	f yy1 ch t
 Agang	a1 g a0 ng
 Agäng	a1 g ae0 ng
 Agank	a1 g a0 ng k
@@ -1258,7 +1253,7 @@ agraféier	a0 g r a0 f ei1 er0
 agraféiers	a0 g r a0 f ei1 er0 s
 agraféiert	a0 g r a0 f ei1 er0 t
 Agrafeuse	a0 g r aa0 f yy1 s
-Agrafeusen	a0 g r aa0 f yy1 s n
+Agrafeusen	a0 g r aa0 f yy1 z ax0 n
 Agrafeusë	a0 g r aa0 f yy1 s
 Agraff	a0 g r a1 f
 Agraffen	a0 g r a1 f ax0 n
@@ -1406,8 +1401,8 @@ Aisancë	aae0 z an1 s
 Äiszappe	aei1 s ts a0 p ax0
 Äiszappen	aei1 s ts a0 p ax0 n
 Ajoute	a0 zh u1 t
-Ajoutten	a0 zh u1 t n
-Ajoutte	a0 zh u1 t
+Ajoutten	a0 zh u1 t ax0 n
+Ajoutte	a0 zh u1 t ax0
 ajustéieren	a0 zh y0 s t ei1 ax0 r ax0 n
 ajustéiere	a0 zh y0 s t ei1 ax0 r ax0
 ajustéier	a0 zh y0 s t ei1 er0
@@ -1429,7 +1424,7 @@ Akadeemikerinnen	a0 k a0 d ee1 m i0 k ax0 r i0 n ax0 n
 Akadeemikerinne	a0 k a0 d ee1 m i0 k ax0 r i0 n ax0
 akademesch	a0 k a0 d ee1 m ax0 sh
 Akademie	a0 k a0 d e0 m ii1
-Akademien	a0 k a0 d e0 m ii1 n
+Akademien	a0 k a0 d e0 m ii1 ax0 n
 Akademië	a0 k a0 d e0 m ii1 ax1
 Akademiker	a0 k a0 d ee1 m i0 k er0
 Akademikerin	a0 k a0 d ee1 m i0 k ax0 r i0 n
@@ -1529,8 +1524,8 @@ Akkord	a0 k o1 r t
 Akkorde	a0 k o1 r d ax0
 Akkorden	a0 k o1 r d ax0 n
 Akkordeon	a0 k o1 r d e0 on0
-Akkordeonen	a0 k o1 r d e0 oo0 ax0 n
-Akkordeone	a0 k o1 r d e0 oo0 ax0
+Akkordeonen	a0 k o1 r d e0 on0 ax0 n
+Akkordeone	a0 k o1 r d e0 on0 ax0
 Akkordeonist	a0 k oo0 r d e0 o0 n i1 s t
 Akkordeonisten	a0 k oo0 r d e0 o0 n i1 s t ax0 n
 Akkordeoniste	a0 k oo0 r d e0 o0 n i1 s t ax0
@@ -1549,8 +1544,8 @@ Akkreditéierung	a0 k r e0 d i0 t ei1 ax0 r u0 ng
 Akkreditéierungen	a0 k r e0 d i0 t ei1 ax0 r u0 ng ax0 n
 Akkreditéierunge	a0 k r e0 d i0 t ei1 ax0 r u0 ng ax0
 Akku	a1 k uu0
-Akkuen	a1 k ue0 n
-Akkue	a1 k ue0
+Akkuen	a1 k uu0 ax0 n
+Akkue	a1 k uu0 ax0
 Akkusativ	a0 k u1 z aa0 t ii0 f
 Akkusativen	a0 k u1 z aa0 t ii0 v ax0 n
 Akkusative	a0 k u1 z aa0 t ii0 v ax0
@@ -1567,10 +1562,6 @@ klappt	k l a1 p t
 aklasséieren	a1 k l a0 s ei0 ax0 r ax0 n
 aklasséiere	a1 k l a0 s ei0 ax0 r ax0
 aklasséiert	a1 k l a0 s ei0 er0 t
-klasséier	k l a1 s ei0 er0
-klasséieren	k l a1 s ei0 ax0 r ax0 n
-klasséiers	k l a1 s ei0 er0 s
-klasséiert	k l a1 s ei0 er0 t
 akleeden	a1 k l ee0 d ax0 n
 akleede	a1 k l ee0 d ax0
 agekleet	a1 g ax0 k l ee0 t
@@ -1734,7 +1725,6 @@ alauden	a1 l au0 d ax0 n
 alaude	a1 l au0 d ax0
 agelaut	a1 g ax0 l au0 t
 lauden	l au1 d ax0 n
-laut	l au1 t
 lauts	l au1 t s
 Albaach	aa1 l b aa0 xh
 Albaner	a0 l b aa1 n er0
@@ -1776,7 +1766,6 @@ alenken	a1 l ae0 ng k ax0 n
 alenke	a1 l ae0 ng k ax0
 agelenkt	a1 g ax0 l ax0 ng k t
 lenk	l ae1 ng k
-lenken	l ax1 ng k ax0 n
 lenks	l ae1 ng k s
 lenkt	l ae1 ng k t
 Alert	a0 l aae1 r t
@@ -1799,8 +1788,8 @@ Algerie	a0 l zh ee1 r ie0
 Algriichesch	aa0 l g r ii1 ch ax0 sh
 alias	aa1 l j a0 s
 Alibi	aa1 l i0 b ii0
-Alibien	aa1 l i0 b ie0 n
-Alibie	aa1 l i0 b ie0
+Alibien	aa1 l i0 b ii0 ax0 n
+Alibie	aa1 l i0 b ii0 ax0
 aliesen	a1 l ie0 z ax0 n
 aliese	a1 l ie0 z ax0
 agelies	a1 g ax0 l ie0 s
@@ -1817,9 +1806,9 @@ liewe	l ie1 v ax0
 liewen	l ie1 v ax0 n
 alignéieren	a0 l i0 nh ei1 ax0 r ax0 n
 alignéiere	a0 l i0 nh ei1 ax0 r ax0
-alignéier	a0 l i0 nh ei1 ax0
-alignéiers	a0 l i0 nh ei1 ax0 s
-alignéiert	a0 l i0 nh ei1 ax0 t
+alignéier	a0 l i0 nh ei1 er0
+alignéiers	a0 l i0 nh ei1 er0 s
+alignéiert	a0 l i0 nh ei1 er0 t
 aliichten	a1 l ii0 ch t ax0 n
 aliichte	a1 l ii0 ch t ax0
 ageliicht	a1 g ax0 l ii0 ch t
@@ -1890,7 +1879,7 @@ Allergenen	a0 l aae0 r g ee1 n ax0 n
 Allergene	a0 l aae0 r g ee1 n ax0
 allergesch	a0 l aae1 r g ax0 sh
 Allergie	a0 l aae0 r zh ii1
-Allergien	a0 l aae0 r zh ii1 n
+Allergien	a0 l aae0 r zh ii1 ax0 n
 Allergië	a0 l aae0 r zh ii1 ax0
 Allergiker	a0 l aae1 r zh i0 k er0
 Allergikerin	a0 l aae1 r zh i0 k ax0 r i0 n
@@ -1916,8 +1905,8 @@ Allerneist	a1 l er0 n ai0 s t
 allerneiste	a1 l er0 n ai0 s t ax0
 allerneitst	a0 l er0 n ai1 ts t
 Aller-retour	a0 l ee0 r ax0 t uer1
-Aller-retouren	a0 l ee0 r ax0 t uer1 ax0 n
-Aller-retoure	a0 l ee0 r ax0 t uer1 ax0
+Aller-retouren	a0 l ee0 r ax0 t uer1 r ax0 n
+Aller-retoure	a0 l ee0 r ax0 t uer1 r ax0
 Allerséilen	a0 l er0 z ei1 l ax0 n
 Allerséile	a0 l er0 z ei1 l ax0
 alles	a1 l ax0 s
@@ -1961,7 +1950,7 @@ allowes	a0 l oo1 v ax0 s
 Allür	a0 l yy1 r
 Allüre	a0 l yy1 r ax0
 Allure	a0 l yy1 r
-Alluren	a0 l yy1 r n
+Alluren	a0 l yy1 r ax0 n
 Allurë	a0 l u1 r
 Allusioun	a0 l y0 z j o1 w n
 Allusioune	a0 l y0 z j o1 w n ax0
@@ -2059,10 +2048,9 @@ Altersklassen	a1 l t er0 s k l a0 s ax0 n
 Altersklasse	a1 l t er0 s k l a0 s ax0
 Altersmedian	a1 l t er0 s m e0 d j aa0 n
 Altersmedianen	a1 l t er0 s m e0 d j aa0 n ax0 n
-Altersmediane	a1 l t er0 s m e0 d j aa0 n ax0
 Altersmediane	a1 l t er0 s m e0 d j a0 n
-Altersmediannen	a1 l t er0 s m e0 d j a0 n n
-Altersmedianne	a1 l t er0 s m e0 d j a0 n
+Altersmediannen	a1 l t er0 s m e0 d j a0 n ax0 n
+Altersmedianne	a1 l t er0 s m e0 d j a0 n ax0
 Altertum	a1 l t er0 t u0 m
 Altess	a0 l t ae1 s
 Altesse	a1 l t ae0 s ax0
@@ -2103,7 +2091,7 @@ mécht	m e1 ch t
 Amaachglas	a1 m aa0 xh g l aa0 s
 Amaachglieser	a1 m aa0 xh g l ie0 z er0
 Amaachglieschen	a1 m aa0 xh g l ie0 s j ax0 n
-Amaachgliesche	a1 m aa0 xh g l ie0 s
+Amaachgliesche	a1 m aa0 xh g l ie0 s j ax0
 Amaachgliesercher	a1 m aa0 xh g l ie0 z ch er0
 Amalgam	a0 m a0 l g a1 m
 Amalgammen	a0 m a0 l g a1 m ax0 n
@@ -2128,7 +2116,7 @@ Amateurinnen	a1 m a0 t ooe0 r i0 n ax0 n
 Amateurinne	a1 m a0 t ooe0 r i0 n ax0
 Amateurismus	a0 m a0 t ooe0 r i1 s m u0 s
 Amatrice	a0 m a0 t r i1 s
-Amatricen	a0 m a0 t r i1 s n
+Amatricen	a0 m a0 t r i1 s ax0 n
 Amatricë	a0 m a0 t r i1 s
 amaueren	a1 m au0 ax0 r ax0 n
 amauere	a1 m au0 ax0 r ax0
@@ -2138,13 +2126,13 @@ maueren	m au1 ax0 r ax0 n
 mauers	m au1 er0 s
 mauert	m au1 er0 t
 Ambassade	an0 m b a0 s aa1 t
-Ambassaden	an0 m b a0 s aa1 t n
+Ambassaden	an0 m b a0 s aa1 d ax0 n
 Ambassadë	an0 m b a0 s aa1 t
 Ambassadeur	an0 m b a0 s a0 d ooe1 r
 Ambassadeuren	an0 m b a0 s a0 d ooe1 r ax0 n
 Ambassadeure	an0 m b a0 s a0 d ooe1 r ax0
 Ambassadrice	an0 m b a0 s a0 d r i1 s
-Ambassadricen	an0 m b a0 s a0 d r i1 s n
+Ambassadricen	an0 m b a0 s a0 d r i1 s ax0 n
 Ambassadricë	an0 m b a0 s a0 d r i1 s
 Amber	a1 m b er0
 Ambiance	an0 m b j an1 s
@@ -2218,15 +2206,15 @@ amgaang	a0 m g aa1 ng
 amgaangen	a0 m g aa1 ng ax0 n
 amgaange	a0 m g aa1 ng ax0
 Amicale	a0 m i0 k a1 l
-Amicallen	a0 m i0 k a1 l n
-Amicalle	a0 m i0 k a1 l
+Amicallen	a0 m i0 k a1 l ax0 n
+Amicalle	a0 m i0 k a1 l ax0
 Aminosaier	a0 m i1 n oo0 z ai0 er0
 Aminosaiere	a0 m i1 n oo0 z ai0 ax0 r ax0
 Aminosaieren	a0 m i1 n oo0 z ai0 ax0 r ax0 n
 Ammoniak	a1 m o0 n j a0 k
 Amnesie	a0 m n e0 z ii1
 Amnestie	a0 m n ae0 s t ii1
-Amnestien	a0 m n ae0 s t ii1 n
+Amnestien	a0 m n ae0 s t ii1 ax0 n
 Amnestië	a0 m n ae0 s t ii1 ax1
 Amok	a1 m o0 k
 Amoklaf	a1 m o0 k l aa0 f
@@ -2291,12 +2279,12 @@ Anachronismen	a0 n a0 k r o0 n i1 s m ax0 n
 Anachronisme	a0 n aa0 k r o0 n i1 s m ax0
 anachronistesch	a0 n aa0 k r o0 n i1 s t ax0 sh
 anal	a0 n aa1 l
-anale	aa1 n aa1 l ax0
+anale	a0 n aa1 l ax0
 Analfistel	a0 n aa1 l f i0 s t ax0 l
 Analfistelen	a0 n aa1 l f i0 s t ax0 l ax0 n
 Analfistele	a0 n aa1 l f i0 s t ax0 l ax0
 Analgesique	a0 n a0 l zh e0 z i1 k
-Analgesiquen	a0 n a0 l zh e0 z i1 k n
+Analgesiquen	a0 n a0 l zh e0 z i1 k ax0 n
 Analgesiquë	a0 n a0 l zh e0 z i1 k ax1
 Analgetikum	a0 n a0 l zh ee1 t i0 k u0 m
 Analgetikumen	a0 n a0 l zh ee1 t i0 k u0 m ax0 n
@@ -2350,7 +2338,7 @@ Anäscherung	a1 n ae0 sh ax0 r u0 ng
 Anäscherungen	a1 n ae0 sh ax0 r u0 ng ax0 n
 Anäscherunge	a1 n ae0 sh ax0 r u0 ng ax0
 Anästhesie	a0 n ae0 s t e0 z ii1
-Anästhesien	a0 n ae0 s t e0 z ii1 n
+Anästhesien	a0 n ae0 s t e0 z ii1 ax0 n
 Anästhesië	a0 n ae0 s t e0 z ii1 ax1
 Anästhesiemëttel	a0 n ae0 s t e0 z ii1 m ax0 t ax0 l
 Anästhesiemëttele	a0 n ae0 s t e0 z ii1 m ax0 t ax0 l ax0
@@ -2363,13 +2351,11 @@ Anästhesistinnen	a0 n ae0 s t e0 z i1 s t i0 n ax0 n
 Anästhesistinne	a0 n ae0 s t e0 z i1 s t i0 n ax0
 Anatomie	a0 n a0 t o0 m ii1
 anchecken	a1 n t sh ae0 k ax0 n
-anchecke	a1 n t sh ae0
-agecheckt	a1 g ax0 t sh t
-anchecken	a1 n t sh ae0 k
+anchecke	a1 n t sh ae0 k ax0
+agecheckt	a1 g ax0 t sh ae0 k t
 check	t sh
-checken	t sh ae1 k
 checks	t sh s
-checkt	t sh t
+checkt	t sh ae1 k t
 Anchois	an1 sh w a0
 Anciennetéit	an0 s j ae0 n ax0 t ei1 t
 Andacht	a1 n d a0 xh t
@@ -2518,15 +2504,13 @@ reanimateur	rh e0 a0 n i0 m a0 t ooe1 rh
 Angab	a1 n g aa0 p
 angeblech	a0 n g ee1 b l ax0 ch
 Angebot	a1 n g ax0 b oo0 t
-Angebot	a1 n g ax0 b
 angeeblech	a0 n g ee1 b l ax0 ch
 Angelduerf	a1 n g ax0 l d uer0 f
 Angelsbierg	a1 n g ax0 l s b ier0 ch
 angeneem	a1 n g ax0 n ee0 m
-angeneem	a1 n g ax0 n
 Angine	an0 zh i1 n
-Anginne	an0 zh i1 n
-Anginnen	an0 zh i1 n n
+Anginne	an0 zh i1 n ax0
+Anginnen	an0 zh i1 n ax0 n
 Angiolog	a0 ng g j o0 l oo1 k
 Angiologie	an0 zh j o0 l o0 zh ii1
 Angiologin	a0 ng g j o0 l oo1 g i0 n
@@ -2590,7 +2574,7 @@ Animatioun	a0 n i0 m a0 s j o1 w n
 Animatiounsfilm	a0 n i0 m a0 s j o1 w n s f i0 l m
 Animatiounsfilmer	a0 n i0 m a0 s j o1 w n s f i0 l m er0
 Animatrice	a0 n i0 m a0 t r i1 s
-Animatricen	a0 n i0 m a0 t r i1 s n
+Animatricen	a0 n i0 m a0 t r i1 s ax0 n
 Animatricë	a0 n i0 m a0 t r i1 s
 animéieren	a0 n i0 m ei1 ax0 r ax0 n
 animéiere	a0 n i0 m ei1 ax0 r ax0
@@ -2640,11 +2624,11 @@ Annexioun	a0 n ae0 k s j o1 w n
 Annexiounen	a0 n ae0 k s j o1 w n ax0 n
 Annexioune	a0 n ae0 k s j o1 w n ax0
 Anniversaire	a0 n i0 v aae0 r s aae1 r
-Anniversairen	a0 n i0 v aae0 r s aae1 r n
+Anniversairen	a0 n i0 v aae0 r s aae1 r ax0 n
 Anniversairë	a0 n i0 v aae0 r s aae1 r
 anno	a1 n oo0
 Annonce	a0 n on1 s
-Annoncen	a0 n on1 s n
+Annoncen	a0 n on1 s ax0 n
 Annoncë	a0 n on1 s
 annoncéieren	a0 n on0 s ei1 ax0 r ax0 n
 annoncéiere	a0 n on0 s ei1 ax0 r ax0
@@ -2666,7 +2650,7 @@ Annuléierung	a0 n y0 l ei1 ax0 r u0 ng
 Annuléierungen	a0 n y0 l ei1 ax0 r u0 ng ax0 n
 Annuléierunge	a0 n y0 l ei1 ax0 r u0 ng ax0
 Anomalie	a0 n o0 m a0 l ii1
-Anomalien	a0 n o0 m a0 l ii1 n
+Anomalien	a0 n o0 m a0 l ii1 ax0 n
 Anomalië	a0 n o0 m a0 l ii1 ax1
 anonym	a0 n o0 n i1 m
 anonymme	a0 n o0 n i1 m ax0
@@ -2697,7 +2681,7 @@ Antecedent	an0 n t ee0 s ee0 d an1
 Antecedente	an0 n t ee0 s ee0 d an1 ax0
 Antecedenten	an0 n t ee0 s ee0 d an1 ax0 n
 Antenn	a0 n t ae1 n
-Antennen	an0 n t ae1 n ax0 n
+Antennen	a0 n t ae1 n ax0 n
 Antennebësch	a0 n t ae1 n ax0 b ax0 sh
 Antennebëscher	a0 n t ae1 n ax0 b ax0 sh er0
 Antennekabel	a0 n t ae1 n e0 k aa0 b ax0 l
@@ -2707,7 +2691,7 @@ Antibabypëll	a0 n t i0 b aa1 b i0 p ax0 l
 Antibabypëllen	a0 n t i0 b aa1 b i0 p ax0 l ax0 n
 Antibabypëlle	a0 n t i0 b aa1 b i0 p ax0 l ax0
 Antibiotique	an0 t i0 b j o0 t i1 k
-Antibiotiquen	a0 n t i0 b j o0 t i1 k ax0 n
+Antibiotiquen	an0 t i0 b j o0 t i1 k ax0 n
 Antibiotiquë	a0 n t i0 b j o0 t i1 k ax0
 Antigeen	a1 n t i0 g ee0 n
 Antigeenen	a1 n t i0 g ee0 n ax0 n
@@ -2735,7 +2719,7 @@ Antikierpertest	a1 n t i0 k ie0 p er0 t ae0 s t
 Antikierpertester	a1 n t i0 k ie0 p er0 t ae0 s t er0
 Antimon	a1 n t i0 m oo0 n
 Antipathie	a0 n t i0 p a0 t ii1
-Antipathien	a0 n t i0 p a0 t ii1 n
+Antipathien	a0 n t i0 p a0 t ii1 ax0 n
 Antipathië	a0 n t i0 p a0 t ii1 ax1
 antippen	a1 n t i0 p ax0 n
 antippe	a1 n t i0 p ax0
@@ -2842,10 +2826,6 @@ zitts	ts i1 t s
 anzementéieren	a1 n ts ax0 m ae0 n t ei0 ax0 r ax0 n
 anzementéiere	a1 n ts ax0 m ae0 n t ei0 ax0 r ax0
 anzementéiert	a1 n ts ax0 m ae0 n t ei0 er0 t
-zementéier	ts ax1 m ae0 n t ei0 er0
-zementéieren	ts ax1 m ae0 n t ei0 ax0 r ax0 n
-zementéiers	ts ax1 m ae0 n t ei0 er0 s
-zementéiert	ts ax1 m ae0 n t ei0 er0 t
 anzwousch	a0 n ts w o1 w sh
 anzwouschhin	a0 n ts w o0 w sh h i1 n
 anzwouschhi	a0 n ts w o0 w sh h i1
@@ -2893,7 +2873,7 @@ apeche	a1 p ae0 ch ax0
 agepecht	a1 g ax0 p ax0 ch t
 pech	p ae1 ch
 pechen	p ax1 ch ax0 n
-pechs	p ae1 k s
+pechs	p ae1 ch s
 pecht	p ae1 ch t
 Apel	aa1 p ax0 l
 Äppel	ae1 p ax0 l
@@ -2908,8 +2888,6 @@ apennen	a1 p ae0 n ax0 n
 apenne	a1 p ae0 n ax0
 agepennt	a1 g ax0 p ax0 n t
 penn	p ae1 n
-penne	p ax1 n ax0
-pennen	p ax1 n ax0 n
 penns	p ae1 n s
 pennt	p ae1 n t
 Aperhoer	aa1 p er0 h oo0 er0
@@ -2978,7 +2956,7 @@ Apparate	a0 p a0 r aa1 t ax0
 Apparater	a0 p a0 r aa1 t er0
 Apparatur	a0 p a0 r a0 t uer1
 Apparaturen	a0 p a0 r aa0 t uu1 r ax0 n
-Apparature	a0 p a0 r a0 t uu1 ax0
+Apparature	a0 p a0 r a0 t uu1 r ax0
 Appartement	a0 p a0 r t ax0 m ae1 n t
 Appartementer	a0 p a0 r t ax0 m ae1 n t er0
 Appartementshaus	a0 p a0 r t ax0 m ae1 n ts h aeu0 s
@@ -2994,10 +2972,10 @@ Appartementshaiser	a0 p a0 r t ax0 m ae1 n ts h ai0 z er0
 Äppelgebeess	ae1 p ax0 l g ax0 b ee0 s
 Äppelgebeesser	ae1 p ax0 l g ax0 b ee0 s er0
 Äppeljelli	ae1 p ax0 l zh ae0 l ii0
-Äppeljellien	ae1 p ax0 l zh ae0 l ie0 n
-Äppeljellie	ae1 p ax0 l zh ae0 l ie0
+Äppeljellien	ae1 p ax0 l zh ae0 l ii0 ax0 n
+Äppeljellie	ae1 p ax0 l zh ae0 l ii0 ax0
 Äppeljus	ae1 p ax0 l zh yy0
-Äppeljuse	ae1 p ax0 l zh uu0 ax0
+Äppeljuse	ae1 p ax0 l zh yy0 ax0
 Äppelkompott	ae0 p ax0 l k o0 m p o1 t
 Äppelkompotten	ae0 p ax0 l k o0 m p o1 t ax0 n
 Äppelkompotte	ae0 p ax0 l k o0 m p o1 t ax0
@@ -3066,7 +3044,7 @@ Apprenante	a0 p r e0 n an1 t
 Apprenanteën	a0 p r e0 n an1 t ax1 n
 Apprenanteë	a0 p r e0 n an1 t ax1
 Approche	a0 p r o1 sh
-Approchen	a0 p r o1 sh n
+Approchen	a0 p r o1 sh ax0 n
 Approchë	a0 p r o1 sh
 approuvéieren	a0 p r u0 v ei1 ax0 r ax0 n
 approuvéiere	a0 p r u0 v ei1 ax0 r ax0
@@ -3085,10 +3063,8 @@ aprägen	a1 p r aae0 zz ax0 n
 apräge	a1 p r aae0 zz ax0
 agepräägt	a1 g ax0 p r aae0 zz t
 apräägt	a1 p r aae0 zz t
-präg	p r ae1 ch
-prägen	p r ae1 zz ax0 n
-präägs	p r aae1 zz s
-präägt	p r aae1 zz t
+präägs	p r aae1 ch s
+präägt	p r aae1 ch t
 Aprikos	a0 p r i0 k oo1 s
 Aprikose	a0 p r i0 k oo1 z ax0
 Aprikosen	a0 p r i0 k oo1 z ax0 n
@@ -3157,7 +3133,7 @@ Arbittesch	a0 r b i1 t ax0 sh
 Arbitteschen	a0 r b i1 t ax0 sh ax0 n
 Arbittesche	a0 r b i1 t ax0 sh ax0
 Arcade	a0 r k aa1 t
-Arcaden	a0 r k aa1 t n
+Arcaden	a0 r k aa1 d ax0 n
 Arcadë	a0 r k aa1 t
 archaesch	a0 r k aa1 ax0 sh
 archaesche	a0 r k aa1 ax0 sh ax0
@@ -3199,16 +3175,15 @@ Arealer	a0 r e0 aa1 l er0
 arechnen	a1 r ae0 ch n ax0 n
 arechne	a1 r ae0 ch n ax0
 agerechent	a1 g ax0 r ax1 ch ax0 n t
-rechen	r ax1 ch ax0 n
-rechens	r ax1 ch ax0 n s
-rechent	r ax1 ch ax0 n t
-rechnen	r ax1 ch n ax0 n
+rechen	r ae1 ch ax0 n
+rechens	r ae1 ch ax0 n s
+rechent	r ae1 ch ax0 n t
 areechen	a1 r ee0 ch ax0 n
 areeche	a1 r ee0 ch ax0
 agereecht	a1 g ax0 r ee0 ch t
 reech	r ee1 ch
 reechen	r ee1 ch ax0 n
-reechs	r ee1 k s
+reechs	r ee1 ch s
 reecht	r ee1 ch t
 Areena	a0 r ee1 n aa0
 Areenaen	a0 r ee1 n aa0 ax0 n
@@ -3261,14 +3236,12 @@ arenke	a1 r ae0 ng k ax0
 agerenkt	a1 g ax0 r ax0 ng k t
 anzerenken	a1 n ts ax0 r ax1 ng k ax0 n
 renk	r ae1 ng k
-renken	r ax1 ng k ax0 n
 renks	r ae1 ng k s
 renkt	r ae1 ng k t
 arennen	a1 r ae0 n ax0 n
 arenne	a1 r ae0 n ax0
 agerannt	a1 g ax0 r a0 n t
 renn	r ae1 n
-rennen	r ax1 n ax0 n
 renns	r ae1 n s
 rennt	r ae1 n t
 Ärenz	aae1 r ax0 n ts
@@ -3305,7 +3278,6 @@ ariede	a1 r ie0 d ax0
 ageriet	a1 g ax0 r ie0 t
 rieden	r ie1 d ax0 n
 riet	r ie1 t
-riets	r ie1 t s
 ariichten	a1 r ii0 ch t ax0 n
 ariichte	a1 r ii0 ch t ax0
 ageriicht	a1 g ax0 r ii0 ch t
@@ -3322,7 +3294,7 @@ Aristokrate	a0 r i0 s t o0 k r aa1 t ax0
 aristokratesch	a0 r i0 s t o0 k r aa1 t ax0 sh
 aristokratescher	a0 r i0 s t o0 k r aa1 t ax0 sh er0
 Aristokratie	a0 r i0 s t o0 k r a0 t ii1
-Aristokratien	a0 r i0 s t o0 k r a0 t ii1 n
+Aristokratien	a0 r i0 s t o0 k r a0 t ii1 ax0 n
 Aristokratië	a0 r i0 s t o0 k r a0 t ii1 ax1
 Aristokratin	a0 r i0 s t o0 k r aa1 t i0 n
 Aristokratinnen	a0 r i0 s t o0 k r aa1 t i0 n ax0 n
@@ -3351,13 +3323,13 @@ Arméie	a0 r m ei1 ax0
 Armenien	a0 r m ee1 n ie0 n
 Armenie	a0 r m ee1 n ie0
 Arnaque	a0 r n a1 k
-Arnaquen	a0 r n a1 k n
+Arnaquen	a0 r n a1 k ax0 n
 Arnaquë	a0 r n a1 k ax1
 arnaquéieren	a0 r n a0 k ei1 ax0 r ax0 n
 arnaquéiere	a0 r n a0 k ei1 ax0 r ax0
-arnaquéier	a0 r n a0 k ei1 ax0
-arnaquéiers	a0 r n a0 k ei1 ax0 s
-arnaquéiert	a0 r n a0 k ei1 ax0 t
+arnaquéier	a0 r n a0 k ei1 er0
+arnaquéiers	a0 r n a0 k ei1 er0 s
+arnaquéiert	a0 r n a0 k ei1 er0 t
 arodéieren	a0 r o0 d ei1 ax0 r ax0 n
 arodéiere	a0 r o0 d ei1 ax0 r ax0
 arodéiert	a0 r o0 d ei1 er0 t
@@ -3385,7 +3357,7 @@ Arrêté	a0 r aae1 t ee0
 Arrêtéen	a0 r aae1 t ee0 ax0 n
 Arrêtéë	a0 r aae1 t ee0 ax1
 Arrhythmie	a0 r i0 t m ii1
-Arrhythmien	a0 r i0 t m ii1 n
+Arrhythmien	a0 r i0 t m ii1 ax0 n
 Arrhythmië	a0 r i0 t m ii1 ax1
 Arrivée	a0 r i0 v ee1
 Arrivéeën	a0 r i0 v ee1 ax1 n
@@ -3398,10 +3370,10 @@ Arsen	a0 r z ee1 n
 Arsenal	a0 r z ax0 n aa1 l
 Arsenaler	a0 r z ax0 n aa1 l er0
 Arteerie	a0 r t ee1 r ie0
-Arteerien	a0 r t ee1 r ie0 n
+Arteerien	a0 r t ee1 r ie0 ax0 n
 Arteerieverkalkung	a0 r t ee1 r ie0 f er0 k a0 l k u0 ng
 Arterie	a0 r t ee1 r ie0
-Arterien	a0 r t ee1 r ie0 n
+Arterien	a0 r t ee1 r ie0 ax0 n
 Arterieverkalkung	a0 r t ee1 r ie0 f er0 k a0 l k u0 ng
 Arthrite	a0 r t r i1 t
 Arthritt	a0 r t r i1 t
@@ -3423,7 +3395,7 @@ artikuléier	a0 r t i0 k u0 l ei1 er0
 artikuléiers	a0 r t i0 k u0 l ei1 er0 s
 artikuléiert	a0 r t i0 k u0 l ei1 er0 t
 Artillerie	a0 r t i0 l ax0 r ii1
-Artillerien	a0 r t i0 l ax0 r ii1 n
+Artillerien	a0 r t i0 l ax0 r ii1 ax0 n
 Artillerië	a0 r t i0 l ax0 r ii1 ax1
 artisanal	a0 r t i0 z a0 n aa1 l
 Artist	a0 r t i1 s t
@@ -3494,8 +3466,6 @@ aschäre	a1 sh aae0 r ax0
 ageschäert	a1 g ax0 sh ae1 er0 t
 schäers	sh ae1 er0 s
 schäert	sh ae1 er0 t
-schär	sh ae1 r
-schären	sh ae1 r ax0 n
 aschätzen	a1 sh ae0 ts ax0 n
 aschätze	a1 sh ae0 ts ax0
 ageschat	a1 g ax0 sh a0 t
@@ -3541,7 +3511,7 @@ ageschlach	a1 g ax0 sh l a0 xh
 schläich	sh l aei1 ch
 schläiche	sh l aei1 ch ax0
 schläichen	sh l aei1 ch ax0 n
-schläichs	sh l aei1 k s
+schläichs	sh l aei1 ch s
 schläicht	sh l aei1 ch t
 aschléifere	a1 sh l ei0 f ax0 r ax0
 ageschléifert	a1 g ax0 sh l ei1 f er0 t
@@ -3587,7 +3557,6 @@ schmëlzt	sh m ax1 l ts t
 aschmieren	a1 sh m ier0 r ax0 n
 aschmiere	a1 sh m ier0 r ax0
 ageschmiert	a1 g ax0 sh m ier0 t
-aschmieren	a1 sh m ie1 r ax0 n
 schmier	sh m ier1
 schmieren	sh m ie1 r ax0 n
 schmiers	sh m ier1 s
@@ -3648,8 +3617,6 @@ asetze	a1 z ae0 ts ax0
 agesat	a1 g ax0 z a0 t
 anzesetzen	a1 n ts ax0 z ax1 ts ax0 n
 setz	z ae1 ts
-setze	z ax1 ts ax0
-setzen	z ax1 ts ax0 n
 setzt	z ae1 ts t
 asëtzen	a1 z ax0 ts ax0 n
 asëtze	a1 z ax0 ts ax0
@@ -3695,7 +3662,6 @@ spanen	sh p aa1 n ax0 n
 aspären	a1 sh p aae0 r ax0 n
 aspäre	a1 sh p aae0 r ax0
 agespaart	a1 g ax0 s p aa0 t
-aspären	a1 s p ae1 r ax0 n
 späers	sh p ae1 er0 s
 späert	sh p ae1 er0 t
 spär	sh p ae1 r
@@ -3737,10 +3703,9 @@ spréngt	s p r e1 ng t
 asprayen	a1 s p r ei0 ax0 n
 aspraye	a1 s p r ei0 ax0
 agesprayt	a1 g ax0 s p r a1 i0 t
-spray	s p r a1 i0
-sprayen	s p r a0 i1 ax0 n
-sprays	s p r a1 i0 s
-sprayt	s p r a1 i0 t
+spray	s p r ei1
+sprays	s p r ei1 s
+sprayt	s p r ei1 t
 asprëtzen	a1 sh p r ax0 ts ax0 n
 asprëtze	a1 sh p r ax0 ts ax0
 agesprëtzt	a1 g ax0 s p r ax1 ts t
@@ -3776,7 +3741,7 @@ assimiléier	a0 s i0 m i0 l ei1 er0
 assimiléiers	a0 s i0 m i0 l ei1 er0 s
 assimiléiert	a0 s i0 m i0 l ei1 er0 t
 Assistance	a0 s i0 s t an1 s
-Assistancen	a0 s i0 s t an1 s n
+Assistancen	a0 s i0 s t an1 s ax0 n
 Assistancë	a0 s i0 s t an1 s
 assistéieren	a0 s i0 s t ei1 ax0 r ax0 n
 assistéiere	a0 s i0 s t ei1 ax0 r ax0
@@ -3816,7 +3781,7 @@ assuméier	a0 s y0 m ei1 er0
 assuméiers	a0 s y0 m ei1 er0 s
 assuméiert	a0 s y0 m ei1 er0 t
 Assurance	a0 s y0 r an1 s
-Assurancen	a0 s y0 r an1 s n
+Assurancen	a0 s y0 r an1 s ax0 n
 Assurancë	a0 s y0 r an1 s
 Assuré	a0 s yy1 r ee0
 Assuréen	a0 s yy1 r ee0 ax0 n
@@ -3832,7 +3797,6 @@ assuréiert	a0 s y0 r ei1 er0 t
 astanzen	a1 sh t a0 n ts ax0 n
 astanze	a1 sh t a0 n ts ax0
 agestanzt	a1 g ax0 s t a0 n ts t
-astanze	a1 s t a1 n ts ax0
 stanz	sh t a1 n ts
 stanzen	sh t a1 n ts ax0 n
 stanzt	sh t a1 n ts t
@@ -3847,9 +3811,7 @@ steigt	sh t ai1 zz t
 astellen	a1 sh t ae0 l ax0 n
 astelle	a1 sh t ae0 l ax0
 agestallt	a1 g ax0 s t a0 l t
-astellen	a1 s t ax0 l ax0 n
 stell	sh t ae1 l
-stellen	sh t ax1 l ax0 n
 stells	sh t ae1 l s
 stellt	sh t ae1 l t
 Astellung	a1 sh t ae0 l u0 ng
@@ -3864,9 +3826,8 @@ stëmmen	sh t ax1 m ax0 n
 stëmms	sh t ax1 m s
 stëmmt	sh t ax1 m t
 Asteroid	a0 s t e0 r o0 ii1 t
-Asteroid	a0 s t e0 r o0 ii1
-Asteroide	a1 s t e0 r o0 d ax0
-Asteroiden	a1 s t e0 r o0 d ax0 n
+Asteroide	a0 s t e0 r o0 ii1 d ax0
+Asteroiden	a0 s t e0 r o0 ii1 d ax0 n
 Ästheet	ae0 s t ee1 t
 Ästheeten	ae0 s t ee1 t ax0 n
 Ästheete	ae0 s t ee1 t ax0
@@ -3887,7 +3848,6 @@ astieche	a1 sh t ie0 ch ax0
 agestach	a1 g ax0 s t a0 xh
 anzestiechen	a1 n ts ax0 s t ie1 ch ax0 n
 astéchs	a1 s t e1 k s
-astiechen	a1 s t ie1 ch ax0 n
 kréien	k r ei1 ax0 n
 kritt	k r i1 t
 stéchs	sh t e1 k s
@@ -3957,18 +3917,17 @@ asymmeetresch	a0 s i0 m ee1 t r ax0 sh
 asymmetresch	a0 s i0 m ee1 t r ax0 sh
 asymmetrescht	a0 s i0 m ee1 t r ax0 sh t
 Asymmetrie	a0 s i0 m e0 t r ii1
-Asymmetrien	a0 s i0 m e0 t r ii1 n
+Asymmetrien	a0 s i0 m e0 t r ii1 ax0 n
 Asymmetrië	a0 s i0 m e0 t r ii1 ax1
 Atelier	a1 t ax0 l j ee0
-Atelieren	a1 t ax0 l j ee0 r ax0  r ax0 n
+Atelieren	a1 t ax0 l j ee0 r ax0 r ax0 n
 Atert	aa1 t er0 t
 Atheismus	a0 t e0 i1 s m u0 s
 Atheist	a0 t e0 i1 s t
-Atheiste	a0 t e0 i1 s ax0
-Atheisten	a0 t e0 i1 s ax0 n
+Atheiste	a0 t e0 i1 s t ax0
+Atheisten	a0 t e0 i1 s t ax0 n
 atheistesch	a0 t e0 i1 s t ax0 sh
-atheistesch	a0 t e0 i1 s t
-atheistesche	a0 t e0 i1 s t ax0
+atheistesche	a0 t e0 i1 s t ax0 sh ax0
 Atheistin	a0 t e0 i1 s t i0 n
 äthiopesch	ae0 t j oo1 p ax0 sh
 Äthiopien	aae0 t j oo1 p ie0 n
@@ -4025,7 +3984,7 @@ Atouten	a0 t uu1 ax0 n
 Atoute	a0 t uu1 ax0
 Attache	a0 t a1 sh
 Attachë	a0 t a1 sh
-Attachen	a0 t a1 sh n
+Attachen	a0 t a1 sh ax0 n
 Attaché	a0 t a1 sh ee0
 Attachéen	a0 t a1 sh ee0 ax0 n
 Attachéë	a0 t a1 sh ee0 ax1
@@ -4066,7 +4025,7 @@ Attitüd	a0 t i0 t yy1 t
 Attitüden	a0 t i0 t yy1 d ax0 n
 Attitüde	a0 t i0 t yy1 d ax0
 Attitude	a0 t i0 t yy1 t
-Attituden	a0 t i0 t yy1 t n
+Attituden	a0 t i0 t yy1 d ax0 n
 Attitudë	a0 t i0 t u1 t
 Attraktioun	a0 t r a0 k s j o1 w n
 Attraktiounen	a0 t r a0 k s j o1 w n ax0 n
@@ -4076,7 +4035,7 @@ attraktive	a0 t r a0 k t ii1 v ax0
 Attraktivitéit	a0 t r a0 k t i0 v i0 t ei1 t
 Attrape	a0 t r a1 p
 Attrappen	a0 t r a1 p ax0 n
-Attrappe	a0 t r a1 p
+Attrappe	a0 t r a1 p ax0
 Attrapp	a0 t r a1 p
 attribuéieren	a0 t r i0 b y0 ei1 ax0 r ax0 n
 attribuéiere	a0 t r i0 b y0 ei1 ax0 r ax0
@@ -4092,8 +4051,8 @@ atypesch	aa0 t i1 p ax0 sh
 atypescher	aa0 t i1 p ax0 sh er0
 aua	au1 aa0
 Aubergine	oo0 b aae0 r zh i1 n
-Auberginnen	oo0 b aae0 r zh i1 n n
-Auberginne	oo0 b aae0 r zh i1 n
+Auberginnen	oo0 b aae0 r zh i1 n ax0 n
+Auberginne	oo0 b aae0 r zh i1 n ax0
 Auder	au1 d er0
 Auderen	au1 d ax0 r ax0 n
 Audere	au1 d ax0 r ax0
@@ -4101,8 +4060,7 @@ Audienz	au0 d j ae1 n ts
 Audiosbuch	au1 d j oo0 s b u0 xh
 Audiosbicher	au1 d j oo0 s b i0 ch er0
 audiovisuell	au0 d j oo0 v i0 z u0 ae1 l
-audiovisuell	au0 d j oo0 v i0 z u0 ae1
-audiovisuellem	au0 d j oo0 v i0 z u0 ae1 ax0 m
+audiovisuellem	au0 d j oo0 v i0 z u0 ae1 l ax0 m
 Auditioun	o0 d i0 s j o1 w n
 Auditiounen	o0 d i0 s j o1 w n ax0 n
 Auditioune	o0 d i0 s j o1 w n ax0
@@ -4261,7 +4219,7 @@ ausbuddelen	aeu1 s b u0 d ax0 l ax0 n
 ausbuddele	aeu1 s b u0 d ax0 l ax0
 ausgebuddelt	aeu1 s g ax0 b u0 d ax0 l t
 auschecken	aeu1 s t sh ae0 k ax0 n
-auschecke	aeu1 s t
+auschecke	aeu1 s t sh ae0 k ax0
 Ausdauer	aeu1 s d au0 er0
 Ausdauersport	aeu1 s d au0 er0 sh p o0 r t
 ausdeelen	aeu1 s d ee0 l ax0 n
@@ -4378,7 +4336,7 @@ Ausernanersetzungen	aeu0 z er0 n aa1 n er0 z ae0 ts u0 ng ax0 n
 Ausernanersetzunge	aeu0 z er0 n aa1 n er0 z ae0 ts u0 ng ax0
 auserneefalen	aeu0 z er0 n ee1 f aa0 l ax0 n
 auserneefale	aeu0 z er0 n ee1 f aa0 l ax0
-auserneegefall	aeu0 z er0 n ee1 zz ax0 f a0 l
+auserneegefall	aeu0 z er0 n ee1 g ax0 f a0 l
 auserneegoen	aeu0 z er0 n ee1 g oo0 ax0 n
 auserneegoe	aeu0 z er0 n ee1 g oo0 ax0
 auserneegaang	aeu0 z er0 n ee1 g aa0 ng
@@ -4484,7 +4442,6 @@ ausgerechent	aeu0 s g ax0 r ae1 ch ax0 n t
 ausgeriicht	aeu1 s g ax0 r ii0 ch t
 ausgesinn	aeu1 s g ax0 z i0 n
 ausgesi	aeu1 s g ax0 z i0
-gesinn	g ax1 z i0 n
 gesitt	g ax1 z i0 t
 gesäis	g ax1 z aei0 s
 gesäit	g ax1 z aei0 t
@@ -4502,7 +4459,7 @@ ausgläiche	aeu1 s g l aei0 ch ax0
 gläich	g l aei1 ch
 gläiche	g l aei1 ch ax0
 gläichen	g l aei1 ch ax0 n
-gläichs	g l aei1 k s
+gläichs	g l aei1 ch s
 gläicht	g l aei1 ch t
 ausgoen	aeu1 s g oo0 ax0 n
 ausgoe	aeu1 s g oo0 ax0
@@ -4843,10 +4800,6 @@ pompelt	p o1 m p ax0 l t
 ausposaunen	aeu1 s p o0 z au0 n ax0 n
 ausposaune	aeu1 s p o0 z au0 n ax0
 ausposaunt	aeu1 s p o0 z au0 n t
-posaun	p o1 z au0 n
-posaunen	p o1 z au0 n ax0 n
-posauns	p o1 z au0 n s
-posaunt	p o1 z au0 n t
 auspressen	aeu1 s p r ae0 s ax0 n
 auspresse	aeu1 s p r ae0 s ax0
 ausgepresst	aeu1 s g ax0 p r ae0 s t
@@ -4889,10 +4842,6 @@ raibert	r ai1 b er0 t
 ausrangéieren	aeu1 s r an0 zh ei0 ax0 r ax0 n
 ausrangéiere	aeu1 s r an0 zh ei0 ax0 r ax0
 ausrangéiert	aeu1 s r an0 zh ei0 er0 t
-rangéier	r an1 zh ei0 er0
-rangéieren	r an1 zh ei0 ax0 r ax0 n
-rangéiers	r an1 zh ei0 er0 s
-rangéiert	r an1 zh ei0 er0 t
 ausrappen	aeu1 s r a0 p ax0 n
 ausrappe	aeu1 s r a0 p ax0
 ausgerappt	aeu1 s g ax0 r a0 p t
@@ -5141,13 +5090,11 @@ Aussprooch	aeu1 s sh p r oo0 xh
 ausspullen	aeu1 s sh p u0 l ax0 n
 ausstafféieren	aeu1 s sh t a0 f ei0 ax0 r ax0 n
 ausstellen	aeu1 s sh t ae0 l ax0 n
-ausstelle	aeu1 s sh t ae0
+ausstelle	aeu1 s sh t ae0 l ax0
 Aussteller	aeu1 s sh t ae0 l er0
-Aussteller	aeu1 s sh t ae0
 Ausstellerin	aeu1 s sh t ae0 l ax0 r i0 n
-Ausstellerin	aeu1 s sh t ae0 l ax0 r
-Ausstellerinnen	aeu1 s sh t ae0 l ax0 r ax0 n
-Ausstellerinne	aeu1 s sh t ae0 l ax0 r ax0
+Ausstellerinnen	aeu1 s sh t ae0 l ax0 r i0 n ax0 n
+Ausstellerinne	aeu1 s sh t ae0 l ax0 r i0 n ax0
 Ausstellung	aeu1 s sh t ae0 l u0 ng
 Ausstellungen	aeu1 s sh t ae0 l u0 ng ax0 n
 Ausstellunge	aeu1 s sh t ae0 l u0 ng ax0
@@ -5161,8 +5108,7 @@ aussträichen	aeu1 s sh t r aei0 ch ax0 n
 ausstralen	aeu1 s sh t r aa0 l ax0 n
 Ausstralung	aeu1 s sh t r aa0 l u0 ng
 ausstrecken	aeu1 s sh t r ae0 k ax0 n
-ausstrecke	aeu1 s sh t r ae0
-ausstrecken	aeu1 s sh t r ae0 k
+ausstrecke	aeu1 s sh t r ae0 k ax0
 aussuckelen	aeu1 s z u0 k ax0 l ax0 n
 aussuckele	aeu1 s z u0 k ax0 l ax0
 Austausch	aeu1 s t aeu0 sh
@@ -5176,7 +5122,7 @@ tauschs	t aeu1 sh s
 tauscht	t aeu1 sh t
 Auster	au1 s t er0
 Austere	au1 s t ax0 r ax0
-Austeren	aeu1 s t ax0 r ax0 n
+Austeren	au1 s t ax0 r ax0 n
 austippen	aeu1 s t i0 p ax0 n
 austippe	aeu1 s t i0 p ax0
 ausgetippt	aeu1 s g ax0 t i0 p t
@@ -5229,7 +5175,7 @@ ausgewach	aeu1 s g ax0 v a0 xh
 ausgewäicht	aeu1 s g ax0 v aei0 ch t
 wäich	v aei1 ch
 wäichen	v aei1 ch ax0 n
-wäichs	v aei1 k s
+wäichs	v aei1 ch s
 wäicht	v aei1 ch t
 auswanderen	aeu1 s v a0 n d ax0 r ax0 n
 auswandere	aeu1 s v a0 n d ax0 r ax0
@@ -5273,12 +5219,12 @@ auswenneg	aeu1 s v ae0 n ax0 ch
 auswerfen	aeu1 s v aae0 r f ax0 n
 auswerfe	aeu1 s v aae0 r f ax0
 ausgeworf	aeu1 s g ax0 v o0 r r f
-werf	v ae1 r r f
+werf	v aae1 r f
 werfen	v aae1 r f ax0 n
 wërfs	v aae1 r f s
-werfs	v ae1 r r f s
+werfs	v aae1 r f s
 wërft	v aae1 r f t
-werft	v ae1 r r f t
+werft	v aae1 r f t
 auswëschen	aeu1 s v ax0 sh ax0 n
 auswësche	aeu1 s v ax0 sh ax0
 ausgewëscht	aeu1 s g ax0 v ax0 sh t
@@ -5336,10 +5282,6 @@ Auszich	aeu1 s ts i0 ch
 auszortéieren	aeu1 s ts o0 r t ei0 ax0 r ax0 n
 auszortéiere	aeu1 s ts o0 r t ei0 ax0 r ax0
 auszortéiert	aeu1 s ts o0 r t ei0 er0 t
-zortéier	ts o1 r t ei0 er0
-zortéieren	ts o1 r t ei0 ax0 r ax0 n
-zortéiers	ts o1 r t ei0 er0 s
-zortéiert	ts o1 r t ei0 er0 t
 Auszuch	aeu1 s ts u0 xh
 Auteur	oo1 t ooe0 r
 Auteure	oo1 t ooe0 r ax0
@@ -5362,9 +5304,9 @@ Autoen	au1 t oo0 ax0 n
 Autoe	au1 t oo0 ax0
 Autobiografie	au0 t o0 b i0 o0 g r a0 f ii1
 Autobiografië	au0 t o0 b i0 o0 g r a0 f ii1 ax1
-Autobiografien	au0 t o0 b i0 o0 g r a0 f ii1 n
+Autobiografien	au0 t o0 b i0 o0 g r a0 f ii1 ax0 n
 Autobiographie	au0 t o0 b i0 o0 g r a0 f ii1
-Autobiographien	au0 t o0 b i0 o0 g r a0 f ii1 n
+Autobiographien	au0 t o0 b i0 o0 g r a0 f ii1 ax0 n
 Autobiographië	au0 t o0 b i0 o0 g r a0 f ii1 ax1
 Autobunn	au1 t oo0 b u0 n
 Autobunnen	au1 t oo0 b u0 n ax0 n
@@ -5431,7 +5373,7 @@ Autopedester	o0 t oo0 p e0 d ae1 s t er0
 Autopedesteren	o0 t oo0 p e0 d ae1 s t ax0 r ax0 n
 Autopedestere	o0 t oo0 p e0 d ae1 s t ax0 r ax0
 Autopsie	au0 t o0 p s ii1
-Autopsien	au0 t o0 p s ii1 n
+Autopsien	au0 t o0 p s ii1 ax0 n
 Autopsië	au0 t o0 p s ii1 ax1
 Autoquarantaine	au1 t o0 k a0 r an0 t aae0 n
 Autoquarantän	au1 t o0 k a0 r an0 t aae0 n
@@ -5447,17 +5389,17 @@ autoriséier	au0 t o0 r i0 z ei1 er0
 autoriséiers	au0 t o0 r i0 z ei1 er0 s
 autoriséiert	au0 t o0 r i0 z ei1 er0 t
 autoritär	au0 t o0 r i0 t aer1
-autoritäre	au0 t o0 r i0 t aer1 ax0
+autoritäre	au0 t o0 r i0 t aer1 r ax0
 Autoritéit	au0 t o0 r i0 t ei1 t
 Autoritéite	au0 t o0 r i0 t ei1 t ax0
 Autosaccident	au1 t oo0 z a0 k s i0 d ae0 n t
 Autosaccidenter	au1 t oo0 z a0 k s i0 d ae0 n t er0
 Autosassurance	au1 t oo0 z a0 s y0 r an0 s
 Autosassurancë	au1 t oo0 z a0 s y0 r an0 s
-Autosassurancen	au1 t oo0 z a0 s y0 r an0 s n
+Autosassurancen	au1 t oo0 z a0 s y0 r an0 s ax0 n
 Autoscourse	au1 t oo0 s k u0 r s
-Autoscourssen	au1 t oo0 s k u0 r s n
-Autoscoursse	au1 t oo0 s k u0 r s
+Autoscourssen	au1 t oo0 s k u0 r s ax0 n
+Autoscoursse	au1 t oo0 s k u0 r s ax0
 Autosdier	au0 t oo0 s d ier1
 Autosdieren	au0 t oo0 s d ie1 r ax0 n
 Autosdiere	au0 t oo0 s d ie1 r ax0
@@ -5503,7 +5445,7 @@ Autoszeitungen	au1 t oo0 s ts ai0 t u0 ng ax0 n
 Autoszeitunge	au1 t oo0 s ts ai0 t u0 ng ax0
 Auxerrois	o0 k s aae0 r w a1
 Avance	a0 v an1 s
-Avancen	a0 v an1 s n
+Avancen	a0 v an1 s ax0 n
 Avancë	a0 v an1 s
 avancéieren	a0 v an0 s ei1 ax0 r ax0 n
 avancéiere	a0 v an0 s ei1 ax0 r ax0
@@ -5522,7 +5464,7 @@ avantagéiers	a0 v an0 t aa0 zh ei1 er0 s
 avantagéiert	a0 v an0 t a0 zh ei1 er0 t
 Avant-garde	a0 v an0 g a1 r t
 Avant-première	a1 v an0 t p r ax1 m j aae0 r
-Avant-premièren	a1 v an0 t p r ax1 m j aae0 r n
+Avant-premièren	a1 v an0 t p r ax1 m j aae0 r ax0 n
 Avant-premièrë	a1 v an0 t p r ax1 m j aae0 r
 Avenant	a1 v ax0 n an0
 Avenanten	a1 v ax0 n an0 ax0 n
@@ -5531,7 +5473,7 @@ Aventure	a0 v an0 t yy1 r
 Aventuren	a0 v an0 t yy1 r ax0 n
 Aventurë	a0 v an0 t u1 r
 Avenue	a0 v ax0 n yy1
-Avenuen	a0 v ax0 n yy1 n
+Avenuen	a0 v ax0 n yy1 ax0 n
 Avenuë	a0 v ax0 n u1 ax1
 Aversioun	a0 v aae0 r z j o1 w n
 Aversiounen	a0 v aae0 r z j o1 w n ax0 n
@@ -5548,8 +5490,8 @@ Avertissement	a0 v aae0 r t i0 s ax0 m ae1 n t
 Avertissementer	a0 v aae0 r t i0 s ax0 m ae1 n t er0
 Aviatioun	a0 v j a0 s j o1 w n
 Avion	a1 v j on0
-Avionen	a1 v j oo0 ax0 n
-Avione	a1 v j oo0 ax0
+Avionen	a1 v j on0 ax0 n
+Avione	a1 v j on0 ax0
 Avis	a0 v ii1
 Avisen	a0 v ii1 ax0 n
 Avise	a0 v ii1 ax0
@@ -5594,7 +5536,7 @@ ageweecht	a1 g ax0 v ee0 ch t
 aweechen	a1 v ee1 ch ax0 n
 weech	v ee1 ch
 weechen	v ee1 ch ax0 n
-weechs	v ee1 k s
+weechs	v ee1 ch s
 weecht	v ee1 ch t
 aweien	a1 v ai0 ax0 n
 aweie	a1 v ai0 ax0
@@ -5620,13 +5562,8 @@ awerfen	a1 v aae0 r f ax0 n
 awerfe	a1 v aae0 r f ax0
 ageworf	a1 g ax0 v o0 r f
 anzewerfen	a1 n ts ax0 v er1 f ax0 n
-awerfen	a1 v er0 f ax0 n
-werf	v ae1 r f
-werfen	v er1 f ax0 n
 wërfs	v er1 f s
-werfs	v ae1 r f s
 wërft	v er1 f t
-werft	v ae1 r f t
 Awerglaf	aa1 v er0 g l aa0 f
 Awerglawen	aa1 v er0 g l aa0 v ax0 n
 Awerglawe	aa1 v er0 g l aa0 v ax0
@@ -5747,9 +5684,8 @@ Bächelchen	b ae1 ch ax0 l ch ax0 n
 Bächelche	b ae1 ch ax0 l ch ax0
 Bächelcher	b ae1 ch ax0 l ch er0
 Bachelor	b ae1 t sh ax0 l er0
-Bachelor	b ae1 t sh ax0 l
-Bacheloren	b ae1 t sh oo0 l ax0 n
-Bachelore	b ae1 t sh oo0 l ax0
+Bacheloren	b ae1 t sh ax0 l ax0 r ax0 n
+Bachelore	b ae1 t sh ax0 l ax0 r ax0
 Bäckelchen	b ae1 k ax0 l ch ax0 n
 Bäckelche	b ae1 k ax0 l ch ax0
 Bäckelcher	b ae1 k ax0 l ch er0
@@ -5781,10 +5717,10 @@ bâcléiert	b aa0 k l ei1 er0 t
 Bad	b aa1 t
 Bieder	b ie1 d er0
 Badetti	b a0 d ae1 t ii0
-Badettien	b a0 d ae1 t ie0 n
-Badettie	b a0 d ae1 t ie0
+Badettien	b a0 d ae1 t ii0 ax0 n
+Badettie	b a0 d ae1 t ii0 ax0
 Badge	b ae1 t sh
-Badgen	b ae1 t sh n
+Badgen	b ae1 d zh ax0 n
 Badgë	b ae1 t sh
 badgen	b ae1 d zh ax0 n
 badgë	b ae1 d zh ax0
@@ -5804,7 +5740,7 @@ baffs	b a1 f s
 bafft	b a1 f t
 gebafft	g ax0 b a1 f t
 Bagage	b a0 g aa1 sh
-Bagagen	b a0 g aa1 sh n
+Bagagen	b a0 g aa1 zh ax0 n
 Bagagë	b a0 g aa1 sh
 Bagatell	b a0 g a0 t ae1 l
 Bagatellen	b a0 g a0 t ae1 l ax0 n
@@ -5815,15 +5751,15 @@ bagatelliséier	b a0 g a0 t ae0 l i0 z ei1 er0
 bagatelliséiers	b a0 g a0 t ae0 l i0 z ei1 er0 s
 bagatelliséiert	b a0 g a0 t ae0 l i0 z ei1 er0 t
 Bagel	b ei1 g ax0 l
-Bagelen	b a1 g ax0 l ax0 n
-Bagele	b a1 g ax0 l ax0
+Bagelen	b ei1 g ax0 l ax0 n
+Bagele	b ei1 g ax0 l ax0
 Bagger	b a1 g er0
 Baggeren	b a1 g ax0 r ax0 n
 Baggere	b a1 g ax0 r ax0
 baggere	b a1 g ax0 r ax0
 gebaggert	g ax0 b a1 g er0 t
 Baguette	b a1 g ae0 t
-Baguetten	b a1 g ae0 t n
+Baguetten	b a1 g ae0 t ax0 n
 Baguettë	b a1 g ae0 t
 Bahamaer	b aa0 h aa1 m aa0 er0
 Bahamaerin	b aa0 h aa1 m aa0 ax0 r i0 n
@@ -5862,11 +5798,11 @@ Baierche	b ai1 er0 ch ax0
 Baiercher	b ai1 er0 ch er0
 bäifalen	b aei1 f aa0 l ax0 n
 bäifale	b aei1 f aa0 l ax0
-bäigefall	b aei1 zz ax0 f a0 l
+bäigefall	b aei1 g ax0 f a0 l
 fale	f aa1 l ax0
 bäifueren	b aei1 f uer0 r ax0 n
 bäifuere	b aei1 f uer0 r ax0
-bäigefuer	b aei1 zz ax0 f uer0
+bäigefuer	b aei1 g ax0 f uer0
 fiers	f ier1 s
 fiert	f ier1 t
 fuer	f uer1
@@ -5880,7 +5816,6 @@ bäifügen	b aei1 f yy0 zz ax0 n
 bäifüge	b aei1 f yy0 zz ax0
 bäigefüügt	b aei1 zz ax0 f yy0 zz t
 bäizefügen	b aei1 ts ax0 f y0 zz ax0 n
-füge	f y1 zz ax0
 Bäigeschmaach	b aei1 g ax0 sh m aa0 xh
 bäiginn	b aei1 g i0 n
 bäigi	b aei1 g i0
@@ -5889,8 +5824,8 @@ bäigoe	b aei1 g oo0 ax0
 bäigaang	b aei1 g aa0 ng
 bäihalen	b aei1 h aa0 l ax0 n
 bäihale	b aei1 h aa0 l ax0
-bäigehal	b aei1 zz ax0 h a0 l
-bäigehalen	b aei1 zz ax0 h aa0 l ax0 n
+bäigehal	b aei1 g ax0 h a0 l
+bäigehalen	b aei1 g ax0 h aa0 l ax0 n
 Bäihëllef	b aei1 h ax0 l ax0 f
 Bäihëllefen	b aei1 h ax0 l ax0 f ax0 n
 Bäihëllefe	b aei1 h ax0 l ax0 f ax0
@@ -5911,7 +5846,7 @@ Bailen	b ai1 l ax0 n
 Baile	b ai1 l ax0
 bäilafen	b aei1 l aa0 f ax0 n
 bäilafe	b aei1 l aa0 f ax0
-bäigelaf	b aei1 zz ax0 l a0 f
+bäigelaf	b aei1 g ax0 l a0 f
 lafe	l aa1 f ax0
 Bäilag	b aei1 l aa0 xh
 Bäilagen	b aei1 l aa0 rh ax0 n
@@ -5927,13 +5862,13 @@ Bäiluechten	b aei1 l ue0 ch t ax0 n
 Bäiluechte	b aei1 l ue0 ch t ax0
 bäimaachen	b aei1 m aa0 xh ax0 n
 bäimaache	b aei1 m aa0 xh ax0
-bäigemaach	b aei1 zz ax0 m aa0 xh
-bäigemaacht	b aei1 zz ax0 m aa0 xh t
+bäigemaach	b aei1 g ax0 m aa0 xh
+bäigemaacht	b aei1 g ax0 m aa0 xh t
 bäimëschen	b aei1 m ax0 sh ax0 n
 bäimësche	b aei1 m ax0 sh ax0
-bäigemëscht	b aei1 zz ax0 m ax0 sh t
+bäigemëscht	b aei1 g ax0 m ax0 sh t
 Bain-marie	b in0 m a0 r ii1
-Bain-marien	b in0 m a0 r ii1 n
+Bain-marien	b in0 m a0 r ii1 ax0 n
 Bain-marië	b in0 m a0 r ii1 ax1
 bäino	b aei0 n oo1
 bäischmieren	b aei1 sh m ier0 r ax0 n
@@ -5941,9 +5876,8 @@ bäischmiere	b aei1 sh m ier0 r ax0
 bäisetzen	b aei1 z ae0 ts ax0 n
 bäisetze	b aei1 z ae0 ts ax0
 bäigesat	b aei1 zz ae0 z a0 t
-setze	z ax1 ts ae0
 Baisse	b ae1 s
-Baissen	b ae1 s n
+Baissen	b ae1 s ax0 n
 Baissë	b ae1 s
 bäisse	b aei1 s ax0
 gebass	g ax0 b a1 s
@@ -5986,9 +5920,9 @@ Bakstuff	b aa1 k sh t u0 f
 Bakstuffen	b aa1 k sh t u0 f ax0 n
 Bakstuffe	b aa1 k sh t u0 f ax0
 Bakteerie	b a0 k t ee1 r ie0
-Bakteerien	b a0 k t ee1 r ie0 n
+Bakteerien	b a0 k t ee1 r ie0 ax0 n
 Bakterie	b a0 k t ee1 r ie0
-Bakterien	b a0 k t ee1 r ie0 n
+Bakterien	b a0 k t ee1 r ie0 ax0 n
 Bakuewen	b aa0 g ue1 v ax0 n
 Bakuewe	b aa0 g ue1 v ax0
 Bakiewe	b aa0 g ie1 v ax0
@@ -6009,8 +5943,8 @@ balancéier	b a0 l an0 s ei1 er0
 balancéiers	b a0 l an0 s ei1 er0 s
 balancéiert	b a0 l an0 s ei1 er0 t
 Balcon	b a1 l k on0
-Balconen	b a1 l k oo0 ax0 n
-Balcone	b a1 l k oo0 ax0
+Balconen	b a1 l k on0 ax0 n
+Balcone	b a1 l k on0 ax0
 Balconsdier	b a1 l k on0 s d ier0
 Balconsdieren	b a1 l k on0 s d ie0 r ax0 n
 Balconsdiere	b a1 l k on0 s d ie0 r ax0
@@ -6040,8 +5974,8 @@ Ballete	b a1 l ee0 ax0
 Balletsschoul	b a1 l ee0 s sh o0 w l
 Ballgefill	b a1 l g ax0 f i0 l
 Ballon	b a1 l on0
-Ballonen	b a1 l oo0 ax0 n
-Ballone	b a1 l oo0 ax0
+Ballonen	b a1 l on0 ax0 n
+Ballone	b a1 l on0 ax0
 Balsamicoesseg	b a0 l z aa1 m i0 k oo0 ae0 s ax0 ch
 Balsamicoesseger	b a0 l z aa1 m i0 k oo0 ae0 s ax0 zz er0
 balucken	b a0 l u1 k ax0 n
@@ -6050,7 +5984,6 @@ baluck	b a0 l u1 k
 balucks	b a0 l u1 k s
 baluckt	b a0 l u1 k t
 Balustrad	b a0 l u0 s t r aa1 t
-Balustrade	b a0 l u0 s t r aa1 d ax0
 Balustraden	b a0 l u0 s t r aa1 d ax0 n
 Balustrade	b a0 l y0 s t r aa1 t
 Bam	b aa1 m
@@ -6093,7 +6026,7 @@ Banann	b a0 n a1 n
 Bananne	b a0 n a1 n ax0
 Banannen	b a0 n a1 n ax0 n
 Bananneglace	b a0 n a1 n ax0 g l a0 s
-Bananneglacen	b a0 n a1 n ax0 g l a0 s n
+Bananneglacen	b a0 n a1 n ax0 g l a0 s ax0 n
 Bananneglacë	b a0 n a1 n ax0 g l a0 s
 Banannerepublik	b a0 n a1 n ax0 r ax0 p u0 b l i0 k
 Banannerepublicken	b a0 n a1 n ax0 r ax0 p u0 b l i0 k ax0 n
@@ -6127,8 +6060,8 @@ bändegs	b ae1 n d ax0 zz s
 bändegt	b ae1 n d ax0 zz t
 gebändegt	g ax0 b ae1 n d ax0 zz t
 Banderole	b an0 d ax0 r o1 l
-Banderolle	b an0 d ax0 r o1 l
-Banderollen	b an0 d ax0 r o1 l n
+Banderolle	b an0 d ax0 r o1 l ax0
+Banderollen	b an0 d ax0 r o1 l ax0 n
 Bandit	b a0 n d i1 t
 Banditten	b a0 n d i1 t ax0 n
 Banditte	b a0 n d i1 t ax0
@@ -6152,7 +6085,7 @@ Bänk	b ae1 ng k
 Bänke	b ae1 ng k ax0
 Bänken	b ae1 ng k ax0 n
 Bankdirectrice	b a1 ng k d i0 r ae0 k t r i0 s
-Bankdirectricen	b a1 ng k d i0 r ae0 k t r i0 s n
+Bankdirectricen	b a1 ng k d i0 r ae0 k t r i0 s ax0 n
 Bankdirectricë	b a1 ng k d i0 r ae0 k t r i0 s
 Bankdirekter	b a1 ng k d i0 r ae0 k t er0
 Bankdirekteren	b a1 ng k d i0 r ae0 k t ax0 r ax0 n
@@ -6237,7 +6170,7 @@ barbaresch	b a0 r b aa1 r ax0 sh
 barbaresche	b a0 r b aa1 r ax0 sh ax0
 Barbecue	b a1 r b ax0 k j uu0
 Barcode	b aa1 r k oo0 t
-Barcoden	b aa1 r k oo0 t n
+Barcoden	b aa1 r k oo0 d ax0 n
 Barcodë	b aa1 r k oo0 t
 Bärel	b aae1 r ax0 l
 Bäreldeng	b aae1 r ax0 l d e0 ng
@@ -6245,7 +6178,7 @@ Barista	b a0 r i1 s t aa0
 Baristaen	b a0 r i1 s t aa0 ax0 n
 Baristae	b a0 r i1 s t aa0 ax0
 Bariton	b a1 r i0 t on0
-Baritonen	b a1 r i0 t oo0 ax0 n
+Baritonen	b a1 r i0 t on0 ax0 n
 Baritonstëmm	b a1 r i0 t on0 sh t ax0 m
 Baritonstëmmen	b a1 r i0 t on0 sh t ax0 m ax0 n
 Baritonstëmme	b a1 r i0 t on0 sh t ax0 m ax0
@@ -6268,10 +6201,10 @@ Baronin	b a0 r oo1 n i0 n
 Baroninnen	b a0 r oo1 n i0 n ax0 n
 Baroninne	b a0 r oo1 n i0 n ax0
 Baronne	b a0 r o1 n
-Baronnen	b a0 r o1 n n
+Baronnen	b a0 r o1 n ax0 n
 Baronnë	b a0 r o1 n
 Barrage	b a0 r aa1 sh
-Barragen	b a0 r aa1 sh n
+Barragen	b a0 r aa1 zh ax0 n
 Barragë	b a0 r aa1 sh
 Barragëmatch	b a0 r aa1 zh ax0 m ae0 t sh
 Barragëmatcher	b a0 r aa1 zh ax0 m ae0 t sh er0
@@ -6281,13 +6214,13 @@ Barriär	b a1 r j aae0 r
 Barriäre	b a1 r j aae0 r ax0
 Barriären	b a1 r j aae0 r ax0 n
 Barrière	b a0 r j aae1 r
-Barrièren	b a0 r j aae1 r n
+Barrièren	b a0 r j aae1 r ax0 n
 Barrièrë	b a0 r j aae1 r
 Barrikad	b a0 r i0 k aa1 t
 Barrikade	b a0 r i0 k aa1 d ax0
 Barrikaden	b a0 r i0 k aa1 d ax0 n
 Barrique	b a0 r i1 k
-Barriquen	b a0 r i1 k n
+Barriquen	b a0 r i1 k ax0 n
 Barriquë	b a0 r i1 k ax1
 Bartreng	b a1 r t r e0 ng
 Basar	b a0 z aa1 r
@@ -6334,7 +6267,7 @@ Basketspillerinne	b a1 s k ae0 t sh p i0 l ax0 r i0 n ax0
 Bass	b a1 s
 Bäss	b ae1 s
 Basseng	b a1 s e0 ng
-Bassengen	b a1 s e10 ng ax0 n
+Bassengen	b a1 s e0 ng ax0 n
 Bassenge	b a1 s e0 ng ax0
 Bassgittar	b a1 s g i0 t aa0 r
 Bassgittaren	b a1 s g i0 t aa0 r ax0 n
@@ -6371,11 +6304,11 @@ Batteur	b a1 t ooe0 r
 Batteuren	b a1 t ooe0 r ax0 n
 Batteure	b a1 t ooe0 r ax0
 Batteuse	b a1 t yy0 s
-Batteusen	b a1 t yy0 s n
+Batteusen	b a1 t yy0 z ax0 n
 Batteusë	b a1 t yy0 s
 Batti	b a1 t ii0
-Battien	b a1 t ie0 n
-Battie	b a1 t ie0
+Battien	b a1 t ii0 ax0 n
+Battie	b a1 t ii0 ax0
 Batz	b a1 ts
 Bätz	b ae1 ts
 Bau	b aeu1
@@ -6386,7 +6319,7 @@ Bauaarbechterin	b au1 aa0 b ax0 ch t ax0 r i0 n
 Bauaarbechterinnen	b au1 aa0 b ax0 ch t ax0 r i0 n ax0 n
 Bauaarbechterinne	b au1 aa0 b ax0 ch t ax0 r i0 n ax0
 Baubranche	b au1 b r an0 sh
-Baubranchen	b au1 b r an0 sh n
+Baubranchen	b au1 b r an0 sh ax0 n
 Baubranchë	b au1 b r an0 sh
 Bauch	b aeu1 xh
 Bäich	b aei1 ch
@@ -6424,8 +6357,8 @@ Baugeneemegung	b au1 g ax0 n ee0 m ax0 zz u0 ng
 Baugeneemegungen	b au1 g ax0 n ee0 m ax0 zz u0 ng ax0 n
 Baugeneemegunge	b au1 g ax0 n ee0 m ax0 zz u0 ng ax0
 Bauhär	b au1 h aer0
-Bauhären	b au1 h aer0 ax0 n
-Bauhäre	b au1 h aer0 ax0
+Bauhären	b au1 h aer0 r ax0 n
+Bauhäre	b au1 h aer0 r ax0
 Bauingenieur	b au1 in0 zh e0 n j ooe0 r
 Bauingenieurin	b au1 in0 zh e0 n j ooe0 r i0 n
 Baukäschten	b au1 k ae0 sh t ax0 n
@@ -6548,8 +6481,8 @@ bechert	b ae1 ch er0 t
 gebechert	g ax0 b ae1 ch er0 t
 Bech-Maacher	b ae0 ch m aa1 xh er0
 Béchs	b e1 k s
-Béchsen	b e1 ch z ax0 n
-Béchse	b e1 ch z ax0
+Béchsen	b e1 k z ax0 n
+Béchse	b e1 k z ax0
 béchsen	b e1 k s ax0 n
 béchse	b e1 k s ax0
 béchs	b e1 k s
@@ -6676,9 +6609,8 @@ Bedrohunge	b ax0 d r oo1 u0 ng ax0
 bedrolech	b ax0 d r oo1 l ax0 ch
 bedroten	b ax0 d r oo1 t ax0 n
 Bedroung	b ax0 d r oo1 u0 ng
-Bedroung	b ax0 d r oo1 u0
-Bedroungen	b ax0 d r oo1 u0 ax0 n
-Bedrounge	b ax0 d r oo1 u0 ax0
+Bedroungen	b ax0 d r oo1 u0 ng ax0 n
+Bedrounge	b ax0 d r oo1 u0 ng ax0
 Bedruch	b ax0 d r u1 xh
 Bedruchsmasch	b ax0 d r u1 xh s m a0 sh
 Bedruchsmaschen	b ax0 d r u1 xh s m a0 sh ax0 n
@@ -6852,7 +6784,7 @@ begläichen	b ax0 g l aei1 ch ax0 n
 begläiche	b ax0 g l aei1 ch ax0
 beglach	b ax0 g l a1 xh
 begläich	b ax0 g l aei1 ch
-begläichs	b ax0 g l aei1 k s
+begläichs	b ax0 g l aei1 ch s
 begläicht	b ax0 g l aei1 ch t
 beglaubegen	b ax0 g l au1 b ax0 zz ax0 n
 beglaubege	b ax0 g l au1 b ax0 zz ax0
@@ -7129,8 +7061,8 @@ Bekanntheet	b ax0 k a1 n t h ee0 t
 bekanntlech	b ax0 k a1 n t l ax0 ch
 bekanntmaachen	b ax0 k a1 n t m aa0 xh ax0 n
 bekanntmaache	b ax0 k a1 n t m aa0 xh ax0
-bekanntgemaach	b ax0 k a1 n t zz ax0 m aa0 xh
-bekanntgemaacht	b ax0 k a1 n t zz ax0 m aa0 xh t
+bekanntgemaach	b ax0 k a1 n t g ax0 m aa0 xh
+bekanntgemaacht	b ax0 k a1 n t g ax0 m aa0 xh t
 Bekanntschaft	b ax0 k a1 n t sh a0 f t
 Bekanntschafte	b ax0 k a1 n t sh a0 f t ax0
 Bekanntschaften	b ax0 k a1 n t sh a0 f t ax0 n
@@ -7380,9 +7312,9 @@ Bëndel	b ax1 n d ax0 l
 Bëndelen	b ax1 n d ax0 l ax0 n
 Bëndele	b ax1 n d ax0 l ax0
 Benefice	b ax0 n ax0 f i1 s
-Beneficen	b ax0 n ax0 f i1 s n
+Beneficen	b ax0 n ax0 f i1 s ax0 n
 Beneficë	b ax0 n ax0 f i1 s
-Beneficer	b ax0 n ax0 f i1 s
+Beneficer	b ax0 n ax0 f i1 s er0
 Benefiss	b ax0 n ax0 f i1 s
 Benefissen	b ax0 n ax0 f i1 s ax0 n
 Benefisse	b ax0 n ax0 f i1 s ax0
@@ -7456,8 +7388,7 @@ Bensinnspräis	b ae0 n z i1 n s p r aei0 s
 Bensinnspräisser	b ae0 n z i1 n s p r aei0 s er0
 Bensinnsstatioun	b ae0 n z i1 n s sh t a0 s j o0 w n
 Bensinnsstëft	b ae0 n z i1 n s sh t ax0 f t
-Bensinnsstëft	b ae0 n z i1 n s sh t ax0
-Bensinnsstëfter	b ae0 n z i1 n s sh t ax0 er0
+Bensinnsstëfter	b ae0 n z i1 n s sh t ax0 f t er0
 Bensinnstax	b ae0 n z i1 n s t a0 k s
 Bensinnstaxen	b ae0 n z i1 n s t a0 k s ax0 n
 Bensinnstaxe	b ae0 n z i1 n s t a0 k s ax0
@@ -7473,7 +7404,6 @@ beonrouegen	b ax0 o1 n r o0 w ax0 zz ax0 n
 beonrouege	b ax0 o1 n r o0 w ax0 zz ax0
 beonroueg	b ax0 o1 n r o0 w ax0 ch
 beonrouegs	b ax0 o1 n r o0 w ax0 zz s
-beonrouegt	b ax0 o1 n r o0 w ax0 zz t
 beonrouegend	b ax0 o1 n r o0 w ax0 zz ax0 n t
 beonrouegt	b ax0 o1 n r o0 w ax0 ch t
 beootmen	b ax0 oo1 t m ax0 n
@@ -7527,8 +7457,8 @@ bereeterklären	b ax0 r ee1 d er0 k l aae0 r ax0 n
 bereeterkläre	b ax0 r ee1 d er0 k l aae0 r ax0
 bereethalen	b ax0 r ee1 t h aa0 l ax0 n
 bereethale	b ax0 r ee1 t h aa0 l ax0
-bereetgehal	b ax0 r ee1 t zz ax0 h a0 l
-bereetgehalen	b ax0 r ee1 t zz ax0 h aa0 l ax0 n
+bereetgehal	b ax0 r ee1 t g ax0 h a0 l
+bereetgehalen	b ax0 r ee1 t g ax0 h aa0 l ax0 n
 Bereetschaft	b ax0 r ee1 t sh a0 f t
 Bereetschaftsdéngscht	b ax0 r ee1 t sh a0 f ts d e0 ng sh t
 Bereetschaftsdéngschter	b ax0 r ee1 t sh a0 f ts d e0 ng sh t er0
@@ -7595,8 +7525,8 @@ berouen	b ax0 r o1 w ax0 n
 beroue	b ax0 r o1 w ax0
 berout	b ax0 r o1 w t
 Berri	b aae1 r ii0
-Berrien	b aae1 r ie0 n
-Berrie	b aae1 r ie0
+Berrien	b aae1 r ii0 ax0 n
+Berrie	b aae1 r ii0 ax0
 berücksichtegen	b ax0 r y1 k z i0 ch t ax0 zz ax0 n
 berücksichtege	b ax0 r y1 k z i0 ch t ax0 zz ax0
 berücksichteg	b ax0 r y1 k z i0 ch t ax0 ch
@@ -7840,7 +7770,7 @@ Bëschzecken	b ax1 sh ts ae0 k ax0 n
 beseechen	b ax0 z ee1 ch ax0 n
 beseeche	b ax0 z ee1 ch ax0
 beseech	b ax0 z ee1 ch
-beseechs	b ax0 z ee1 k s
+beseechs	b ax0 z ee1 ch s
 beseecht	b ax0 z ee1 ch t
 bëseleg	b ax1 z ax0 l ax0 ch
 bëselen	b ax1 z ax0 l ax0 n
@@ -7874,7 +7804,7 @@ Besetzung	b ax0 z ae1 ts u0 ng
 besichen	b ax0 z i1 ch ax0 n
 besiche	b ax0 z i1 ch ax0
 besich	b ax0 z i1 ch
-besichs	b ax0 z i1 k s
+besichs	b ax0 z i1 ch s
 besicht	b ax0 z i1 ch t
 besichtegen	b ax0 z i1 ch t ax0 zz ax0 n
 besichtege	b ax0 z i1 ch t ax0 zz ax0
@@ -8032,7 +7962,6 @@ besuergen	b ax0 z uer1 zz ax0 n
 besuerge	b ax0 z uer1 zz ax0
 besuerg	b ax0 z uer1 ch
 besuergs	b ax0 z uer1 zz s
-besuergt	b ax0 z uer1 zz t
 besuergt	b ax0 z uer1 ch t
 betitelen	b ax0 t i1 t ax0 l ax0 n
 betitele	b ax0 t i1 t ax0 l ax0
@@ -8050,10 +7979,10 @@ Bëtongsmauer	b ax1 t o0 ng s m au0 er0
 Bëtongsmaueren	b ax1 t o0 ng s m au0 ax0 r ax0 n
 Bëtongsmauere	b ax1 t o0 ng s m au0 ax0 r ax0
 Bëtonneuse	b ax1 t o0 n yy0 s
-Bëtonneusen	b ax1 t o0 n yy0 s n
+Bëtonneusen	b ax1 t o0 n yy0 z ax0 n
 Bëtonneusë	b ax1 t o0 n yy0 s
 Bëtonnière	b ax1 t o0 n j aae0 r
-Bëtonnièren	b ax1 t o0 n j aae0 r n
+Bëtonnièren	b ax1 t o0 n j aae0 r ax0 n
 Bëtonnièrë	b ax1 t o0 n j aae0 r
 Bëtonsmauer	b ax1 t on0 s m au0 er0
 Bëtonsmauere	b ax1 t on0 s m au0 ax0 r ax0
@@ -8085,7 +8014,7 @@ betreis	b ax0 t r ai1 s
 betreit	b ax0 t r ai1 t
 Betreiung	b ax0 t r ai1 u0 ng
 Betreiungsservice	b ax0 t r ai1 u0 ng s aae0 r v i0 s
-Betreiungsservicer	b ax0 t r ai1 u0 ng s aae0 r v i0 s
+Betreiungsservicer	b ax0 t r ai1 u0 ng s aae0 r v i0 s er0
 Betreiungsstruktur	b ax0 t r ai1 u0 ng s sh t r u0 k t uer0
 Betrib	b ax0 t r ii1 p
 Betriber	b ax0 t r ii1 b er0
@@ -8223,7 +8152,7 @@ bewërfs	b ax0 v aae1 r f s
 bewerfs	b ax0 v aae1 r f s
 bewërft	b ax0 v aae1 r f t
 bewerft	b ax0 v aae1 r f t
-beworf	b ax0 v o1 r r f
+beworf	b ax0 v o1 r f
 bewierken	b ax0 v ier1 k ax0 n
 bewierke	b ax0 v ier1 k ax0
 bewierk	b ax0 v ier1 k
@@ -8305,10 +8234,10 @@ Biber	b ii1 b er0
 Biberen	b ii1 b ax0 r ax0 n
 Bibere	b ii1 b ax0 r ax0
 Biberon	b i1 b ax0 r on0
-Biberonen	b i1 b ax0 r oo0 ax0 n
-Biberone	b i1 b ax0 r oo0 ax0
+Biberonen	b i1 b ax0 r on0 ax0 n
+Biberone	b i1 b ax0 r on0 ax0
 Bibliothecaire	b i0 b l j o0 t e0 k aae1 r
-Bibliothecairen	b i0 b l j o0 t e0 k aae1 r n
+Bibliothecairen	b i0 b l j o0 t e0 k aae1 r ax0 n
 Bibliothecairë	b i0 b l j o0 t e0 k aae1 r
 Bibliothecairin	b i0 b l j o0 t e0 k aae1 r i0 n
 Bibliothecairinnen	b i0 b l j o0 t e0 k aae1 r i0 n ax0 n
@@ -8355,8 +8284,8 @@ bitt	b i1 t
 bitts	b i1 t s
 gebueden	g ax0 b ue1 d ax0 n
 Biddi	b i1 d ii0
-Biddien	b i1 d ie0 n
-Biddie	b i1 d ie0
+Biddien	b i1 d ii0 ax0 n
+Biddie	b i1 d ii0 ax0
 Biddong	b i1 d o0 ng
 Biddongen	b i1 d o0 ng ax0 n
 Biddonge	b i1 d o0 ng ax0
@@ -8364,8 +8293,8 @@ Bidet	b i1 d ee0
 Bideten	b i1 d ee0 ax0 n
 Bidete	b i1 d ee0 ax0
 Bidon	b i1 d on0
-Bidone	b i1 d oo0 ax0
-Bidonen	b i1 d oo0 ax0 n
+Bidone	b i1 d on0 ax0
+Bidonen	b i1 d on0 ax0 n
 Bidscht	b i1 d sh t
 Bieberech	b ie1 b ax0 r ax0 ch
 Biebereg	b ie1 b ax0 r ax0 ch
@@ -8409,8 +8338,8 @@ biergan	b ier0 zz a1 n
 bierga	b ier0 zz a1
 biergaus	b ier0 zz aeu1 s
 Biergcourse	b ier1 ch k u0 r s
-Biergcourssen	b ier1 ch k u0 r s n
-Biergcoursse	b ier1 ch k u0 r s
+Biergcourssen	b ier1 ch k u0 r s ax0 n
+Biergcoursse	b ier1 ch k u0 r s ax0
 Biergdierfchen	b ier1 ch d ier0 f ch ax0 n
 Biergdierfche	b ier1 ch d ier0 f ch ax0
 Biergduerf	b ier1 ch d uer0 f
@@ -8452,8 +8381,8 @@ Biergsteigerin	b ier1 ch sh t ai0 zz ax0 r i0 n
 Biergsteigerinnen	b ier1 ch sh t ai0 zz ax0 r i0 n ax0 n
 Biergsteigerinne	b ier1 ch sh t ai0 zz ax0 r i0 n ax0
 Biergtour	b ier1 ch t uer0
-Biergtouren	b ier1 ch t uer0 ax0 n
-Biergtoure	b ier1 ch t uer0 ax0
+Biergtouren	b ier1 ch t uer0 r ax0 n
+Biergtoure	b ier1 ch t uer0 r ax0
 Bierk	b ier1 k
 Bierke	b ier1 k ax0
 Bierken	b ier1 k ax0 n
@@ -8485,8 +8414,8 @@ Bigelen	b i1 zz ax0 l ax0 n
 Bigele	b i1 zz ax0 l ax0
 Bigelbaach	b i1 zz ax0 l b aa0 xh
 Bigoudi	b i1 g u0 d ii0
-Bigoudien	b i1 g u0 d ie0 n
-Bigoudie	b i1 g u0 d ie0
+Bigoudien	b i1 g u0 d ii0 ax0 n
+Bigoudie	b i1 g u0 d ii0 ax0
 biiblesch	b ii1 b l ax0 sh
 biichten	b ii1 ch t ax0 n
 biichte	b ii1 ch t ax0
@@ -8508,13 +8437,13 @@ Bijou	b i1 zh uu0
 Bijouen	b i1 zh uu0 ax0 n
 Bijoue	b i1 zh uu0 ax0
 Bijouterie	b i0 zh u0 t ax0 r ii1
-Bijouterien	b i0 zh u0 t ax0 r ii1 n
+Bijouterien	b i0 zh u0 t ax0 r ii1 ax0 n
 Bijouterië	b i0 zh u0 t ax0 r ii1 ax1
 Bijoutier	b i0 zh u1 t j ee0
 Bijoutière	b i0 zh u1 t j aae0 r
 Bikini	b i0 k ii1 n ii0
-Bikinien	b i0 k ii1 n ie0 n
-Bikinie	b i0 k ii1 n ie0
+Bikinien	b i0 k ii1 n ii0 ax0 n
+Bikinie	b i0 k ii1 n ii0 ax0
 bilabial	b ii0 l a0 b j aa1 l
 Bilan	b i1 l aa0 n
 Bilanen	b i1 l aa0 n ax0 n
@@ -8535,8 +8464,8 @@ Bildschierm	b i1 l t sh ier0 m
 Bildschiermer	b i1 l t sh ier0 m er0
 Bildung	b i1 l d u0 ng
 Bildungselite	b i1 l d u0 ng s e0 l i0 t
-Bildungselitten	b i1 l d u0 ng s e0 l i0 t n
-Bildungselitte	b i1 l d u0 ng s e0 l i0 t
+Bildungselitten	b i1 l d u0 ng s e0 l i0 t ax0 n
+Bildungselitte	b i1 l d u0 ng s e0 l i0 t ax0
 Bildungselitt	b i1 l d u0 ng z e0 l i0 t
 Bildungswee	b i1 l d u0 ng s v ee0
 Bildungsweeër	b i1 l d u0 ng s v ee0 er1
@@ -8606,11 +8535,11 @@ Biogas	b ii1 o0 g aa0 s
 Biogeméis	b ii1 o0 g ax0 m ei0 s
 biografesch	b i0 o0 g r aa0 f ax1 sh
 Biografie	b i0 o0 g r a0 f ii1
-Biografien	b i0 o0 g r a0 f ii1 n
+Biografien	b i0 o0 g r a0 f ii1 ax0 n
 Biografië	b i0 o0 g r a0 f ii1 ax1
 biographesch	b i0 o0 g r aa1 f ax0 sh
 Biographie	b i0 o0 g r a0 f ii1
-Biographien	b i0 o0 g r a0 f ii1 n
+Biographien	b i0 o0 g r a0 f ii1 ax0 n
 Biographië	b i0 o0 g r a0 f ii1 ax1
 biologesch	b i0 o0 l oo1 g ax0 sh
 biologesche	b i0 o0 l oo1 g ax0 sh ax0
@@ -8623,7 +8552,7 @@ Biologiescoursë	b i0 o0 l o0 zh ii1 s k uer0 ax1
 biomeetresch	b i0 o0 m ee1 t r ax0 sh
 biometresch	b i0 o0 m ee1 t r ax0 sh
 Biopsie	b i0 o0 p s ii1
-Biopsien	b i0 o0 p s ii1 n
+Biopsien	b i0 o0 p s ii1 ax0 n
 Biopsië	b i0 o0 p s ii1 ax1
 Biotop	b i0 o0 t oo1 p
 Biotopen	b i0 o0 t oo1 p ax0 n
@@ -8699,7 +8628,7 @@ Bläivergëftung	b l aei1 f er0 g ax0 f t u0 ng
 Bläivergëftungen	b l aei1 f er0 g ax0 f t u0 ng ax0 n
 Bläivergëftunge	b l aei1 f er0 g ax0 f t u0 ng ax0
 Blamage	b l a0 m aa1 sh
-Blamagen	b l a0 m aa1 sh n
+Blamagen	b l a0 m aa1 zh ax0 n
 Blamagë	b l a0 m aa1 sh
 blaméieren	b l a0 m ei1 ax0 r ax0 n
 blaméiere	b l a0 m ei1 ax0 r ax0
@@ -8712,8 +8641,8 @@ blanchéier	b l an0 sh ei1 er0
 blanchéiers	b l an0 sh ei1 er0 s
 blanchéiert	b l an0 sh ei1 er0 t
 Blani	b l aa1 n ii0
-Blanien	b l aa1 n ie0 n
-Blanie	b l aa1 n ie0
+Blanien	b l aa1 n ii0 ax0 n
+Blanie	b l aa1 n ii0 ax0
 blann	b l a1 n
 blanne	b l a1 n ax0
 Blannen	b l a1 n ax0 n
@@ -8721,7 +8650,7 @@ Blannt	b l a1 n t
 blannemännches	b l a1 n e0 m ae0 n ch ax0 s
 blannemännerches	b l a1 n e0 m ae0 n er0 ch ax0 s
 Blanquette	b l an1 k ae0 t
-Blanquetten	b l an1 k ae0 t n
+Blanquetten	b l an1 k ae0 t ax0 n
 Blanquettë	b l an1 k ae0 t
 blären	b l aae1 r ax0 n
 bläre	b l aae1 r ax0
@@ -8738,15 +8667,15 @@ Bläung	b l aae1 u0 ng
 Bläungen	b l aae1 u0 ng ax0 n
 Bläunge	b l aae1 u0 ng ax0
 Blazer	b l ei1 z er0
-Blazeren	b l a1 z ax0 r ax0 n
-Blazere	b l a1 z ax0 r ax0
+Blazeren	b l ei1 z ax0 r ax0 n
+Blazere	b l ei1 z ax0 r ax0
 Blech	b l ae1 ch
 Blechblosinstrument	b l ae1 ch b l oo0 z i0 n s t r u0 m ae0 n t
 Blechblosinstrumenter	b l ae1 ch b l oo0 z i0 n s t r u0 m ae0 n t er0
 blechen	b l ae1 ch ax0 n
 bleche	b l ae1 ch ax0
 blech	b l ae1 ch
-blechs	b l ae1 k s
+blechs	b l ae1 ch s
 blecht	b l ae1 ch t
 geblecht	g ax0 b l ae1 ch t
 Blechschléier	b l ae1 ch sh l ei0 er0
@@ -8758,7 +8687,7 @@ Blécker	b l e1 k er0
 bleech	b l ee1 ch
 bleechen	b l ee1 ch ax0 n
 bleeche	b l ee1 ch ax0
-bleechs	b l ee1 k s
+bleechs	b l ee1 ch s
 bleecht	b l ee1 ch t
 gebleecht	g ax0 b l ee1 ch t
 Blees	b l ee1 s
@@ -8819,8 +8748,8 @@ Blessgänse	b l ae1 s g ae0 n z ax0
 Blesshong	b l ae1 s h o0 ng
 Blesshénger	b l ae1 s h e0 ng er0
 Blessur	b l ae0 s uer1
-Blessuren	b l ae0 s uu1 ax0 n
-Blessure	b l ae0 s uu1 ax0
+Blessuren	b l ae0 s uu1 r ax0 n
+Blessure	b l ae0 s uu1 r ax0
 Blëtz	b l ax1 ts
 Blëtzer	b l ax1 ts er0
 blëtzen	b l ax1 ts ax0 n
@@ -8904,8 +8833,8 @@ Blosenentzündung	b l oo1 z ax0 n ae0 n ts y0 n d u0 ng
 Blosenentzündungen	b l oo1 z ax0 n ae0 n ts y0 n d u0 ng ax0 n
 Blosenentzündunge	b l oo1 z ax0 n ae0 n ts y0 n d u0 ng ax0
 Blouson	b l uu1 z on0
-Blousonen	b l uu1 z oo0 ax0 n
-Blousone	b l uu1 z oo0 ax0
+Blousonen	b l uu1 z on0 ax0 n
+Blousone	b l uu1 z on0 ax0
 blouss	b l o1 w s
 Blousse	b l o1 w s ax0
 bloussen	b l o1 w s ax0 n
@@ -9071,7 +9000,7 @@ Bomche	b oo1 m ch ax0
 Bomecht	b oo1 m ax0 ch t
 Bomi	b oo1 m ii0
 Bomien	b oo1 m ii0 ax0 n
-Bomie	b oo1 m ie0
+Bomie	b oo1 m ii0 ax0
 Bomillen	b oo1 m i0 l ax0 n
 Bomille	b oo1 m i0 l ax0
 Bomm	b o1 m
@@ -9092,10 +9021,10 @@ Bommenalarme	b o1 m ax0 n a0 l a0 r m ax0
 Bommesplitter	b o1 m ax0 sh p l i0 t er0
 bon	b on1
 Bonbon	b on1 b on0
-Bonbonen	b on1 b oo0 ax0 n
-Bonbone	b on1 b oo0 ax0
+Bonbonen	b on1 b on0 ax0 n
+Bonbone	b on1 b on0 ax0
 Bonbonnière	b on1 b o0 n j aae0 r
-Bonbonnièren	b on1 b o0 n j aae0 r n
+Bonbonnièren	b on1 b o0 n j aae0 r ax0 n
 Bonbonnièrë	b on1 b o0 n j aae0 r
 Bond	b o1 n t
 Bonten	b o1 n t ax0 n
@@ -9111,8 +9040,8 @@ Bongerten	b o1 ng er0 t ax0 n
 Bongerte	b o1 ng er0 t ax0
 Bongo	b o1 ng g oo0
 Boni	b oo1 n ii0
-Bonien	b oo1 n ie0 n
-Bonie	b oo1 n ie0
+Bonien	b oo1 n ii0 ax0 n
+Bonie	b oo1 n ii0 ax0
 Bonifatius	b o0 n i0 f aa1 ts j u0 s
 Bonjour	b on0 zh uer1
 Bonjoure	b on0 zh uer1 ax0
@@ -9157,8 +9086,8 @@ Bopaen	b oo1 p aa0 ax0 n
 Bopchen	b oo1 p ch ax0 n
 Bopche	b oo1 p ch ax0
 Bopi	b oo1 p ii0
-Bopien	b oo1 p ie0 n
-Bopie	b oo1 p ie0
+Bopien	b oo1 p ii0 ax0 n
+Bopie	b oo1 p ii0 ax0
 Bor	b oo1 r
 Bord	b oo1 r
 Borden	b oo1 r ax0 n
@@ -9169,7 +9098,7 @@ Bordür	b o1 r d yy0 r
 Bordüren	b o1 r d yy0 r ax0 n
 Bordüre	b o1 r d yy0 r ax0
 Bordure	b o1 r d yy0 r
-Borduren	b o1 r d yy0 r n
+Borduren	b o1 r d yy0 r ax0 n
 Bordurë	b o1 r d u0 r
 Borkenkäfer	b o1 r k ax0 n k aae0 f er0
 Borkenkäferen	b o1 r k ax0 n k aae0 f ax0 r ax0 n
@@ -9210,11 +9139,11 @@ Botswanerinnen	b o1 ts v aa0 n ax0 r i0 n ax0 n
 Botswanerinne	b o1 ts v aa0 n ax0 r i0 n ax0
 botswanesch	b o0 ts v aa1 n ax0 sh
 Bott	b o1 t
-Botte	b o1 t
+Botte	b o1 t ax0
 Botten	b o1 t ax0 n
 Botter	b o1 t er0
 Bottercrème	b o1 t er0 k r aae0 m
-Bottercrèmen	b o1 t er0 k r aae0 m n
+Bottercrèmen	b o1 t er0 k r aae0 m ax0 n
 Bottercrèmë	b o1 t er0 k r aae0 m
 Bottercrèmeskuch	b o1 t er0 k r aae0 m s k u0 xh
 Bottercrèmeskuchen	b o1 t er0 k r aae0 m s k u0 xh ax0 n
@@ -9274,14 +9203,14 @@ bougéiers	b u0 zh ei1 er0 s
 bougéiert	b u0 zh ei1 er0 t
 Bougie	b u1 zh ii0
 Bougië	b u1 zh ii0 ax1
-Bougien	b u1 zh ii0 n
+Bougien	b u1 zh ii0 ax0 n
 Bouillon	b u1 j on0
 Bouillonen	b u1 j on0 ax0 n
 Bouillone	b u1 j on0 ax0
 Boukels	b o1 w k ax0 l s
 Boule	b uu1 l
 Boulette	b u1 l ae0 t
-Bouletten	b u1 l ae0 t n
+Bouletten	b u1 l ae0 t ax0 n
 Boulettë	b u1 l ae0 t
 Boulevard	b u1 l v aa0 r
 Boulevarden	b u1 l ax0 v aa0 r ax0 n
@@ -9307,8 +9236,8 @@ Bourrelet	b u1 r ax0 l ee0
 Bourreleten	b u1 r ax0 l ee0 ax0 n
 Bourrelete	b u1 r ax0 l ee0 ax0
 Bourse	b u1 r s
-Bourssen	b u1 r s n
-Boursse	b u1 r s
+Bourssen	b u1 r s ax0 n
+Boursse	b u1 r s ax0
 Bous	b uu1 s
 Bouschéissen	b o1 w sh ei0 s ax0 n
 Bouschéisse	b o1 w sh ei0 s ax0
@@ -9318,14 +9247,14 @@ Bouschéisserinnen	b o1 w sh ei0 s ax0 r i0 n ax0 n
 Bouschéisserinne	b o1 w sh ei0 s ax0 r i0 n ax0
 Bouss	b o1 w s
 Boutique	b u0 t i1 k
-Boutiquen	b u0 t i1 k n
+Boutiquen	b u0 t i1 k ax0 n
 Boutiquë	b u0 t i1 k ax1
 bowlen	b o1 w l ax0 n
 bowle	b o1 w l ax0
 bowl	b o1 w l ax0
 bowls	b o1 w l ax0
-bowlt	b o1 w l ax0
-gebowlt	g ax0 b o1 w l ax0
+bowlt	b o1 w l t
+gebowlt	g ax0 b o1 w l t
 Bowling	b o1 w l i0 ng
 Box	b o1 k s
 Boxen	b o1 k s ax0 n
@@ -9333,7 +9262,7 @@ Boxe	b o1 k s ax0
 Boxebeen	b o1 k s ax0 b ee0 n
 Boxebee	b o1 k s ax0 b ee0
 Boxecostume	b o0 k s ax0 k o1 s t y0 m
-Boxecostumer	b o0 k s ax0 k o1 s t y0 m
+Boxecostumer	b o0 k s ax0 k o1 s t y0 m er0
 Boxecostumë	b o0 k s ax0 k o1 s t u0 m
 Boxekostüm	b o0 k s ax0 k o1 s t y0 m
 Boxekostümer	b o0 k s ax0 k o1 s t y0 m er0
@@ -9397,7 +9326,7 @@ bradéier	b r a0 d ei1 er0
 bradéiers	b r a0 d ei1 er0 s
 bradéiert	b r a0 d ei1 er0 t
 Braderie	b r a0 d e0 r ii1
-Braderien	b r a0 d e0 r ii1 n
+Braderien	b r a0 d e0 r ii1 ax0 n
 Braderië	b r a0 d e0 r ii1 ax1
 Bräi	b r aei1
 Braille	b r ai1
@@ -9416,7 +9345,7 @@ Brancard	b r an1 k aa0 r
 Brancarden	b r an1 k aa0 r ax0 n
 Brancarde	b r an1 k aa0 r ax0
 Branche	b r an1 sh
-Branchen	b r an1 sh n
+Branchen	b r an1 sh ax0 n
 Branchë	b r an1 sh
 Brand	b r a1 n t
 Bränn	b r ae1 n
@@ -9447,7 +9376,7 @@ brasilianesch	b r a0 z i0 l j aa1 n ax0 sh
 Brasilien	b r a0 z ii1 l ie0 n
 Brasilie	b r a0 z ii1 l ie0
 Brasserie	b r a0 s ax0 r ii1
-Brasserien	b r a0 s ax0 r ii1 n
+Brasserien	b r a0 s ax0 r ii1 ax0 n
 Brasserië	b r a0 s ax0 r ii1 ax1
 Bratsch	b r a1 t sh
 Bratschen	b r a1 t sh ax0 n
@@ -9506,8 +9435,8 @@ Brautbouquet	b r aeu1 t b u0 k ee0
 Brautbouqueten	b r aeu1 t b u0 k ee0 ax0 n
 Brautbouquete	b r aeu1 t b u0 k ee0 ax0
 Brautbucki	b r aeu1 t b u0 k ii0
-Brautbuckien	b r aeu1 t b u0 k ie0 n
-Brautbuckie	b r aeu1 t b u0 k ie0
+Brautbuckien	b r aeu1 t b u0 k ii0 ax0 n
+Brautbuckie	b r aeu1 t b u0 k ii0 ax0
 Brautint	b r aeu1 t i0 n t
 Brautinten	b r aeu1 t i0 n t ax0 n
 Brautinte	b r aeu1 t i0 n t ax0
@@ -9541,8 +9470,8 @@ Breetflillekefliedermais	b r ee1 t f l i0 l e0 k ax0 f l ie0 d er0 m ai0 s
 breetgefächert	b r ee1 t g ax0 f ae0 ch er0 t
 breetmaachen	b r ee1 t m aa0 xh ax0 n
 breetmaache	b r ee1 t m aa0 xh ax0
-breetgemaach	b r ee1 t zz ax0 m aa0 xh
-breetgemaacht	b r ee1 t zz ax0 m aa0 xh t
+breetgemaach	b r ee1 t g ax0 m aa0 xh
+breetgemaacht	b r ee1 t g ax0 m aa0 xh t
 breetschloen	b r ee1 t sh l oo0 ax0 n
 breetschloe	b r ee1 t sh l oo0 ax0
 Bréidelt	b r ei1 d ax0 l t
@@ -9600,7 +9529,7 @@ Bremsplackett	b r ae1 m s p l a0 k ae0 t
 Bremsplackette	b r ae1 m s p l a0 k ae0 t ax0
 Bremsplacketten	b r ae1 m s p l a0 k ae0 t ax0 n
 Bremsplaquette	b r ae1 m s p l a0 k ae0 t
-Bremsplaquetten	b r ae1 m s p l a0 k ae0 t n
+Bremsplaquetten	b r ae1 m s p l a0 k ae0 t ax0 n
 Bremsplaquettë	b r ae1 m s p l a0 k ae0 t
 Bremsscheif	b r ae1 m s sh ai0 f
 Bremsscheiwen	b r ae1 m s sh ai0 v ax0 n
@@ -9678,8 +9607,8 @@ Brickett	b r i1 k ae0 t
 Bricketten	b r i1 k ae0 t ax0 n
 Brickette	b r i1 k ae0 t ax0
 Bricki	b r i1 k ii0
-Brickien	b r i1 k ie0 n
-Brickie	b r i1 k ie0
+Brickien	b r i1 k ii0 ax0 n
+Brickie	b r i1 k ii0 ax0
 bricoléieren	b r i0 k o0 l ei1 ax0 r ax0 n
 bricoléiere	b r i0 k o0 l ei1 ax0 r ax0
 bricoléier	b r i0 k o0 l ei1 er0
@@ -9716,7 +9645,7 @@ Brietchen	b r ie1 t ch ax0 n
 Brietche	b r ie1 t ch ax0
 Brigang	b r i1 g a0 ng
 Brigange	b r i1 g a0 ng ax0
-Brigangen	b r i1 g an0 ax0 n
+Brigangen	b r i1 g a0 ng ax0 n
 brigelen	b r i1 zz ax0 l ax0 n
 brigele	b r i1 zz ax0 l ax0
 brigel	b r i1 zz ax0 l
@@ -9731,7 +9660,7 @@ Brillek	b r i1 l e0 k
 Brilleke	b r i1 l e0 k ax0
 Brilleken	b r i1 l e0 k ax0 n
 Brioche	b r ii1 o0 sh
-Briochen	b r ii1 o0 sh n
+Briochen	b r ii1 o0 sh ax0 n
 Briochë	b r ii1 o0 sh
 Briosch	b r ii1 o0 sh
 Briosche	b r ii1 o0 sh ax0
@@ -9757,7 +9686,7 @@ Brochbude	b r o1 xh b uu0 d ax0
 Brochdeel	b r o1 xh d ee0 l
 Brochdeeler	b r o1 xh d ee0 l er0
 Broche	b r o1 sh
-Brochen	b r o1 sh n
+Brochen	b r o1 sh ax0 n
 Brochë	b r o1 sh
 brochéieren	b r o0 sh ei1 ax0 r ax0 n
 brochéiere	b r o0 sh ei1 ax0 r ax0
@@ -9765,10 +9694,10 @@ brochéier	b r o0 sh ei1 er0
 brochéiers	b r o0 sh ei1 er0 s
 brochéiert	b r o0 sh ei1 er0 t
 Brochette	b r o1 sh ae0 t
-Brochetten	b r o1 sh ae0 t n
+Brochetten	b r o1 sh ae0 t ax0 n
 Brochettë	b r o1 sh ae0 t
 Brochure	b r o0 sh yy1 r
-Brochuren	b r o0 sh yy1 r n
+Brochuren	b r o0 sh yy1 r ax0 n
 Brochurë	b r o0 sh u1 r
 Brockelchen	b r o1 k ax0 l ch ax0 n
 Brockelche	b r o1 k ax0 l ch ax0
@@ -9785,7 +9714,7 @@ broots	b r oo1 t s
 brot	b r oo1 t
 gebroden	g ax0 b r oo1 d ax0 n
 Broderie	b r o0 d ax0 r ii1
-Broderien	b r o0 d ax0 r ii1 n
+Broderien	b r o0 d ax0 r ii1 ax0 n
 Broderië	b r o0 d ax0 r ii1 ax1
 Brokkoli	b r o1 k o0 l ii0
 Brom	b r oo1 m
@@ -9795,7 +9724,7 @@ Bronchialkarzinomen	b r o0 n sh j aa1 l k a0 r ts i0 n oo0 m ax0 n
 Bronchialkarzinome	b r o0 n sh j aa1 l k a0 r ts i0 n oo0 m ax0
 Bronchite	b r on0 n sh i1 t
 Bronchoskopie	b r o0 ng k o0 s k oo0 p ii1
-Bronchoskopien	b r o0 ng k o0 s k oo0 p ii1 n
+Bronchoskopien	b r o0 ng k o0 s k oo0 p ii1 ax0 n
 Bronchoskopië	b r o0 ng k o0 s k oo0 p ii1 ax1
 brong	b r o1 ng
 Brongbrëschtchen	b r o1 ng b r ax0 sh t ch ax0 n
@@ -9849,8 +9778,8 @@ Broschtwirbel	b r o1 sh t v i0 r b ax0 l
 Broschtwirbelen	b r o1 sh t v i0 r b ax0 l ax0 n
 Broschtwirbele	b r o1 sh t v i0 r b ax0 l ax0
 Broschür	b r o0 sh yer1
-Broschüre	b r o0 sh yer1 ax0
-Broschüren	b r o0 sh yer1 ax0 n
+Broschüre	b r o0 sh yy1 r ax0
+Broschüren	b r o0 sh yy1 r ax0 n
 broseleg	b r o1 z ax0 l ax0 ch
 broselen	b r oo1 z ax0 l ax0 n
 brosele	b r oo1 z ax0 l ax0
@@ -9883,8 +9812,8 @@ Broutschéiss	b r o0 w t sh ei1 s
 Broutschéissen	b r o0 w t sh ei1 s ax0 n
 Broutschéisse	b r o0 w t sh ei1 s ax0
 Browser	b r au1 z er0
-Browseren	b r au1 z er0 r ax0 n
-Browsere	b r au1 z er0 r ax0
+Browseren	b r au1 z ax0 r ax0 n
+Browsere	b r au1 z ax0 r ax0
 Browserfënster	b r au1 z er0 f ax0 n s t er0
 Bruch	b r u1 xh
 Bruchbud	b r u1 xh b uu0 t
@@ -9934,7 +9863,7 @@ Brutalitéit	b r u0 t a0 l i0 t ei1 t
 Brutalitéiten	b r u0 t a0 l i0 t ei1 t ax0 n
 Brute	b r y1 t
 Brutten	b r y1 t ax0 n
-Brutte	b r u1 t
+Brutte	b r y1 t ax0
 brutschelen	b r u1 t sh ax0 l ax0 n
 brutschele	b r u1 t sh ax0 l ax0
 brutschel	b r u1 t sh ax0 l
@@ -9958,7 +9887,7 @@ gebrutzelt	g ax0 b r u1 ts ax0 l t
 Buch	b u1 xh
 Bicher	b i1 ch er0
 Bûche	b yy1 ch
-Bûchen	b yy1 ch n
+Bûchen	b yy1 ch ax0 n
 Bûchë	b yy1 ch
 buchen	b u1 xh ax0 n
 buche	b u1 xh ax0
@@ -9971,8 +9900,8 @@ Buchpräis	b u1 xh p r aei0 s
 Buchpräisser	b u1 xh p r aei0 s er0
 Buckels	b u1 k ax0 l s
 Bucki	b u1 k ii0
-Buckien	b u1 k ie0 n
-Buckie	b u1 k ie0
+Buckien	b u1 k ii0 ax0 n
+Buckie	b u1 k ii0 ax0
 Bud	b uu1 t
 Buden	b uu1 d ax0 n
 Bude	b uu1 d ax0
@@ -10023,7 +9952,6 @@ Buedzëmmerdier	b ue1 ts ax0 m er0 d ier0
 Buedzëmmerdieren	b ue1 ts ax0 m er0 d ie0 r ax0 n
 Buedzëmmerdiere	b ue1 ts ax0 m er0 d ie0 r ax0
 Buer	b uer1
-Buerer	b ue1 r er0
 Bueren	b ue1 r ax0 n
 Buere	b uer1 r ax0
 buerbes	b uer1 b ax0 s
@@ -10080,8 +10008,8 @@ Bugger	b u1 g er0
 Buggere	b u1 g ax0 r ax0
 Buggeren	b u1 g ax0 r ax0 n
 Buggi	b u1 g i0
-Buggien	b u1 g ie0 n
-Buggie	b u1 g ie0
+Buggien	b u1 g i0 ax0 n
+Buggie	b u1 g i0 ax0
 bugséieren	b u0 k s ei1 ax0 r ax0 n
 bugséiere	b u0 k s ei1 ax0 r ax0
 bugséier	b u0 k s ei1 er0
@@ -10104,11 +10032,11 @@ Bulldog	b u1 l d o0 k
 Bulldoggen	b u1 l d o0 g ax0 n
 Bulldogge	b u1 l d o0 g ax0
 Bulldozer	b u1 l d o0 w z er0
-Bulldozeren	b u1 l d o0 z ax0 r ax0 n
-Bulldozere	b u1 l d o0 z ax0 r ax0
+Bulldozeren	b u1 l d o0 w z ax0 r ax0 n
+Bulldozere	b u1 l d o0 w z ax0 r ax0
 Bulletin	b y1 l t in0
-Bulletinen	b y1 j ax0 t in0 ax0 n
-Bulletine	b y1 l t ii0 ax0
+Bulletinen	b y1 l t in0 ax0 n
+Bulletine	b y1 l t in0 ax0
 Bullett	b u1 l ae0 t
 Bulletten	b u1 l ae0 t ax0 n
 Bullette	b u1 l ae0 t ax0
@@ -10171,7 +10099,7 @@ Bürokraten	b y0 r oo0 k r aa1 t ax0 n
 Bürokrate	b y0 r oo0 k r aa1 t ax0
 bürokratesch	b y0 r oo0 k r aa1 t ax0 sh
 Bürokratie	b y0 r oo0 k r a0 s ii1
-Bürokratien	b y0 r oo0 k r a0 s ii1 n
+Bürokratien	b y0 r oo0 k r a0 s ii1 ax0 n
 Bürokratië	b y0 r oo0 k r a0 s ii1 ax1
 Bürokratin	b yy0 r oo0 k r aa1 t i0 n
 Bürokratinnen	b yy0 r oo0 k r aa1 t i0 n ax0 n
@@ -10191,11 +10119,11 @@ Bürosschlëssele	b yy1 r oo0 s sh l ax0 s ax0 l ax0
 Bürosstonnen	b yy1 r oo0 s sh t o0 n ax0 n
 Bürosstull	b yy1 r oo0 s sh t u0 l
 Burreli	b u1 r ax0 l ii0
-Burrelien	b u1 r ax0 l ie0 n
-Burrelie	b u1 r ax0 l ie0
+Burrelien	b u1 r ax0 l ii0 ax0 n
+Burrelie	b u1 r ax0 l ii0 ax0
 Bursite	b y0 r s i1 t
-Bursitten	b y0 r s i1 t n
-Bursitte	b y0 r s i1 t
+Bursitten	b y0 r s i1 t ax0 n
+Bursitte	b y0 r s i1 t ax0
 burundesch	b u0 r u1 n d ax0 sh
 Burundi	b u0 r u1 n d ii0
 Burundier	b u0 r u1 n d ier0
@@ -10227,12 +10155,12 @@ Busfaart	b u1 s f aa0 r t
 Busfaarte	b u1 s f aa0 r t ax0
 Busfaarten	b u1 s f aa0 r t ax0 n
 Bushaischen	b u1 s h ai0 s j ax0 n
-Bushaische	b u1 s h ai0 s
+Bushaische	b u1 s h ai0 s j ax0
 Bushaisercher	b u1 s h ai0 z ch er0
 Bushaltestell	b u1 s h a0 l t ax0 sh t ae0 l
 Bushaltestellen	b u1 s h a0 l t ax0 sh t ae0 l ax0 n
 Bushaltestelle	b u1 s h a0 l t ax0 sh t ae0 l ax0
-Business	b i1 z n ax0 s 
+Business	b i1 z n ax0 s
 Buslinn	b u1 s l i0 n
 Buslinnen	b u1 s l i0 n ax0 n
 Buslinne	b u1 s l i0 n ax0
@@ -10272,7 +10200,7 @@ Buuschtefliedermais	b uu1 sh t ax0 f l ie0 d er0 m ai0 s
 buuschteg	b uu1 sh t ax0 ch
 buuschtege	b uu1 sh t ax0 zz ax0
 Buvette	b y1 v ae0 t
-Buvetten	b y1 v ae0 t n
+Buvetten	b y1 v ae0 t ax0 n
 Buvettë	b y1 v ae0 t
 B-Woch	b ee1 v o0 xh
 Bypass	b ai1 p a0 s
@@ -10280,8 +10208,8 @@ Bypassen	b ai1 p a0 s ax0 n
 Bypasse	b ai1 p a0 s ax0
 Cabaret	k a1 b a0 r ae0
 Cabine	k a0 b i1 n
-Cabinnen	k a0 b i1 n n
-Cabinne	k a0 b i1 n
+Cabinnen	k a0 b i1 n ax0 n
+Cabinne	k a0 b i1 n ax0
 Cabinet	k a1 b i0 n ee0
 Cabineten	k a1 b i0 n ee0 ax0 n
 Cabinete	k a1 b i0 n ee0 ax0
@@ -10300,7 +10228,7 @@ Cachet	k a1 sh ee0
 Cachete	k a1 sh ee0 ax0
 Cacheten	k a1 sh ee0 ax0 n
 Caddie	k ae1 d ii0
-Caddien	k ae1 d ii0 n
+Caddien	k ae1 d ii0 ax0 n
 Caddië	k ae1 d ii0 ax1
 Caddie-Flicht	k ae1 d ii0 f l i0 ch t
 Caddieflicht	k ae1 d ii0 f l i0 ch t
@@ -10327,8 +10255,8 @@ Cageot	k a1 zh oo0
 Cageote	k a1 zh oo0 ax0
 Cageoten	k a1 zh oo0 ax0 n
 Cagoule	k a0 g u1 l
-Cagoullen	k a0 g u1 l n
-Cagoulle	k a0 g u1 l
+Cagoullen	k a0 g u1 l ax0 n
+Cagoulle	k a0 g u1 l ax0
 Caillot	k a1 j oo0
 Cailloten	k a1 j oo0 ax0 n
 Caillote	k a1 j oo0 ax0
@@ -10345,8 +10273,8 @@ calculéier	k a0 l k y0 l ei1 er0
 calculéiers	k a0 l k y0 l ei1 er0 s
 calculéiert	k a0 l k y0 l ei1 er0 t
 Cale	k a1 l
-Callen	k a1 l n
-Calle	k a1 l
+Callen	k a1 l ax0 n
+Calle	k a1 l ax0
 caléieren	k a0 l ei1 ax0 r ax0 n
 caléiere	k a0 l ei1 ax0 r ax0
 caléier	k a0 l ei1 er0
@@ -10354,8 +10282,8 @@ caléiers	k a0 l ei1 er0 s
 caléiert	k a0 l ei1 er0 t
 caléierten	k a0 l ei1 er0 t ax0 n
 Calepin	k a1 l p in0
-Calepinen	k a1 l p ii0 ax0 n
-Calepine	k a1 l p ii0 ax0
+Calepinen	k a1 l p in0 ax0 n
+Calepine	k a1 l p in0 ax0
 calibréieren	k a0 l i0 b r ei1 ax0 r ax0 n
 calibréiere	k a0 l i0 b r ei1 ax0 r ax0
 calibréier	k a0 l i0 b r ei1 er0
@@ -10370,10 +10298,10 @@ calméiert	k a0 l m ei1 er0 t
 Cambodge	k a0 m b o1 t sh
 Camelote	k a0 m ax0 l o1 t
 Camion	k a1 m j on0
-Camione	k a1 m j oo0 ax0
-Camionen	k a1 m j oo0 ax0 n
+Camione	k a1 m j on0 ax0
+Camionen	k a1 m j on0 ax0 n
 Camionnette	k a0 m j o0 n ae1 t
-Camionnetten	k a0 m j o0 n ae1 t n
+Camionnetten	k a0 m j o0 n ae1 t ax0 n
 Camionnettë	k a0 m j o0 n ae1 t
 Camionschauffer	k a1 m j on0 s sh oo0 f er0
 Camionschauffesch	k a1 m j on0 s sh oo0 f ax0 sh
@@ -10389,7 +10317,7 @@ Camp	k an1
 Campe	k an1 ax0
 Campen	k an1 ax0 n
 Campagne	k an1 m p a0 nh
-Campagnen	k an1 m p a0 nh n
+Campagnen	k an1 m p a0 nh ax0 n
 Campagnë	k an1 m p a0 nh
 campéieren	k ae0 m p ei1 ax0 r ax0 n
 campéiere	k ae0 m p ei1 ax0 r ax0
@@ -10398,7 +10326,7 @@ campéiers	k ae0 m p ei1 er0 s
 campéiert	k ae0 m p ei1 er0 t
 campen	k ae1 m p ax0 n
 campe	k ae1 m p ax0
-camp	k ae1 m p
+camp	k an1
 camps	k ae1 m p s
 campt	k ae1 m p t
 gecampt	g ax0 k ae1 m p t
@@ -10426,11 +10354,11 @@ cancels	k ae1 n ts ax0 l s
 cancelt	k ae1 n ts ax0 l t
 gecancelt	g ax0 k ae1 n ts ax0 l t
 Canicule	k a0 n i0 k y1 l
-Canicullen	k a0 n i0 k u1 l n
-Caniculle	k a0 n i0 k u1 l
+Canicullen	k a0 n i0 k y1 l ax0 n
+Caniculle	k a0 n i0 k y1 l ax0
 Cannabis	k a1 n aa0 b i0 s
 Cannelloni	k a0 n ax0 l oo1 n ii0
-Cannellonie	k a0 n ax0 l oo1 n ie0
+Cannellonie	k a0 n ax0 l oo1 n ii0 ax0
 Cannellonien	k a0 n e0 l oo1 n ii0 ax0 n
 Cannellonisrull	k a0 n ax0 l oo1 n ii0 s r u0 l
 Cannellonisrulle	k a0 n ax0 l oo1 n ii0 s r u0 l ax0
@@ -10458,20 +10386,20 @@ Capverdianerinnen	k a0 p v aae0 r d j aa1 n ax0 r i0 n ax0 n
 Capverdianerinne	k a0 p v aae0 r d j aa1 n ax0 r i0 n ax0
 capverdianesch	k a0 p v aae0 r d j aa1 n ax0 sh
 Caravane	k a0 r a0 v a1 n
-Caravannen	k a0 r a0 v a1 n n
-Caravanne	k a0 r a0 v a1 n
+Caravannen	k a0 r a0 v a1 n ax0 n
+Caravanne	k a0 r a0 v a1 n ax0
 Carotin	k a0 r o0 t i1 n
 carrement	k aa1 r e0 m an0
 Carrière	k a1 r j aae0 r
-Carrièren	k a1 r j aae0 r n
+Carrièren	k a1 r j aae0 r ax0 n
 Carrièrë	k a1 r j aae0 r
 Carrosserie	k a0 r o0 s ax0 r ii1
-Carrosserien	k a0 r o0 s ax0 r ii1 n
+Carrosserien	k a0 r o0 s ax0 r ii1 ax0 n
 Carrosserië	k a0 r o0 s ax0 r ii1 ax1
 Carrossier	k a0 r o1 s j ee0
 Carrossière	k a0 r o1 s j aae0 r
 Cartouche	k a0 r t u1 sh
-Cartouchen	k a0 r t u1 sh n
+Cartouchen	k a0 r t u1 sh ax0 n
 Cartouchë	k a0 r t u1 sh
 Case	k aa1 s
 Caseë	k aa1 s ax1
@@ -10491,21 +10419,21 @@ Casinoen	k a0 z i1 n oo0 ax0 n
 Casinoe	k a0 z i1 n oo0 ax0
 Cäsium	ts aae1 z j u0 m
 Casque	k a1 s k
-Casquen	k a1 s k n
+Casquen	k a1 s k ax0 n
 Casquë	k a1 s k ax1
 Cassis	k a1 s i0 s
 Cassisgebeess	k a1 s i0 s g ax0 b ee0 s
 Cassisgebeesser	k a1 s i0 s g ax0 b ee0 s er0
 Cassisjelli	k a0 s i0 s zh ae1 l ii0
-Cassisjellien	k a0 s i0 s zh ae1 l ie0 n
-Cassisjellie	k a0 s i0 s zh ae1 l ie0
+Cassisjellien	k a0 s i0 s zh ae1 l ii0 ax0 n
+Cassisjellie	k a0 s i0 s zh ae1 l ii0 ax0
 Cassoulet	k a1 s u0 l aae0
 Cassouleten	k a1 s u0 l aae0 ax0 n
 Cassoulete	k a1 s u0 l aae0 ax0
 catchen	k ae1 t ch ax0 n
 catche	k ae1 t ch ax0
 catch	k ae1 t ch
-catchs	k ae1 t k s
+catchs	k ae1 t ch s
 catcht	k ae1 t ch t
 gecatcht	g ax0 k ae1 t ch t
 Catering	k ei1 t ax0 r i0 ng
@@ -10519,24 +10447,23 @@ Caveau	k a1 v oo0
 Caveaue	k a1 v oo0 ax0
 Caveauen	k a1 v oo0 ax0 n
 Ceinture	s in1 t yy0 r
-Ceinturen	s in1 t yy0 r n
+Ceinturen	s in1 t yy0 r ax0 n
 Ceinturë	s in1 t u0 r
 CEO	s i1 i1 o1 w
 celibataire	s e0 l i0 b a0 t aae1 r
 Cellist	t sh ae0 l i1 s t
-Cellisten	t sh ae0 l i1 ax0 n
-Celliste	t sh ae0 l i1 ax0
+Cellisten	t sh ae0 l i1 s t ax0 n
+Celliste	t sh ae0 l i1 s t ax0
 Cellistin	t sh ae0 l i1 s t i0 n
 Cello	t sh ae1 l oo0
-Cello	t sh ae1
-Celloen	t sh ae1 ax0 n
-Celloe	t sh ae1 ax0
+Celloen	t sh ae1 l oo0 ax0 n
+Celloe	t sh ae1 l oo0 ax0
 Cellulite	s ae0 l u0 l i1 t
 Cembalo	t sh ae1 m b a0 l oo0
 censéiert	s an0 s ei1 er0 t
 Cent	ts ae1 n t
 Centenaire	s an0 t ax0 n aae1 r
-Centenairen	s an0 t ax0 n aae1 r n
+Centenairen	s an0 t ax0 n aae1 r ax0 n
 Centenairë	s an0 t ax0 n aae1 r
 Centime	s an1 t i0 m
 Centimë	s an1 t i0 m
@@ -10556,8 +10483,7 @@ certifiéier	s aae0 r t i0 f j ei1 er0
 certifiéiers	s aae0 r t i0 f j ei1 er0 s
 certifiéiert	s aae0 r t i0 f j ei1 er0 t
 Cesarienne	s ee0 z a0 r i0 ae1 n
-Cesarienne	s ee0 z a0 r i0 ae1
-Cesariennen	s ee0 z a0 r i0 ae1 n
+Cesariennen	s ee0 z a0 r i0 ae1 n ax0 n
 Cesariennë	s ee0 z a0 r i0 ae1
 cf.	k o0 n f aae1 r
 Chaîne	sh aae1 n
@@ -10599,12 +10525,12 @@ Champignon	sh an1 m p i0 nh on0
 Champignone	sh an1 m p i0 nh on0 ax0
 Champignonen	sh an1 m p i0 nh on0 ax0 n
 Champion	sh an1 m p j on0
-Championen	sh an1 m p j oo0 ax0 n
-Champione	sh an1 m p j oo0 ax0
+Championen	sh an1 m p j on0 ax0 n
+Champione	sh an1 m p j on0 ax0
 Championnat	sh an0 m p j o0 n aa1 t
 Championnater	sh an0 m p j o0 n aa1 t er0
 Championne	sh an1 m p j o0 n
-Championnen	sh an1 m p j o0 n n
+Championnen	sh an1 m p j o0 n ax0 n
 Championnë	sh an1 m p j o0 n
 Chance	sh an1 s
 Chancen	sh an1 s ax0 n
@@ -10618,7 +10544,6 @@ changéiere	sh an0 zh ei1 ax0 r ax0
 changéier	sh an0 zh ei1 er0
 changéiers	sh an0 zh ei1 er0 s
 changéiert	sh an0 zh ei1 er0 t
-Changement	sh an0 zh ax0 m ae1 n t
 Changementer	sh an0 zh ax0 m ae1 n t er0
 Changement	sh an1 zh ax0 m an0
 Changementen	sh an1 zh ax0 m an0 ax0 n
@@ -10634,8 +10559,8 @@ Chaotin	k a0 oo1 t i0 n
 Chaotinnen	k a0 oo1 t i0 n ax0 n
 Chaotinne	k a0 oo1 t i0 n ax0
 Chape	sh a1 p
-Chappen	sh a1 p n
-Chappe	sh a1 p
+Chappen	sh a1 p ax0 n
+Chappe	sh a1 p ax0
 Charakter	k a0 r a1 k t er0
 Charakteren	k a0 r a1 k t ax0 r ax0 n
 Charaktereegenschaft	k a0 r a1 k t ax0 r ee0 zz ax0 n sh a0 f t
@@ -10675,13 +10600,13 @@ Chargeuren	sh a1 r zh ooe0 r ax0 n
 Charisma	k a0 r i1 s m aa0
 charismatesch	k a0 r i0 s m aa1 t ax0 sh
 Charlotte	sh a1 r l o0 t
-Charlotten	sh a1 r l o0 t n
+Charlotten	sh a1 r l o0 t ax0 n
 Charlottë	sh a1 r l o0 t
 Charly	sh aa1 r l ii0
 Charlysgare	sh aa0 r l i0 s g aa1 r
 charmant	sh a0 r m a1 n t
 Charme	sh a1 r m
-Charmen	sh a1 r m n
+Charmen	sh a1 r m ax0 n
 Charmë	sh a1 r m
 charméieren	sh a0 r m ei1 ax0 r ax0 n
 charméiere	sh a0 r m ei1 ax0 r ax0
@@ -10693,7 +10618,7 @@ Chartae	sh a1 r t aa0 ax0
 charteren	t sh a1 r t ax0 r ax0 n
 Chartervol	t sh aa1 t er0 v o0 l
 Chasse	sh a1 s
-Chassen	sh a1 s n
+Chassen	sh a1 s ax0 n
 Chassë	sh a1 s
 Chassis	sh a1 s ii0
 Chassisen	sh a1 s ii0 ax0 n
@@ -10704,7 +10629,7 @@ Chassisnummere	sh a1 s ii0 s n u0 m ax0 r ax0
 Chat	t sh ae1 t
 chatten	t sh ae1 t ax0 n
 Chaudière	sh oo1 d j aae0 r
-Chaudièren	sh oo1 d j aae0 r n
+Chaudièren	sh oo1 d j aae0 r ax0 n
 Chaudièrë	sh oo1 d j aae0 r
 Chauffe-plat	sh oo0 f p l aa1
 Chauffe-platen	sh oo0 f p l aa1 ax0 n
@@ -10719,15 +10644,15 @@ Chauffeur	sh oo1 f ooe0 r
 Chauffeuren	sh oo1 f ooe0 r ax0 n
 Chauffeure	sh oo1 f ooe0 r ax0
 Chèche	sh aae1 ch
-Chèchen	sh aae1 ch n
+Chèchen	sh aae1 ch ax0 n
 Chèchë	sh aae1 ch
 checken	t sh ae1 k ax0 n
-checke	t sh ae1
-gecheckt	g ax1 t sh t
+checke	t sh ae1 k ax0
+gecheckt	g ax0 t sh ae1 k t
 Checkup	t sh ae0 g a1 p
 Checkup	t sh ae1 g
-Checkuppen	t sh ae1 g ax0 n
-Checkuppe	t sh ae1 g ax0
+Checkuppen	t sh ae0 g a1 p ax0 n
+Checkuppe	t sh ae0 g a1 p ax0
 cheemesch	sh ee1 m ax0 sh
 Cheemiker	sh ee1 m i0 k er0
 Cheemikerin	sh ee1 m i0 k ax0 r i0 n
@@ -10746,13 +10671,13 @@ Chefkäch	sh ae1 f k ae0 ch
 Chefkächen	sh ae1 f k ae0 ch ax0 n
 Chefkäche	sh ae1 f k ae0 ch ax0
 Chefredactrice	sh ae1 f r e0 d a0 k t r i0 s
-Chefredactricen	sh ae1 f r e0 d a0 k t r i0 s n
+Chefredactricen	sh ae1 f r e0 d a0 k t r i0 s ax0 n
 Chefredactricë	sh ae1 f r e0 d a0 k t r i0 s
 Chefredakter	sh ae1 f r ax0 d a0 k t er0
 Chefredakteren	sh ae1 f r ax0 d a0 k t ax0 r ax0 n
 Chefredaktere	sh ae1 f r ax0 d a0 k t ax0 r ax0
 Cheftaine	sh ae1 f t aae0 n
-Cheftainen	sh ae1 f t aae0 n n
+Cheftainen	sh ae1 f t aae0 n ax0 n
 Cheftainë	sh ae1 f t aae0 n
 chemesch	sh ee1 m ax0 sh
 Chemikalie	sh e0 m i0 k aa0 l j ax1
@@ -10761,20 +10686,20 @@ Chemikerin	sh ee1 m i0 k ax0 r i0 n
 Chemikerinnen	sh ee1 m i0 k ax0 r i0 n ax0 n
 Chemikerinne	sh ee1 m i0 k ax0 r i0 n ax0
 Chemise	sh ax0 m ii1 s
-Chemisen	sh ax0 m ii1 s n
+Chemisen	sh ax0 m ii1 z ax0 n
 Chemisë	sh ax0 m ii1 s
 Chemisier	sh ax0 m i1 z j ee0
 Chercheur	sh aae1 r sh ooe0 r
 Chercheuren	sh aae1 r sh ooe0 r ax0 n
 Chercheure	sh aae1 r sh ooe0 r ax0
 Chercheuse	sh aae1 r sh yy0 s
-Chercheusen	sh aae1 r sh yy0 s n
+Chercheusen	sh aae1 r sh yy0 z ax0 n
 Chercheusë	sh aae1 r sh yy0 s
 chic	sh i1 k
 Chichi	sh i1 sh ii0
 Chicon	sh i1 k on0
-Chiconen	sh i1 k oo0 ax0 n
-Chicone	sh i1 k oo0 ax0
+Chiconen	sh i1 k on0 ax0 n
+Chicone	sh i1 k on0 ax0
 Chienne	sh j ae1 n
 Chiers	sh j aae1 r
 Chiffer	sh i1 f er0
@@ -10817,7 +10742,7 @@ Chimio	sh i1 m j oo0
 Chimioen	sh i1 m j oo0 ax0 n
 Chimioe	sh i1 m j oo0 ax0
 Chimiotherapie	sh i0 m j oo0 t e0 r a0 p ii1
-Chimiotherapien	sh i0 m j oo0 t e0 r a0 p ii1 n
+Chimiotherapien	sh i0 m j oo0 t e0 r a0 p ii1 ax0 n
 Chimiotherapië	sh i0 m j oo0 t e0 r a0 p ii1 ax1
 Chimist	sh i0 m i1 s t
 Chimisten	sh i0 m i1 s t ax0 n
@@ -10880,11 +10805,11 @@ Chômeur	sh oo1 m ooe0 r
 Chômeuren	sh oo1 m ooe0 r ax0 n
 Chômeure	sh oo1 m ooe0 r ax0
 Chômeuse	sh oo1 m yy0 s
-Chômeusen	sh oo1 m yy0 s n
+Chômeusen	sh oo1 m yy0 z ax0 n
 Chômeusë	sh oo1 m yy0 s
 Chorale	k o0 r a1 l
-Choralle	k o0 r a1 l
-Chorallen	k o0 r a1 l n
+Choralle	k o0 r a1 l ax0
+Chorallen	k o0 r a1 l ax0 n
 Choreograf	k o0 r e0 o0 g r aa1 f
 Choreografen	k o0 r e0 o0 g r aa1 f ax0 n
 Choreografe	k o0 r e0 o0 g r aa1 f ax0
@@ -10895,7 +10820,7 @@ choreograféiers	k o0 r e0 o0 g r a0 f ei1 er0 s
 choreograféiert	k o0 r e0 o0 g r a0 f ei1 er0 t
 choreografesch	k o0 r e0 o0 g r aa1 f ax0 sh
 Choreografie	k o0 r e0 o0 g r a0 f ii1
-Choreografien	k o0 r e0 o0 g r a0 f ii1 n
+Choreografien	k o0 r e0 o0 g r a0 f ii1 ax0 n
 Choreografië	k o0 r e0 o0 g r a0 f ii1 ax1
 Choreografin	k o0 r e0 o0 g r aa1 f i0 n
 Choreografinnen	k o0 r e0 o0 g r aa1 f i0 n ax0 n
@@ -10910,14 +10835,14 @@ choreographéiers	k o0 r e0 o0 g r a0 f ei1 er0 s
 choreographéiert	k o0 r e0 o0 g r a0 f ei1 er0 t
 choreographesch	k o0 r e0 o0 g r aa1 f ax0 sh
 Choreographie	k o0 r e0 o0 g r a0 f ii1
-Choreographien	k o0 r e0 o0 g r a0 f ii1 n
+Choreographien	k o0 r e0 o0 g r a0 f ii1 ax0 n
 Choreographië	k o0 r e0 o0 g r a0 f ii1 ax1
 Choreographin	k o0 r e0 o0 g r aa1 f i0 n
 Choreographinnen	k o0 r e0 o0 g r aa1 f i0 n ax0 n
 Choreographinne	k o0 r e0 o0 g r aa1 f i0 n ax0
 Choucroute	sh u0 k r u1 t
-Choucroutten	sh u0 k r u1 t n
-Choucroutte	sh u0 k r u1 t
+Choucroutten	sh u0 k r u1 t ax0 n
+Choucroutte	sh u0 k r u1 t ax0
 Chouer	k o1 w er0
 Chéier	k ei1 er0
 Chouerdirigent	k o1 w er0 d i0 r i0 zh ae0 n t
@@ -10985,7 +10910,7 @@ Chroniken	k r oo1 n i0 k ax0 n
 Chronike	k r oo1 n i0 k ax0
 chronologesch	k r o0 n o0 l oo1 g ax0 sh
 Chronologie	k r o0 n o0 l o0 zh ii1
-Chronologien	k r o0 n o0 l o0 zh ii1 n
+Chronologien	k r o0 n o0 l o0 zh ii1 ax0 n
 Chronologië	k r o0 n o0 l o0 zh ii1 ax1
 Chronometer	k r o0 n o0 m ee1 t er0
 Chronometeren	k r o0 n o0 m ee1 t ax0 r ax0 n
@@ -10996,15 +10921,15 @@ chronometréier	k r o0 n o0 m ee0 t r ei1 er0
 chronometréiers	k r o0 n o0 m ee0 t r ei1 er0 s
 chronometréiert	k r o0 n o0 m ee0 t r ei1 er0 t
 Chute	sh y1 t
-Chutten	sh u1 t n
-Chutte	sh u1 t
+Chutten	sh y1 t ax0 n
+Chutte	sh y1 t ax0
 cibléieren	s ii0 b l ei1 ax0 r ax0 n
 cibléiere	s ii0 b l ei1 ax0 r ax0
 cibléier	s ii0 b l ei1 er0
 cibléiers	s ii0 b l ei1 er0 s
 cibléiert	s ii0 b l ei1 er0 t
 Cicatrice	s i0 k a0 t r i1 s
-Cicatricen	s i0 k a0 t r i1 s n
+Cicatricen	s i0 k a0 t r i1 s ax0 n
 Cicatricë	s i0 k a0 t r i1 s
 Cineast	s i0 n e0 a1 s t
 Cineasten	s i0 n e0 a1 s t ax0 n
@@ -11019,7 +10944,7 @@ Circonscriptiounen	s i0 r k on0 s k r i0 p s j o1 w n ax0 n
 Circonscriptioune	s i0 r k on0 s k r i0 p s j o1 w n ax0
 Circuit	s i1 r k jw ii0
 Circulaire	s i0 r k y0 l aae1 r
-Circulairen	s i0 r k y0 l aae1 r n
+Circulairen	s i0 r k y0 l aae1 r ax0 n
 Circulairë	s i0 r k y0 l aae1 r
 circuléieren	s i0 r k y0 l ei1 ax0 r ax0 n
 circuléiere	s i0 r k y0 l ei1 ax0 r ax0
@@ -11036,14 +10961,14 @@ Classeure	k l a1 s ooe0 r ax0
 Clausen	k l au1 z ax0 n
 Clause	k l au1 z ax0
 Clavecin	k l a1 f s in0
-Clavecinen	k l a1 f s ii0 ax0 n
-Clavecine	k l a1 f s ii0 ax0
+Clavecinen	k l a1 f s in0 ax0 n
+Clavecine	k l a1 f s in0 ax0
 Claves	k l ei1 f s
 Clavier	k l a1 v j ee0
 Clemenshaff	k l ee0 m ae0 n s h a1 f
 Clementine	k l ax0 m an0 t i1 n
-Clementinnen	k l ax0 m an0 t i1 n n
-Clementinne	k l ax0 m an0 t i1 n
+Clementinnen	k l ax0 m an0 t i1 n ax0 n
+Clementinne	k l ax0 m an0 t i1 n ax0
 Clergé	k l aae1 r zh ee0
 clever	k l ae1 v er0
 clevere	k l ae1 v ax0 r ax0
@@ -11063,7 +10988,7 @@ Clientskont	k l ii1 an0 s k o0 n t
 Clierf	k l ier1 f
 Clinch	k l i1 n ch
 Clique	k l i1 k
-Cliquen	k l i1 k n
+Cliquen	k l i1 k ax0 n
 Cliquë	k l i1 k ax1
 Clochard	k l o1 sh aa0 r
 Clocharde	k l o1 sh aa0 r ax0
@@ -11095,7 +11020,7 @@ Cocktailen	k o1 k t ei0 l ax0 n
 Cocktaile	k o1 k t ei0 l ax0
 Cocooning	k o0 k uu1 n i0 ng
 Code	k oo1 t
-Coden	k oo1 t n
+Coden	k oo1 d ax0 n
 Codë	k oo1 t
 codéieren	k o0 d ei1 ax0 r ax0 n
 codéiere	k o0 d ei1 ax0 r ax0
@@ -11139,7 +11064,7 @@ coïncidéier	k o0 in0 s i0 d ei1 er0
 coïncidéiers	k o0 in0 s i0 d ei1 er0 s
 coïncidéiert	k o0 in0 s i0 d ei1 er0 t
 Coïncidence	k o0 in0 s i0 d an1 s
-Coïncidencen	k o0 in0 s i0 d an1 s n
+Coïncidencen	k o0 in0 s i0 d an1 s ax0 n
 Coïncidencë	k o0 in0 s i0 d an1 s
 Col	k o1 l
 collective	k o1 l e0 k t ii1 v ax0
@@ -11153,7 +11078,7 @@ Collaborateure	k o0 l a0 b o0 r a0 t ooe1 r ax0
 Collaborateuren	k o0 l a0 b o0 r a0 t ooe1 r ax0 n
 Collaboratioun	k o0 l a0 b o0 r a0 s j o1 w n
 Collaboratrice	k o0 l a0 b o0 r a0 t r i1 s
-Collaboratricen	k o0 l a0 b o0 r a0 t r i1 s n
+Collaboratricen	k o0 l a0 b o0 r a0 t r i1 s ax0 n
 Collaboratricë	k o0 l a0 b o0 r a0 t r i1 s
 collaboréieren	k o0 l a0 b o0 r ei1 ax0 r ax0 n
 collaboréiere	k o0 l a0 b o0 r ei1 ax0 r ax0
@@ -11168,16 +11093,15 @@ Collanten	k o1 l an0 ax0 n
 Collante	k o1 l an0 ax0
 Collier	k o1 l j ee0
 Colloque	k o0 l o1 k
-Colloquen	k o0 l o1 k n
+Colloquen	k o0 l o1 k ax0 n
 Colloquë	k o0 l o1 k ax1
 Colmer	k o1 l m er0
 Colmer-Bierg	k o0 l m er0 b ier1 ch
 Colocataire	k oo0 l o0 k a0 t aae1 r
-Colocatairen	k oo0 l o0 k a0 t aae1 r n
+Colocatairen	k oo0 l o0 k a0 t aae1 r ax0 n
 Colocatairë	k oo0 l o0 k a0 t aae1 r
 Colonel	k o0 l o0 n ae1 l
 Colonellen	k o0 l o0 n ae1 l ax0 n
-Colonelle	k o0 l o0 n ae1 l ax0
 Colonelle	k o0 l o0 n ae1 l
 colportéieren	k o0 l p o0 r t ei1 ax0 r ax0 n
 colportéiere	k o0 l p o0 r t ei1 ax0 r ax0
@@ -11186,11 +11110,11 @@ colportéiers	k o0 l p o0 r t ei1 er0 s
 colportéiert	k o0 l p o0 r t ei1 er0 t
 Combel	k on1 m b ax0 l
 Combinaison	k on0 m b i0 n aae1 z on0
-Combinaisonen	k on0 m b i0 n aae1 z oo0 ax0 n
-Combinaisone	k on0 m b i0 n aae1 z oo0 ax0
+Combinaisonen	k on0 m b i0 n aae1 z on0 ax0 n
+Combinaisone	k on0 m b i0 n aae1 z on0 ax0
 Combine	k on0 m b i1 n
-Combinnen	k on0 m b i1 n n
-Combinne	k on0 m b i1 n
+Combinnen	k on0 m b i1 n ax0 n
+Combinne	k on0 m b i1 n ax0
 combinéieren	k on0 m b i0 n ei1 ax0 r ax0 n
 combinéiere	k on0 m b i0 n ei1 ax0 r ax0
 combinéier	k on0 m b i0 n ei1 er0
@@ -11212,7 +11136,7 @@ Comitéssëtzung	k o1 m i0 t ee0 s z ax0 ts u0 ng
 Comitéssëtzungen	k o1 m i0 t ee0 s z ax0 ts u0 ng ax0 n
 Comitéssëtzunge	k o1 m i0 t ee0 s z ax0 ts u0 ng ax0
 Commande	k o0 m an1 t
-Commanden	k o0 m an1 t n
+Commanden	k o0 m an1 d ax0 n
 Commandë	k o0 m an1 t
 commandéieren	k o0 m an0 d ei1 ax0 r ax0 n
 commandéiere	k o0 m an0 d ei1 ax0 r ax0
@@ -11221,10 +11145,10 @@ commandéiers	k o0 m an0 d ei1 er0 s
 commandéiert	k o0 m an0 d ei1 er0 t
 Commentaire	k o0 m an0 t aae1 r
 Commentairë	k o0 m an0 t aae1 r
-Commentairen	k o0 m an0 t aae1 r n
+Commentairen	k o0 m an0 t aae1 r ax0 n
 Commerce	k o0 m aae1 r s
 Commissaire	k o0 m i0 s aae1 r
-Commissairen	k o0 m i0 s aae1 r n
+Commissairen	k o0 m i0 s aae1 r ax0 n
 Commissairë	k o0 m i0 s aae1 r
 Commissairin	k o0 m i0 s aae1 r i0 n
 Commissairinnen	k o0 m i0 s aae1 r i0 n ax0 n
@@ -11310,9 +11234,9 @@ concurrencéiers	k on0 k y0 r an0 s ei1 er0 s
 concurrencéiert	k on0 k y0 r an0 s ei1 er0 t
 condamnéieren	k on0 d a0 n ei1 ax0 r ax0 n
 condamnéiere	k on0 d a0 n ei1 ax0 r ax0
-condamnéier	k on0 d a0 n ei1 ax0
-condamnéiers	k on0 d a0 n ei1 ax0 s
-condamnéiert	k on0 d a0 n ei1 ax0 t
+condamnéier	k on0 d a0 n ei1 er0
+condamnéiers	k on0 d a0 n ei1 er0 s
+condamnéiert	k on0 d a0 n ei1 er0 t
 Conditionnel	k on1 d i0 s j o0 n ae0 l
 Conditionnellen	k on1 d i0 s j o0 n ae0 l ax0 n
 Conditionnelle	k on1 d i0 s j o0 n ae0 l ax0
@@ -11348,9 +11272,9 @@ confirméiers	k on0 f i0 r m ei1 er0 s
 confirméiert	k on0 f i0 r m ei1 er0 t
 confisquéieren	k on0 f i0 s k ei1 ax0 r ax0 n
 confisquéiere	k on0 f i0 s k ei1 ax0 r ax0
-confisquéier	k on0 f i0 s k ei1 ax0
-confisquéiers	k on0 f i0 s k ei1 ax0 s
-confisquéiert	k on0 f i0 s k ei1 ax0 t
+confisquéier	k on0 f i0 s k ei1 er0
+confisquéiers	k on0 f i0 s k ei1 er0 s
+confisquéiert	k on0 f i0 s k ei1 er0 t
 conforme	k on0 f o1 r m
 Confort	k on0 f o1 r
 confortabel	k on0 f o0 r t aa1 b ax0 l
@@ -11368,16 +11292,16 @@ Congregatiounen	k on0 g r e0 g a0 s j o1 w n ax0 n
 Congregatioune	k on0 g r e0 g a0 s j o1 w n ax0
 Conjonctioun	k on0 zh on0 ng k s j o1 w n
 Conjonctivite	k on0 zh on0 k t i0 v i1 t
-Conjonctivitten	k on0 zh on0 k t i0 v i1 t n
-Conjonctivitte	k on0 zh on0 k t i0 v i1 t
+Conjonctivitten	k on0 zh on0 k t i0 v i1 t ax0 n
+Conjonctivitte	k on0 zh on0 k t i0 v i1 t ax0
 Conjugaisoun	k on0 zh y0 g aae0 z o1 w n
 Conjugaisoune	k on0 zh y0 g aae0 z o1 w n ax0
 Conjugaisounen	k on0 zh y0 g aae0 z o1 w n ax0 n
 conjuguéieren	k on0 zh y0 g ei1 ax0 r ax0 n
 conjuguéiere	k on0 zh y0 g ei1 ax0 r ax0
-conjuguéier	k on0 zh y0 g ei1 ax0
-conjuguéiers	k on0 zh y0 g ei1 ax0 s
-conjuguéiert	k on0 zh y0 g ei1 ax0 t
+conjuguéier	k on0 zh y0 g ei1 er0
+conjuguéiers	k on0 zh y0 g ei1 er0 s
+conjuguéiert	k on0 zh y0 g ei1 er0 t
 connectéieren	k o0 n ae0 k t ei1 ax0 r ax0 n
 connectéiere	k o0 n ae0 k t ei1 ax0 r ax0
 connectéier	k o0 n ae0 k t ei1 er0
@@ -11406,7 +11330,7 @@ Conseillere	k on0 s aae1 j ax0 r ax0
 Conseillère	k on0 s aae1 j aae0 r
 Conservatoire	k on0 s aae0 r v a0 t w aa1 r
 Conserve	k on0 s aae1 r f
-Conserven	k on0 s aae1 r f n
+Conserven	k on0 s aae1 r v ax0 n
 Conservë	k on0 s aae1 r f
 conservéieren	k on0 s aae0 r v ei1 ax0 r ax0 n
 conservéiere	k on0 s aae0 r v ei1 ax0 r ax0
@@ -11420,11 +11344,11 @@ consideréier	k on0 s i0 d e0 r ei1 er0
 consideréiers	k on0 s i0 d e0 r ei1 er0 s
 consideréiert	k on0 s i0 d e0 r ei1 er0 t
 Consigne	k on0 s i1 nh
-Consignen	k on0 s i1 nh n
+Consignen	k on0 s i1 nh ax0 n
 Consignë	k on0 s i1 nh
 Console	k on0 s o1 l
-Consollen	k on0 s o1 l n
-Consolle	k on0 s o1 l
+Consollen	k on0 s o1 l ax0 n
+Consolle	k on0 s o1 l ax0
 consolidéieren	k on0 s o0 l i0 d ei1 ax0 r ax0 n
 consolidéiere	k on0 s o0 l i0 d ei1 ax0 r ax0
 consolidéier	k on0 s o0 l i0 d ei1 er0
@@ -11436,7 +11360,7 @@ Consommateure	k on0 s o0 m a0 t ooe1 r ax0
 Consommateuren	k on0 s o0 m a0 t ooe1 r ax0 n
 Consommatioun	k on0 s o0 m a0 s j o1 w n
 Consommatrice	k on0 s o0 m a0 t r i1 s
-Consommatricen	k on0 s o0 m a0 t r i1 s n
+Consommatricen	k on0 s o0 m a0 t r i1 s ax0 n
 Consommatricë	k on0 s o0 m a0 t r i1 s
 consomméieren	k on1 s o0 m ei1 ax0 r ax0 n
 consomméiere	k on1 s o0 m ei1 ax0 r ax0
@@ -11487,8 +11411,8 @@ contactéier	k o0 n t a0 k t ei1 er0
 contactéiers	k o0 n t a0 k t ei1 er0 s
 contactéiert	k o0 n t a0 k t ei1 er0 t
 Contacttracing	k o1 n t ae0 k t r ei0 s i0 ng
-Contacttracingen	k o1 n t ae0 k t r a0 s i0 ng ax0 n
-Contacttracinge	k o1 n t ae0 k t r a0 s i0 ng ax0
+Contacttracingen	k o1 n t ae0 k t r ei0 s i0 ng ax0 n
+Contacttracinge	k o1 n t ae0 k t r ei0 s i0 ng ax0
 Contact-Tracing	k o1 n t ae0 k t t r r ei1 s i0 ng
 Container	k o0 n t ei1 n er0
 Containere	k o0 n t ei1 n ax0 r ax0
@@ -11499,8 +11423,8 @@ contaminéier	k on0 t a0 m i0 n ei1 er0
 contaminéiers	k on0 t a0 m i0 n ei1 er0 s
 contaminéiert	k on0 t a0 m i0 n ei1 er0 t
 Contenu	k on0 t ax0 n yy1
-Contenuen	k on0 t ax0 n ue1 n
-Contenue	k on0 t ax0 n ue1
+Contenuen	k on0 t ax0 n yy1 ax0 n
+Contenue	k on0 t ax0 n yy1 ax0
 Conter	k o1 n t er0
 contestéieren	k on0 t ae0 s t ei1 ax0 r ax0 n
 contestéiere	k on0 t ae0 s t ei1 ax0 r ax0
@@ -11519,10 +11443,10 @@ Contournement	k on0 t u1 r n ax0 m an0
 Contournementen	k on0 t u1 r n ax0 m an0 ax0 n
 Contournemente	k on0 t u1 r n ax0 m an0 ax0
 Contrainte	k on0 t r in1 t
-Contrainten	k on0 t r in1 t n
+Contrainten	k on0 t r in1 t ax0 n
 Contraintë	k on0 t r in1 t
 Contraire	k on1 t r aae0 r
-Contrairen	k on1 t r aae0 r n
+Contrairen	k on1 t r aae0 r ax0 n
 Contrairë	k on1 t r aae0 r
 contribuéieren	k on0 t r i0 b y0 ei1 ax0 r ax0 n
 contribuéiere	k on0 t r i0 b y0 ei1 ax0 r ax0
@@ -11548,19 +11472,19 @@ Convocatiounen	k on0 v o0 k a0 s j o1 w n ax0 n
 Convoi	k on1 v w a0
 convoquéieren	k on0 v o0 k ei1 ax0 r ax0 n
 convoquéiere	k on0 v o0 k ei1 ax0 r ax0
-convoquéier	k on0 v o0 k ei1 ax0
-convoquéiers	k on0 v o0 k ei1 ax0 s
-convoquéiert	k on0 v o0 k ei1 ax0 t
+convoquéier	k on0 v o0 k ei1 er0
+convoquéiers	k on0 v o0 k ei1 er0 s
+convoquéiert	k on0 v o0 k ei1 er0 t
 cool	k uu1 l
 coolt	k uu1 l t
 Cooperative	k oo0 o0 p e0 r a1 t ii0 f
-Cooperativen	k oo0 o0 p e0 r a1 t ii0 n
+Cooperativen	k oo0 o0 p e0 r a1 t ii0 v ax0 n
 Cooperativë	k oo0 o0 p e0 r i1 t ii0
 coordonéieren	k oo0 o0 r d o0 n ei1 ax0 r ax0 n
 Coordonnée	k oo0 o0 r d o0 n ee1
 Copernicium	k o0 p aae0 r n i1 ts j u0 m
 Coque	k o1 k
-Coquen	k o1 k n
+Coquen	k o1 k ax0 n
 Coquë	k o1 k ax1
 Coqueluche	k o0 k ax0 l y1 sh
 Cor	k oo1 r
@@ -11578,18 +11502,17 @@ Corona-App	k o0 r oo1 n aa0 ae0 p
 Corona-Appen	k o0 r oo1 n aa0 ae0 p ax0 n
 Corona-Appe	k o0 r oo1 n aa0 ae0 p ax0
 Coronaapp	k o0 r oo1 n aa0 ae0 p
-Coronaapp	k o0 r oo1 n aa0 ae0
-Coronaappen	k o0 r oo1 n aa0 ae0 ax0 n
-Coronaappe	k o0 r oo1 n aa0 ae0 ax0
+Coronaappen	k o0 r oo1 n aa0 ae0 p ax0 n
+Coronaappe	k o0 r oo1 n aa0 ae0 p ax0
 Coronakris	k o0 r oo1 n aa0 k r ii0 s
 Coronakrisen	k o0 r oo1 n aa0 k r ii0 z ax0 n
 Coronakrise	k o0 r oo1 n aa0 k r ii0 z ax0
 Corona-Mesure	k o0 r oo1 n aa0 m ax0 z yy1 r
-Corona-Mesuren	k o0 r oo1 n aa0 m ax0 z yy1 r n
+Corona-Mesuren	k o0 r oo1 n aa0 m ax0 z yy1 r ax0 n
 Corona-Mesurë	k o0 r oo1 n aa0 m ax0 z u1 r
 Coronamesure	k o0 r oo1 n aa0 m ax0 z yy0 r
 Coronamesurë	k o0 r oo1 n aa0 m ax0 z u0 r
-Coronamesuren	k o0 r oo1 n aa0 m ax0 z yy0 r n
+Coronamesuren	k o0 r oo1 n aa0 m ax0 z yy0 r ax0 n
 Coronaoplo	k o0 r oo1 n aa0 o0 p l oo0
 Coronaoploen	k o0 r oo1 n aa0 o0 p l oo0 ax0 n
 Coronaoploe	k o0 r oo1 n aa0 o0 p l oo0 ax0
@@ -11625,7 +11548,7 @@ corrigéier	k o0 r i0 zh ei1 er0
 corrigéiers	k o0 r i0 zh ei1 er0 s
 corrigéiert	k o0 r i0 zh ei1 er0 t
 Cortège	k o1 r t aae0 sh
-Cortègen	k o1 r t aae0 sh n
+Cortègen	k o1 r t aae0 zh ax0 n
 Cortègë	k o1 r t aae0 sh
 Costa-Ricaner	k o1 s t aa0 r i0 k aa1 n er0
 Costa-Ricanerin	k o1 s t aa0 r i0 k aa1 n ax0 r i0 n
@@ -11633,7 +11556,7 @@ Costa-Ricanerinnen	k o1 s t aa0 r i0 k aa1 n ax0 r i0 n ax0 n
 Costa-Ricanerinne	k o1 s t aa0 r i0 k aa1 n ax0 r i0 n ax0
 costa-ricanesch	k o1 s t aa0 r i0 k aa1 n ax0 sh
 Costume	k o1 s t y0 m
-Costumer	k o1 s t y0 m
+Costumer	k o1 s t y0 m er0
 Costumë	k o1 s t u0 m
 costuméieren	k o0 s t y0 m ei1 ax0 r ax0 n
 costuméiere	k o0 s t y0 m ei1 ax0 r ax0
@@ -11657,7 +11580,7 @@ cotiséier	k o0 t i0 z ei1 er0
 cotiséiers	k o0 t i0 z ei1 er0 s
 cotiséiert	k o0 t i0 z ei1 er0 t
 Couche	k u1 sh
-Couchen	k u1 sh n
+Couchen	k u1 sh ax0 n
 Couchë	k u1 sh
 Couette	k w ae1 t
 Coulis	k u1 l ii0
@@ -11670,8 +11593,8 @@ Countdowne	k au1 n t d au0 n ax0
 Coup	k uu1
 Ki	k i1
 Coupe	k u1 p
-Couppe	k u1 p
-Couppen	k u1 p n
+Couppe	k u1 p ax0
+Couppen	k u1 p ax0 n
 Coupé	k u1 p ee0
 Coupéen	k u1 p ee0 ax0 n
 Coupéë	k u1 p ee0 ax1
@@ -11680,15 +11603,15 @@ Coupefinallen	k u1 p f i0 n a0 l ax0 n
 Coupefinalle	k u1 p f i0 n a0 l ax0
 Couperose	k u0 p r oo1 z
 Coupon	k u1 p on0
-Couponen	k u1 p oo0 ax0 n
-Coupone	k u1 p oo0 ax0
+Couponen	k u1 p on0 ax0 n
+Coupone	k u1 p on0 ax0
 Cour	k uer1
-Couren	k uer1 ax0 n
-Coure	k uer1 ax0
+Couren	k uer1 r ax0 n
+Coure	k uer1 r ax0
 Courage	k u0 r aa1 sh
 couragéiert	k u0 r a0 zh ei1 er0 t
 Courbe	k u1 r p
-Courben	k u1 r p n
+Courben	k u1 r b ax0 n
 Courbë	k u1 r p
 Coureur	k u1 r ooe0 r
 Coureuren	k u1 r ooe0 r ax0 n
@@ -11701,7 +11624,7 @@ Cours	k uer1
 Coursë	k uer1 ax1
 Coursen	k uer1 r ax0 n
 Course	k u1 r s
-Courssen	k u1 r s n
+Courssen	k u1 r s ax0 n
 Coursse	k u1 r s ax0
 Coursemaschinn	k u1 r s m a0 sh i0 n
 Coursemaschinnen	k u1 r s m a0 sh i0 n ax0 n
@@ -11710,13 +11633,13 @@ Coursier	k u1 r s j ee0
 Coursière	k u1 r s j aae0 r
 Cousin	k u1 z in0
 Cousinë	k u1 z in0 ax1
-Cousinen	k u1 z ii0 ax0 n
+Cousinen	k u1 z in0 ax0 n
 Cousine	k u1 z i0 n
 Cousineën	k u1 z i0 n ax1 n
 Cousineë	k u1 z i0 n ax1
 Coussin	k u1 s in0
-Coussinen	k u1 s ii0 ax0 n
-Coussine	k u1 s ii0 ax0
+Coussinen	k u1 s in0 ax0 n
+Coussine	k u1 s in0 ax0
 Coût	k uu1
 Couvert	k u1 v aae0 r
 Couverte	k u1 v aae0 r ax0
@@ -11737,9 +11660,8 @@ Covidkrisen	k oo1 v i0 t k r ii0 z ax0 n
 Covidkrise	k oo1 v i0 t k r ii0 z ax0
 Covidmesure	k oo1 v i0 t m ax0 z yy0 r
 Covidmesurë	k oo1 v i0 t m ax0 z u0 r
-Covidmesuren	k oo1 v i0 t m ax0 z yy0 r n
+Covidmesuren	k oo1 v i0 t m ax0 z yy0 r ax0 n
 Covid-19	k oo1 v i0 t n o1 n ts e0 ng
-Covid-19	k oo1 v i0 t
 Covid-19-Emprunt	k oo1 v i0 t n o1 n ts e0 ng an1 m p r in0
 Covid-19-Kris	k oo1 v i0 t n o1 n ts e0 ng k r ii0 s
 Covid-19-Mesure	k oo1 v i0 t n o1 n ts e0 ng m ax0 z yy1 r
@@ -11747,11 +11669,11 @@ crawlen	k r a1 l ax0 n
 crawle	k r a1 l ax0
 crawl	k r a1 l ax0
 crawls	k r a1 l ax0
-crawlt	k r a1 l ax0
-gecrawlt	g ax0 k r a1 l ax0
+crawlt	k r a1 l t
+gecrawlt	g ax0 k r a1 l t
 Crayon	k r aae1 j on0
-Crayonen	k r aae1 j oo0 ax0 n
-Crayone	k r aae1 j oo0 ax0
+Crayonen	k r aae1 j on0 ax0 n
+Crayone	k r aae1 j on0 ax0
 Crayong	k r aae1 j o0 ng
 Crayongen	k r aae1 j o0 ng ax0 n
 Crayonge	k r aae1 j o0 ng ax0
@@ -11759,10 +11681,10 @@ Createur	k r e0 a0 t ooe1 r
 Createuren	k r e0 a0 t ooe1 r ax0 n
 Createure	k r e0 a0 t ooe1 r ax0
 Creatrice	k r e0 a0 t r i1 s
-Creatricen	k r e0 a0 t r i1 s n
+Creatricen	k r e0 a0 t r i1 s ax0 n
 Creatricë	k r e0 a0 t r i1 s
 Crèche	k r aae1 ch
-Crèchen	k r aae1 ch n
+Crèchen	k r aae1 ch ax0 n
 Crèchë	k r aae1 ch
 Crèchëplaz	k r aae1 sh ax0 p l aa0 ts
 Crèchëplazen	k r aae1 sh ax0 p l aa0 ts ax0 n
@@ -11771,7 +11693,7 @@ Cremant	k r ee1 m an0
 Cremante	k r ee1 m an0 ax0
 Cremantsfläsch	k r ee1 m an0 s f l ae0 sh
 Crème	k r aae1 m
-Crèmen	k r aae1 m n
+Crèmen	k r aae1 m ax0 n
 Crèmë	k r aae1 m
 Crèmëflütt	k r aae0 m ax0 f l y1 t
 Crèmëflütten	k r aae0 m ax0 f l y1 t ax0 n
@@ -11779,7 +11701,7 @@ Crèmëflütte	k r aae0 m ax0 f l y1 t ax0
 Cresson	k r ae1 s on0
 Crevette	k r ax1 v ae0 t
 Crevettë	k r ax1 v ae0 t
-Crevetten	k r ax1 v ae0 t n
+Crevetten	k r ax1 v ae0 t ax0 n
 Cric	k r i1 k
 Cricken	k r i1 k ax0 n
 Cricke	k r i1 k ax0
@@ -11789,7 +11711,7 @@ crispéier	k r i0 s p ei1 er0
 crispéiers	k r i0 s p ei1 er0 s
 crispéiert	k r i0 s p ei1 er0 t
 Critère	k r i1 t aae0 r
-Critèren	k r i1 t aae0 r n
+Critèren	k r i1 t aae0 r ax0 n
 Critèrë	k r i1 t aae0 r
 Crochet	k r o1 sh aae0
 Crochete	k r o1 sh aae0 ax0
@@ -11804,13 +11726,13 @@ cross	k r o1 s
 crosst	k r o1 s t
 gecrosst	g ax0 k r o1 s t
 Cru	k r yy1
-Cruen	k r ue1 n
-Crue	k r ue1
+Cruen	k r yy1 ax0 n
+Crue	k r yy1 ax0
 Crustacé	k r y1 s t a0 s ee0
 Crustacéen	k r y1 s t a0 s ee0 ax0 n
 Crustacéë	k r y1 s t a0 s ee0 ax1
 Cube	k yy1 p
-Cuben	k yy1 p n
+Cuben	k yy1 b ax0 n
 Cubë	k u1 p
 Cuisse	k jw i1 s
 Culot	k y1 l oo0
@@ -11826,7 +11748,7 @@ cumuléier	k y0 m y0 l ei1 er0
 cumuléiers	k y0 m y0 l ei1 er0 s
 cumuléiert	k y0 m y0 l ei1 er0 t
 Curetage	k y1 r t aa0 sh
-Curetagen	k y1 r t aa0 sh n
+Curetagen	k y1 r t aa0 zh ax0 n
 Curetagë	k y1 r t aa0 sh
 Curiositéit	k y0 r j o0 z i0 t ei1 t
 Curiositéiten	k y0 r j o0 z i0 t ei1 t ax0 n
@@ -11848,8 +11770,8 @@ Cyclistin	s i0 k l i1 s t i0 n
 Cyclistinnen	s i0 k l i1 s t i0 n ax0 n
 Cyclistinne	s i0 k l i1 s t i0 n ax0
 Cystite	s i0 s t i1 t
-Cystitten	s i0 s t i1 t n
-Cystitte	s i0 s t i1 t
+Cystitten	s i0 s t i1 t ax0 n
+Cystitte	s i0 s t i1 t ax0
 Da	d aa1
 Daach	d aa1 xh
 David	d aa1 v ax0 t
@@ -12011,8 +11933,8 @@ Dalle	d a1 l ax0
 Dällchen	d ae1 l ch ax0 n
 Dällche	d ae1 l ch ax0
 Dame	d a1 m
-Dammen	d a1 m n
-Damme	d a1 m
+Dammen	d a1 m ax0 n
+Damme	d a1 m ax0
 damen	d aa1 m ax0 n
 dame	d aa1 m ax0
 daams	d aa1 m s
@@ -12033,7 +11955,7 @@ Dammenequipe	d a1 m e0 n e0 k i0 p
 Dammentoilette	d a1 m ae0 n t w a0 l ae0 t
 Dammesport	d a1 m ax0 sh p o0 r t
 Dammevestiaire	d a1 m ax0 v ae0 s t j aae0 r
-Dammevestiairen	d a1 m ax0 v ae0 s t j aae0 r n
+Dammevestiairen	d a1 m ax0 v ae0 s t j aae0 r ax0 n
 Dammevestiairë	d a1 m ax0 v ae0 s t j aae0 r
 Dammevestiär	d a1 m ax0 v ae0 s t j aae0 r
 Dammevestiären	d a1 m ax0 v ae0 s t j aae0 r ax0 n
@@ -12237,11 +12159,11 @@ deboutéiers	d e0 b u0 t ei1 er0 s
 deboutéiert	d e0 b u0 t ei1 er0 t
 debrouilléieren	d e0 b r u0 j ei1 ax0 r ax0 n
 debrouilléiere	d e0 b r u0 j ei1 ax0 r ax0
-debrouilléier	d e0 b r u0 j ei1 ax0
-debrouilléiers	d e0 b r u0 j ei1 ax0 s
-debrouilléiert	d e0 b r u0 j ei1 ax0 t
+debrouilléier	d e0 b r u0 j ei1 er0
+debrouilléiers	d e0 b r u0 j ei1 er0 s
+debrouilléiert	d e0 b r u0 j ei1 er0 t
 Debutant	d ee1 b y0 t an0
-Debutanten	d ee1 b u0 t an0 ax0 n
+Debutanten	d ee1 b y0 t an0 ax0 n
 Debutantë	d ee1 b u0 t an0 ax1
 Debutante	d e0 b y0 t an1 t
 Debutanteën	d ee1 b y0 t an0 t ax0 n
@@ -12260,10 +12182,9 @@ decapéiere	d e0 k a0 p ei1 ax0 r ax0
 decapéier	d e0 k a0 p ei1 er0
 decapéiers	d e0 k a0 p ei1 er0 s
 decapéiert	d e0 k a0 p ei1 er0 t
-dech	d e1 ch
 dech	d ax1 ch
 Decharge	d e0 sh a1 r sh
-Dechargen	d e0 sh a1 r sh n
+Dechargen	d e0 sh a1 r zh ax0 n
 Dechargë	d e0 sh a1 r sh
 dechargéieren	d e0 sh a0 r zh ei1 ax0 r ax0 n
 dechargéiere	d e0 sh a0 r zh ei1 ax0 r ax0
@@ -12291,7 +12212,7 @@ Deckche	d ae1 k ch ax0
 Déckdaarm	d e1 k d aa0 m
 déckdinn	d e1 k d i0 n
 déckdi	d e1 k d i0
-déckgedoen	d e1 k zz ax0 d o0 ax0 n
+déckgedoen	d e1 k g ax0 d o0 ax0 n
 déckdoen	d e1 k d oo0 ax0 n
 déckdoe	d e1 k d oo0 ax0
 Deckel	d ae1 k ax0 l
@@ -12320,7 +12241,7 @@ déckflësseg	d e1 k f l ax0 s ax0 ch
 déckflëssegt	d e1 k f l ax0 s ax0 zz t
 déckhalen	d e1 k h aa0 l ax0 n
 déckhale	d e1 k h aa0 l ax0
-déckgehal	d e1 k zz ax0 h a0 l
+déckgehal	d e1 k g ax0 h a0 l
 déckgehalen	d e1 k g ax0 h aa0 l ax0 n
 Déckkapp	d e1 k a0 p
 Déckkäpp	d e1 k ae0 p
@@ -12365,7 +12286,7 @@ decouragéier	d e0 k u0 r a0 zh ei1 er0
 decouragéiers	d e0 k u0 r a0 zh ei1 er0 s
 decouragéiert	d e0 k u0 r a0 zh ei1 er0 t
 Dedicace	d e0 d i0 k a1 s
-Dedicacen	d e0 d i0 k a1 s n
+Dedicacen	d e0 d i0 k a1 s ax0 n
 Dedicacë	d e0 d i0 k a1 s
 dedicasséieren	d e0 d i0 k a0 s ei1 ax0 r ax0 n
 dedicasséiere	d e0 d i0 k a0 s ei1 ax0 r ax0
@@ -12439,15 +12360,15 @@ Deenungs-hen	d ee1 n u0 ng s h ae1 n
 Deenungs-he	d ee1 n u0 ng s h ae1
 Deewelt	d ee1 v ax0 l t
 Defaillance	d e0 f a0 j an1 s
-Defaillancen	d e0 f a0 j an1 s n
+Defaillancen	d e0 f a0 j an1 s ax0 n
 Defaillancë	d e0 f a0 j an1 s
 defekt	d e0 f ae1 k t
 Defekt	d e0 f ae1 k t
 Defekter	d e0 f ae1 k t er0
 defensiv	d e0 f ae0 n z ii1 f
 Defi	d e0 f ii1
-Defien	d e0 f ie1 n
-Defie	d e0 f ie1
+Defien	d e0 f ii1 ax0 n
+Defie	d e0 f ii1 ax0
 Defibrillator	d e0 f i0 b r i0 l a0 t oo1 r
 Defibrillatoren	d e0 f i0 b r i0 l a0 t oo1 r ax0 n
 Defibrillatore	d e0 f i0 b r i0 l a0 t oo1 r ax0
@@ -12554,8 +12475,8 @@ Déierendoktesch	d ei1 ax0 r ax0 n d o0 k t ax0 sh
 Déierendokteschen	d ei1 ax0 r ax0 n d o0 k t ax0 sh ax0 n
 Déierendoktesche	d ei1 ax0 r ax0 n d o0 k t ax0 sh ax0
 Déiereprotein	d ei1 ax0 r ax0 p r o0 t e0 i0 n
-Déiereproteinnen	d ei1 ax0 r ax0 p r o0 t e0 i0 ax0 n
-Déiereproteinne	d ei1 ax0 r ax0 p r o0 t e0 i0 ax0
+Déiereproteinnen	d ei1 ax0 r ax0 p r o0 t e0 i0 n ax0 n
+Déiereproteinne	d ei1 ax0 r ax0 p r o0 t e0 i0 n ax0
 Déiererass	d ei1 ax0 r ax0 r a0 s
 Déiererasse	d ei1 ax0 r ax0 r a0 s ax0
 Déiererassen	d ei1 ax0 r ax0 r a0 s ax0 n
@@ -12583,7 +12504,7 @@ Déiljen	d ei1 l j ax0 n
 Déilje	d ei1 l j ax0
 deinstalléieren	d e0 i0 n s t a0 l ei1 ax0 r ax0 n
 Déischen	d ei1 s j ax0 n
-Déische	d ei1 s
+Déische	d ei1 s j ax0
 Déisercher	d ei1 z ch er0
 Deisermillen	d ai0 z er0 m i1 l ax0 n
 Deisermille	d ai0 z er0 m i1 l ax0
@@ -12684,7 +12605,7 @@ Dëlpesse	d ax1 l p ax0 s ax0
 dem	d ax1 m
 Demande	d ax1 m an0 t
 Demarche	d e0 m a1 r sh
-Demarchen	d e0 m a1 r ch ax0 n
+Demarchen	d e0 m a1 r sh ax0 n
 Demarchë	d e0 m a1 r sh
 demarréieren	d e0 m aa0 r ei1 ax0 r ax0 n
 demarréiere	d e0 m aa0 r ei1 ax0 r ax0
@@ -12704,13 +12625,13 @@ dementéier	d e0 m ae0 n t ei1 er0
 dementéiers	d e0 m ae0 n t ei1 er0 s
 dementéiert	d e0 m ae0 n t ei1 er0 t
 Dementi	d e0 m ae1 n t ii0
-Dementien	d e0 m ae1 n t ie0 n
-Dementie	d e0 m ae1 n t ie0
+Dementien	d e0 m ae1 n t ii0 ax0 n
+Dementie	d e0 m ae1 n t ii0 ax0
 Demenz	d e0 m ae1 n ts
 Demenzen	d e0 m ae1 n ts ax0 n
 Demenze	d e0 m ae1 n ts ax0
 Deminage	d e0 m i0 n aa1 sh
-Deminagen	d e0 m i0 n aa1 sh n
+Deminagen	d e0 m i0 n aa1 zh ax0 n
 Deminagë	d e0 m i0 n aa1 sh
 demissionéieren	d e0 m i0 s j o0 n ei1 ax0 r ax0 n
 demissionéiere	d e0 m i0 s j o0 n ei1 ax0 r ax0
@@ -12728,7 +12649,7 @@ Demografen	d e0 m o0 g r aa1 f ax0 n
 Demografe	d e0 m o0 g r aa1 f ax0
 demografesch	d e0 m o0 g r aa0 f ax1 sh
 Demografie	d e0 m o0 g r a0 f ii1
-Demografien	d e0 m o0 g r a0 f ii1 n
+Demografien	d e0 m o0 g r a0 f ii1 ax0 n
 Demografië	d e0 m o0 g r a0 f ii1 ax1
 Demografin	d e0 m o0 g r aa1 f i0 n
 Demografinnen	d e0 m o0 g r aa1 f i0 n ax0 n
@@ -12738,7 +12659,7 @@ Demographen	d e0 m o0 g r aa1 f ax0 n
 Demographe	d e0 m o0 g r aa1 f ax0
 demographesch	d e0 m o0 g r aa1 f ax0 sh
 Demographie	d e0 m o0 g r a0 f ii1
-Demographien	d e0 m o0 g r a0 f ii1 n
+Demographien	d e0 m o0 g r a0 f ii1 ax0 n
 Demographië	d e0 m o0 g r a0 f ii1 ax1
 Demographin	d e0 m o0 g r aa1 f i0 n
 Demographinnen	d e0 m o0 g r aa1 f i0 n ax0 n
@@ -12769,7 +12690,7 @@ demonstréier	d e0 m o0 n s t r ei1 er0
 demonstréiers	d e0 m o0 n s t r ei1 er0 s
 demonstréiert	d e0 m o0 n s t r ei1 er0 t
 Demontage	d e0 m on0 t aa1 sh
-Demontagen	d e0 m on0 t aa1 sh n
+Demontagen	d e0 m on0 t aa1 zh ax0 n
 Demontagë	d e0 m on0 t aa1 sh
 demontéieren	d e0 m o0 n t ei1 ax0 r ax0 n
 demontéiere	d e0 m o0 n t ei1 ax0 r ax0
@@ -12883,10 +12804,10 @@ depanéier	d e0 p a0 n ei1 er0
 depanéiers	d e0 p a0 n ei1 er0 s
 depanéiert	d e0 p a0 n ei1 er0 t
 Depannage	d e0 p a0 n aa1 sh
-Depannagen	d e0 p a0 n aa1 sh n
+Depannagen	d e0 p a0 n aa1 zh ax0 n
 Depannagë	d e0 p a0 n aa1 sh
 Depanneuse	d e0 p a0 n yy1 s
-Depanneusen	d e0 p a0 n yy1 s n
+Depanneusen	d e0 p a0 n yy1 z ax0 n
 Depanneusë	d e0 p a0 n yy1 s
 Depart	d e1 p aa0 r
 Departe	d e1 p aa0 r ax0
@@ -12923,7 +12844,7 @@ deplacéier	d e0 p l a0 s ei1 er0
 deplacéiers	d e0 p l a0 s ei1 er0 s
 deplacéiert	d e0 p l a0 s ei1 er0 t
 Depliant	d ee1 p l i0 an0
-Deplianten	d e1 p l j an0 ax0 n
+Deplianten	d ee1 p l i0 an0 ax0 n
 Depliante	d ee1 p l i0 an0 ax0
 deponéieren	d e0 p o0 n ei1 ax0 r ax0 n
 deponéiere	d e0 p o0 n ei1 ax0 r ax0
@@ -12931,7 +12852,7 @@ deponéier	d e0 p o0 n ei1 er0
 deponéiers	d e0 p o0 n ei1 er0 s
 deponéiert	d e0 p o0 n ei1 er0 t
 Deponie	d e0 p o0 n ii1
-Deponien	d e0 p o0 n ii1 n
+Deponien	d e0 p o0 n ii1 ax0 n
 Deponië	d e0 p o0 n ii1 ax1
 Deportatioun	d e0 p o0 r t a0 s j o1 w n
 Deportatiounen	d e0 p o0 r t a0 s j o1 w n ax0 n
@@ -12947,7 +12868,7 @@ deposéier	d e0 p o0 z ei1 er0
 deposéiers	d e0 p o0 z ei1 er0 s
 deposéiert	d e0 p o0 z ei1 er0 t
 Depositaire	d e0 p o0 z i0 t aae1 r
-Depositairen	d e0 p o0 z i0 t aae1 r n
+Depositairen	d e0 p o0 z i0 t aae1 r ax0 n
 Depositairë	d e0 p o0 z i0 t aae1 r
 Depositär	d e0 p o0 z i0 t aae1 r
 Depositären	d e0 p o0 z i0 t aae1 r ax0 n
@@ -13027,8 +12948,8 @@ derfir	d er0 f ier1
 dergéint	d er0 g ei1 n t
 dergéinthalen	d er0 g ei1 n t h aa0 l ax0 n
 dergéinthale	d er0 g ei1 n t h aa0 l ax0
-dergéintgehal	d er0 g ei1 n t zz ax0 h a0 l
-dergéintgehalen	d er0 g ei1 n t zz ax0 h aa0 l ax0 n
+dergéintgehal	d er0 g ei1 n t g ax0 h a0 l
+dergéintgehalen	d er0 g ei1 n t g ax0 h aa0 l ax0 n
 derhanner	d er0 h a1 n er0
 derhannerknéien	d er0 h a1 n er0 k n ei0 ax0 n
 derhannerknéie	d er0 h a1 n er0 k n ei0 ax0
@@ -13072,7 +12993,7 @@ deroutéiert	d e0 r u0 t ei1 er0 t
 dertëschent	d er0 t ax1 sh ax0 n t
 dertëschentfueren	d er0 t ax1 sh ax0 n t f uer0 r ax0 n
 dertëschentfuere	d er0 t ax1 sh ax0 n t f uer0 r ax0
-dertëschentgefuer	d er0 t ax1 sh ax0 n t zz ax0 f uer0
+dertëschentgefuer	d er0 t ax1 sh ax0 n t g ax0 f uer0
 dertëschentgoen	d er0 t ax1 sh ax0 n t g oo0 ax0 n
 dertëschentgoe	d er0 t ax1 sh ax0 n t g oo0 ax0
 dertëschentgaang	d er0 t ax1 sh ax0 n t g aa0 ng
@@ -13082,7 +13003,7 @@ dertëschentkomm	d er0 t ax1 sh ax0 n t k o0 m
 dertëscht	d er0 t ax1 sh t
 dertëschtfueren	d er0 t ax1 sh t f uer0 r ax0 n
 dertëschtfuere	d er0 t ax1 sh t f uer0 r ax0
-dertëschtgefuer	d er0 t ax1 sh t zz ax0 f uer0
+dertëschtgefuer	d er0 t ax1 sh t g ax0 f uer0
 dertëschtgoen	d er0 t ax1 sh t g oo0 ax0 n
 dertëschtgoe	d er0 t ax1 sh t g oo0 ax0
 dertëschtgaang	d er0 t ax1 sh t g aa0 ng
@@ -13116,9 +13037,9 @@ desagreabelen	d e0 z a0 g r e0 aa1 b ax0 l ax0 n
 Desaster	d e0 z a1 s t er0
 Desavantage	d e0 z a0 v an0 t aa1 sh
 Desavantagë	d e0 z a0 v an0 t aa1 sh
-Desavantagen	d e0 z a0 v an0 t aa1 sh n
+Desavantagen	d e0 z a0 v an0 t aa1 zh ax0 n
 Descente	d e0 s an1 t
-Descenten	d e0 s an1 t n
+Descenten	d e0 s an1 t ax0 n
 Descentë	d e0 s an1 t
 Dësch	d ax1 sh
 Dëscher	d ax1 sh er0
@@ -13200,7 +13121,7 @@ Desinfizéierungsseef	d e0 z i0 n f i0 ts ei1 ax0 r u0 ng s z ee0 f
 Desinfizéierungsseefen	d e0 z i0 n f i0 ts ei1 ax0 r u0 ng s z ee0 f ax0 n
 Desinfizéierungsseefe	d e0 z i0 n f i0 ts ei1 ax0 r u0 ng s z ee0 f ax0
 Desinformatiounscampagne	d e0 z i0 n f o0 r m a0 s j o1 w n s k an0 m p a0 nh
-Desinformatiounscampagnen	d e0 z i0 n f o0 r m a0 s j o1 w n s k an0 m p a0 nh n
+Desinformatiounscampagnen	d e0 z i0 n f o0 r m a0 s j o1 w n s k an0 m p a0 nh ax0 n
 Desinformatiounscampagnë	d e0 z i0 n f o0 r m a0 s j o1 w n s k an0 m p a0 nh
 desinstalléieren	d e0 z i0 n s t a0 l ei1 ax0 r ax0 n
 desinstalléiere	d e0 z i0 n s t a0 l ei1 ax0 r ax0
@@ -13256,7 +13177,7 @@ Detektivin	d e0 t ae0 k t ii1 v i0 n
 Detektivinnen	d e0 t ae0 k t ii1 v i0 n ax0 n
 Detektivinne	d e0 t ae0 k t ii1 v i0 n ax0
 Determinatioun	d e0 t ae0 r m i0 n a0 s j o1 w n
-Determinatioune	d e0 t ae0 r m i0 n a0 s j o1 w n ax0 
+Determinatioune	d e0 t ae0 r m i0 n a0 s j o1 w n ax0
 Determinatiounen	d e0 t ae0 r m i0 n a0 s j o1 w n ax0 n
 Determinatiouner	d e0 t ae0 r m i0 n a0 s j o1 w n ax0 n
 detonéieren	d e0 t o0 n ei1 ax0 r ax0 n
@@ -13366,8 +13287,8 @@ Dichterinnen	d i1 ch t ax0 r i0 n ax0 n
 Dichterinne	d i1 ch t ax0 r i0 n ax0
 dichtmaachen	d i1 ch t m aa0 xh ax0 n
 dichtmaache	d i1 ch t m aa0 xh ax0
-dichtgemaach	d i1 ch t zz ax0 m aa0 xh
-dichtgemaacht	d i1 ch t zz ax0 m aa0 xh t
+dichtgemaach	d i1 ch t g ax0 m aa0 xh
+dichtgemaacht	d i1 ch t g ax0 m aa0 xh t
 Dichtung	d i1 ch t u0 ng
 Dichtungen	d i1 ch t u0 ng ax0 n
 Dichtunge	d i1 ch t u0 ng ax0
@@ -13380,7 +13301,7 @@ Dictée	d i1 k t ee0
 Dictéeën	d i1 k t ee0 ax0 n
 Dictéeë	d i1 k t ee0 ax1
 Dictionnaire	d i0 k s j o0 n aae1 r
-Dictionnairen	d i0 k s j o0 n aae1 r n
+Dictionnairen	d i0 k s j o0 n aae1 r ax0 n
 Dictionnairë	d i0 k s j o0 n aae1 r
 didaktesch	d i0 d a1 k t ax0 sh
 didaktescht	d i0 d a1 k t ax0 sh t
@@ -13443,11 +13364,10 @@ Dieselmotor	d ii1 z ax0 l m o0 t oo0 r
 Dieselmotoren	d ii1 z ax0 l m o0 t oo0 r ax0 n
 Dieselmotore	d ii1 z ax0 l m o0 t oo0 r ax0
 Dieteticien	d i0 e0 t e0 t i0 s j in1
-Dieteticien	d i1 e0 t e0 t i0 s
-Dieteticienen	d i1 e0 t i0 t i0 s ax0 n
-Dieteticiene	d i1 e0 t i0 t i0 s ax0
+Dieteticienen	d i0 e0 t e0 t i0 s j in1 ax0 n
+Dieteticiene	d i0 e0 t e0 t i0 s j in1 ax0
 Dieteticienne	d i0 e0 t e0 t i0 s j ae1 n
-Dieteticiennen	d i1 e0 t e0 t i0 s n
+Dieteticiennen	d i0 e0 t e0 t i0 s j ae1 n ax0 n
 Dieteticiennë	d i1 e0 t e0 t i0 s
 diffaméieren	d i0 f a0 m ei1 ax0 r ax0 n
 diffaméiere	d i0 f a0 m ei1 ax0 r ax0
@@ -13468,15 +13388,15 @@ diffuséier	d i0 f y0 z ei1 er0
 diffuséiers	d i0 f y0 z ei1 er0 s
 diffuséiert	d i0 f y0 z ei1 er0 t
 Diffuseur	d i0 f y0 z ooe1 r
-Diffuseuren	d i0 f u0 z ooe1 r ax0 n
-Diffuseure	d i0 f u0 z ooe1 r ax0
+Diffuseuren	d i0 f y0 z ooe1 r ax0 n
+Diffuseure	d i0 f y0 z ooe1 r ax0
 Diffusioun	d i0 f y0 z j o1 w n
 Digestif	d i1 zh ae0 s t i0 f
 Digestifen	d i1 zh ae0 s t i0 f ax0 n
 Digestife	d i1 zh ae0 s t i0 f ax0
 digital	d i0 zh i0 t aa1 l
 digitale	d i0 zh i0 t aa1 l ax0
-Digitalisatioun	d i0 zh i0 t a0 l i0 z a0 s j o1 w n 
+Digitalisatioun	d i0 zh i0 t a0 l i0 z a0 s j o1 w n
 Digitalisatioune	d i0 zh i0 t a0 l i0 z a0 s j o1 w n ax0
 Digitalisatiounen	d i0 zh i0 t a0 l i0 z a0 s j o1 w n ax0 n
 digitaliséieren	d i0 zh i0 t a0 l i0 z ei1 ax0 r ax0 n
@@ -13513,8 +13433,8 @@ Diktatorin	d i0 k t a0 t oo1 r i0 n
 Diktatorinnen	d i0 k t a0 t oo1 r i0 n ax0 n
 Diktatorinne	d i0 k t a0 t oo1 r i0 n ax0
 Diktatur	d i0 k t a0 t uer1
-Diktaturen	d i0 k t a0 t uu1 ax0 n
-Diktature	d i0 k t a0 t uu1 ax0
+Diktaturen	d i0 k t a0 t uu1 r ax0 n
+Diktature	d i0 k t a0 t uu1 r ax0
 diktéieren	d i0 k t ei1 ax0 r ax0 n
 diktéiere	d i0 k t ei1 ax0 r ax0
 diktéier	d i0 k t ei1 er0
@@ -13560,10 +13480,9 @@ di	d i1
 Dinosaurier	d i0 n oo0 z au1 r i0 er0
 Dinosaurieree	d i0 n oo0 z au1 r j er0 ee0
 Dinosaurierskelett	d i0 n oo0 z au1 r i0 er0 s k ax0 l ae0 t
-Dinosaurierskelett	d i0 n oo0 z au1 r i0 er0 s k ax0 l
-Dinosaurierskeletter	d i0 n oo0 z au1 r i0 er0 s k ax0 l er0
+Dinosaurierskeletter	d i0 n oo0 z au1 r i0 er0 s k ax0 l ae0 t er0
 Dioptrie	d i0 o0 p t r ii1
-Dioptrien	d i0 o0 p t r ii1 n
+Dioptrien	d i0 o0 p t r ii1 ax0 n
 Dioptrië	d i0 o0 p t r ii1 ax1
 Diphtherie	d i1 f t e0 r ii0
 Diphthong	d i1 f t o0 ng
@@ -13594,7 +13513,7 @@ dir	d ier1
 Dir	d ier1
 Dirbecht	d ier1 b ax0 ch t
 Directrice	d i0 r ae0 k t r i1 s
-Directricen	d i0 r ae0 k t r i1 s n
+Directricen	d i0 r ae0 k t r i1 s ax0 n
 Directricë	d i0 r ae0 k t r i1 s
 direkt	d i0 r ae1 k t
 direkte	d i0 r ae1 k t ax0
@@ -13713,7 +13632,7 @@ Disqualifikatiounen	d i0 s k w a0 l i0 f i0 k a0 s j o1 w n ax0 n
 Disqualifikatioune	d i0 s k w a0 l i0 f i0 k a0 s j o1 w n ax0
 disqualifizéieren	d i0 s k a0 l i0 f i0 ts ei1 ax0 r ax0 n
 Disque	d i1 s k
-Disquen	d i1 s k n
+Disquen	d i1 s k ax0 n
 Disquë	d i1 s k ax1
 Dissertatioun	d i0 s aae0 r t a0 s j o1 w n
 Dissertatiounen	d i0 s aae0 r t a0 s j o1 w n ax0 n
@@ -13742,8 +13661,8 @@ Distraktioun	d i0 s t r a0 k s j o1 w n
 Distraktiounen	d i0 s t r a0 k s j o1 w n ax0 n
 Distraktioune	d i0 s t r a0 k s j o1 w n ax0
 Distributeur	d i0 s t r i0 b y0 t ooe1 r
-Distributeuren	d i0 s t r i0 b u0 t ooe1 r ax0 n
-Distributeure	d i0 s t r i0 b u0 t ooe1 r ax0
+Distributeuren	d i0 s t r i0 b y0 t ooe1 r ax0 n
+Distributeure	d i0 s t r i0 b y0 t ooe1 r ax0
 Distrikt	d i0 s t r i1 k t
 Distrikter	d i0 s t r i1 k t er0
 Distrikte	d i0 s t r i1 k t ax0
@@ -13754,8 +13673,8 @@ disziplinéier	d i0 s ts i0 p l i0 n ei1 er0
 disziplinéiers	d i0 s ts i0 p l i0 n ei1 er0 s
 disziplinéiert	d i0 s ts i0 p l i0 n ei1 er0 t
 Ditti	d i1 t ii0
-Dittien	d i1 t ie0 n
-Dittie	d i1 t ie0
+Dittien	d i1 t ii0 ax0 n
+Dittie	d i1 t ii0 ax0
 ditzen	d i1 ts ax0 n
 ditze	d i1 ts ax0
 ditz	d i1 ts
@@ -13786,8 +13705,8 @@ divorcéier	d i0 v o0 r s ei1 er0
 divorcéiers	d i0 v o0 r s ei1 er0 s
 divorcéiert	d i0 v o0 r s ei1 er0 t
 Diwwi	d i1 v ii0
-Diwwie	d i1 v ie0
-Diwwien	d i1 v ie0 n
+Diwwie	d i1 v ii0 ax0
+Diwwien	d i1 v ii0 ax0 n
 Dixième	d i1 z j ae0 m
 djëft	d zz ax1 f t
 Djembé	d zh ae1 m b ee0
@@ -13809,10 +13728,10 @@ dobleiwen	d oo1 b l ai0 v ax0 n
 dobleiwe	d oo1 b l ai0 v ax0
 dobliwwen	d oo1 b l i0 v ax0 n
 Doctrine	d o0 k t r i0 n
-Doctrinnen	d o1 k t r i0 n n
-Doctrinne	d o1 k t r i0 n
+Doctrinnen	d o1 k t r i0 n ax0 n
+Doctrinne	d o1 k t r i0 n ax0
 Documentaire	d o0 k y0 m an0 t aae1 r
-Documentairen	d o0 k y0 m an0 t aae1 r n
+Documentairen	d o0 k y0 m an0 t aae1 r ax0 n
 Documentairë	d o0 k y0 m an0 t aae1 r
 dodranner	d oo0 d r a1 n er0
 dodrun	d oo0 d r u1 n
@@ -13902,7 +13821,7 @@ Dolch	d o1 l ch
 Dolchen	d o1 l ch ax0 n
 Dolche	d o1 l ch ax0
 Doleance	d o0 l e0 an1 s
-Doleancen	d o0 l e0 an1 s n
+Doleancen	d o0 l e0 an1 s ax0 n
 Doleancë	d o0 l e0 an1 s
 Doléiner	d oo1 l ei0 n er0
 Doléinesch	d oo1 l ei0 n ax0 sh
@@ -13923,15 +13842,15 @@ domadden	d oo0 m a1 d ax0 n
 domadde	d oo0 m a1 d ax0
 domadder	d oo0 m a1 d er0
 Domaine	d o0 m aae1 n
-Domainen	d o0 m aae1 n n
+Domainen	d o0 m aae1 n ax0 n
 Domainë	d o0 m aae1 n
 Domän	d o0 m aae1 n
 Domänen	d o0 m aae1 n ax0 n
 Domäne	d o0 m aae1 n ax0
 domat	d oo1 m a0 t
 Domicile	d o0 m i0 s i1 l
-Domicillen	d o0 m i0 s i1 l n
-Domicille	d o0 m i0 s i1 l
+Domicillen	d o0 m i0 s i1 l ax0 n
+Domicille	d o0 m i0 s i1 l ax0
 domiciliéieren	d o0 m i0 s i0 l j ei1 ax0 r ax0 n
 domiciliéiere	d o0 m i0 s i0 l j ei1 ax0 r ax0
 domiciliéier	d o0 m i0 s i0 l j ei1 er0
@@ -13969,7 +13888,7 @@ Dompteur	d on0 t ooe1 r
 Dompteuren	d on0 t ooe1 r ax0 n
 Dompteure	d on0 t ooe1 r ax0
 Dompteuse	d on0 t yy1 s
-Dompteusen	d on0 t yy1 s n
+Dompteusen	d on0 t yy1 z ax0 n
 Dompteusë	d on0 t yy1 s
 Don	d on1
 Donen	d on1 ax0 n
@@ -13978,7 +13897,7 @@ Donateur	d o1 n a0 t ooe0 r
 Donateuren	d o1 n a0 t ooe0 r ax0 n
 Donateure	d o1 n a0 t ooe0 r ax0
 Donatrice	d o0 n a0 t r i1 s
-Donatricen	d o0 n a0 t r i1 s n
+Donatricen	d o0 n a0 t r i1 s ax0 n
 Donatricë	d o0 n a0 t r i1 s
 Dondel	d o1 n d ax0 l
 donidden	d o0 n i1 d ax0 n
@@ -14057,7 +13976,7 @@ Dos	d oo1 s
 Dosen	d oo1 z ax0 n
 Dose	d o1 z ax0
 Dosage	d oo1 z aa0 sh
-Dosagen	d oo1 z aa0 sh n
+Dosagen	d oo1 z aa0 zh ax0 n
 Dosagë	d oo1 z aa0 sh
 doséieren	d oo0 z ei1 ax0 r ax0 n
 doséiere	d oo0 z ei1 ax0 r ax0
@@ -14129,7 +14048,7 @@ Doudemassen	d o1 w d ax0 m a0 s ax0 n
 Doudemasse	d o1 w d ax0 m a0 s ax0
 Doudesaffer	d o1 w d ax0 z a0 f er0
 Doudesannonce	d o1 w d ax0 z a0 n on0 s
-Doudesannoncen	d o1 w d ax0 z a0 n on0 s n
+Doudesannoncen	d o1 w d ax0 z a0 n on0 s ax0 n
 Doudesannoncë	d o1 w d ax0 z a0 n on0 s
 Doudeschäin	d o1 w d ax0 sh aei0 n
 Doudeschäi	d o1 w d ax0 sh aei0
@@ -14168,13 +14087,13 @@ Douse	d o1 w z ax0
 Dousterterhaff	d o0 w s t er0 t er0 h a1 f
 dout	d o1 w t
 Doute	d u1 t
-Doutten	d u1 t n
-Doutte	d u1 t
+Doutten	d u1 t ax0 n
+Doutte	d u1 t ax0
 doutkräischen	d o0 w t k r aei1 sh ax0 n
 doutkräische	d o0 w t k r aei1 sh ax0
 doutlaachen	d o1 w t l aa0 xh ax0 n
 doutlaache	d o1 w t l aa0 xh ax0
-doutgelaacht	d o1 w t zz ax0 l aa0 xh t
+doutgelaacht	d o1 w t g ax0 l aa0 xh t
 doutsaufen	d o0 w t z aeu1 f ax0 n
 doutsaufe	d o0 w t z aeu1 f ax0
 doutgesoff	d o0 w t zz ax1 z o0 f
@@ -14182,12 +14101,12 @@ sëfs	z ax1 f s
 sëft	z ax1 f t
 doutschaffen	d o1 w t sh a0 f ax0 n
 doutschaffe	d o1 w t sh a0 f ax0
-doutgeschafft	d o1 w t zz ax0 sh a0 f t
+doutgeschafft	d o1 w t g ax0 sh a0 f t
 Doutschlag	d o1 w t sh l aa0 xh
 doutschloen	d o1 w t sh l oo0 ax0 n
 doutschloe	d o1 w t sh l oo0 ax0
 Douzième	d uu1 z j ae0 m
-Douzièmen	d uu1 z j ae0 m n
+Douzièmen	d uu1 z j ae0 m ax0 n
 Douzièmë	d uu1 z j ae0 m
 dovun	d o0 f u1 n
 dovu	d o0 f u1
@@ -14305,7 +14224,7 @@ dramatiséiers	d r a0 m a0 t i0 z ei1 er0 s
 dramatiséiert	d r a0 m a0 t i0 z ei1 er0 t
 dramaulen	d r a1 m au0 l ax0 n
 dramaule	d r a1 m au0 l ax0
-dragemault	d r a1 rh ax0 m au0 l t
+dragemault	d r a1 g ax0 m au0 l t
 Dramberuff	d r aa1 m b ax0 r u0 f
 Dramberuffer	d r aa1 m b ax0 r u0 f er0
 dra	d r a1
@@ -14359,8 +14278,8 @@ draus	d r aeu1 s
 Drauwegebeess	d r au1 v ax0 g ax0 b ee0 s
 Drauwegebeesser	d r au1 v ax0 g ax0 b ee0 s er0
 Drauwejelli	d r au0 v ax0 zh ae1 l ii0
-Drauwejellien	d r au0 v ax0 zh ae1 l ie0 n
-Drauwejellie	d r au0 v ax0 zh ae1 l ie0
+Drauwejellien	d r au0 v ax0 zh ae1 l ii0 ax0 n
+Drauwejellie	d r au0 v ax0 zh ae1 l ii0 ax0
 Drauwelies	d r au1 v ax0 l ie0 s
 Drauweliesen	d r au1 v ax0 l ie0 z ax0 n
 Drauweliese	d r au1 v ax0 l ie0 z ax0
@@ -14447,8 +14366,7 @@ Dréierinne	d r ei1 ax0 r i0 n ax0
 dréif	d r ei1 f
 dréift	d r ei1 f t
 Dréihälschen	d r ei1 h ae0 l s j ax0 n
-Dréihälsche	d r ei1 h ae0 l s
-Dréihälschen	d r ei1 h ae0 l s j
+Dréihälsche	d r ei1 h ae0 l s j ax0
 Dréihälsercher	d r ei1 h ae0 l z ch er0
 Dréimoment	d r ei1 m o0 m ae0 n t
 Dréimomenter	d r ei1 m o0 m ae0 n t er0
@@ -14500,7 +14418,7 @@ Drëps	d r ax1 p s
 Drëpsen	d r ax1 p z ax0 n
 Drëpse	d r ax1 p z ax0
 Drëpschen	d r ax1 p s j ax0 n
-Drëpsche	d r ax1 p s
+Drëpsche	d r ax1 p s j ax0
 Drëpsercher	d r ax1 p z ch er0
 Drëpseform	d r ax1 p s ax0 f o0 r m
 drëpsen	d r ax1 p s ax0 n
@@ -14517,7 +14435,7 @@ Dress	d r ae1 s
 Dressen	d r ae1 s ax0 n
 Dresse	d r ae1 s ax0
 Dresscode	d r ae1 s k oo0 t
-Dresscoden	d r ae1 s k oo0 t n
+Dresscoden	d r ae1 s k oo0 d ax0 n
 Dresscodë	d r ae1 s k oo0 t
 drësseg	d r ax1 s ax0 ch
 Drësseger	d r ax1 s ax0 zz er0
@@ -14691,9 +14609,8 @@ gedrosselt	g ax0 d r o1 s ax0 l t
 Drot	d r oo1 t
 droteg	d r oo1 t ax0 ch
 Droung	d r oo1 u0 ng
-Droung	d r oo1 u0
-Drounge	d r oo1 u0 ax0
-Droungen	d r oo1 u0 ax0 n
+Drounge	d r oo1 u0 ng ax0
+Droungen	d r oo1 u0 ng ax0 n
 Druddel	d r u1 d ax0 l
 Druddelen	d r u1 d ax0 l ax0 n
 Druddele	d r u1 d ax0 l ax0
@@ -14793,9 +14710,8 @@ Duederen	d ue1 d ax0 r ax0 n
 Duedere	d ue1 d ax0 r ax0
 Duelem	d ue1 l ax0 m
 Duell	d u0 ae1 l
-Duell	d u0 ae1
-Duellen	d u0 ae1 ax0 n
-Duelle	d u0 ae1 ax0
+Duellen	d u0 ae1 l ax0 n
+Duelle	d u0 ae1 l ax0
 duelléieren	d u0 ae0 l ei1 ax0 r ax0 n
 duer	d uer1
 duerch	d uer1 ch
@@ -14824,9 +14740,8 @@ duerchbriech	d uer0 ch b r ie1 ch
 duerchbriecht	d uer0 ch b r ie1 ch t
 Duerchbroch	d uer1 ch b r o0 xh
 duerchchecken	d uer1 ch t sh ae0 k ax0 n
-duerchchecke	d uer1 ch t sh ae0
-duerchchecken	d uer1 ch t sh ae0 k
-duerchgecheckt	d uer1 ch d ch ae0 k t
+duerchchecke	d uer1 ch t sh ae0 k ax0
+duerchgecheckt	d uer1 ch g ax0 t sh ae0 k t
 duerchdenken	d uer0 ch d ae1 ng k ax0 n
 duerchdenke	d uer0 ch d ae1 ng k ax0
 duerchdenk	d uer0 ch d ae1 ng k
@@ -14846,8 +14761,8 @@ Duerchernaner	d uer0 zz er0 n aa1 n er0
 duerchernaner	d uer0 zz er0 n aa1 n er0
 duercherneemaachen	d uer0 zz er0 n ee1 m aa0 xh ax0 n
 duercherneemaache	d uer0 zz er0 n ee1 m aa0 xh ax0
-duercherneegemaach	d uer0 zz er0 n ee1 zz ax0 m aa0 xh
-duercherneegemaacht	d uer0 zz er0 n ee1 zz ax0 m aa0 xh t
+duercherneegemaach	d uer0 zz er0 n ee1 g ax0 m aa0 xh
+duercherneegemaacht	d uer0 zz er0 n ee1 g ax0 m aa0 xh t
 duercherneen	d uer0 zz er0 n ee1 n
 Duercherneen	d uer0 zz er0 n ee1 n
 Duerchernee	d uer1 zz er0 n ee0
@@ -14856,7 +14771,7 @@ duercherneendrénken	d uer0 zz er0 n ee1 n d r e0 ng k ax0 n
 duercherneendrénke	d uer0 zz er0 n ee1 n d r e0 ng k ax0
 duerchfalen	d uer1 ch f aa0 l ax0 n
 duerchfale	d uer1 ch f aa0 l ax0
-duerchgefall	d uer1 ch zz ax0 f a0 l
+duerchgefall	d uer1 ch g ax0 f a0 l
 Duerchfall	d uer1 ch f a0 l
 duerchfeieren	d uer1 ch f ai0 ax0 r ax0 n
 duerchfeiere	d uer1 ch f ai0 ax0 r ax0
@@ -14864,7 +14779,7 @@ duerchféieren	d uer1 ch f ei0 ax0 r ax0 n
 duerchféiere	d uer1 ch f ei0 ax0 r ax0
 duerchfueren	d uer1 ch f uer0 r ax0 n
 duerchfuere	d uer1 ch f uer0 r ax0
-duerchgefuer	d uer1 ch zz ax0 f uer0
+duerchgefuer	d uer1 ch g ax0 f uer0
 Duerchgang	d uer1 ch g a0 ng
 Duerchgäng	d uer1 ch g ae0 ng
 Duerchgank	d uer1 ch g a0 ng k
@@ -14882,8 +14797,8 @@ duerchgräifen	d uer1 ch g r aei0 f ax0 n
 duerchgräife	d uer1 ch g r aei0 f ax0
 duerchhalen	d uer1 ch h aa0 l ax0 n
 duerchhale	d uer1 ch h aa0 l ax0
-duerchgehal	d uer1 ch zz ax0 h a0 l
-duerchgehalen	d uer1 ch zz ax0 h aa0 l ax0 n
+duerchgehal	d uer1 ch g ax0 h a0 l
+duerchgehalen	d uer1 ch g ax0 h aa0 l ax0 n
 duerchhuelen	d uer1 ch h ue0 l ax0 n
 duerchhuele	d uer1 ch h ue0 l ax0
 duerchgeholl	d uer1 ch zz ax0 h o0 l
@@ -14892,29 +14807,29 @@ duerchkomme	d uer1 ch k o0 m ax0
 duerchkomm	d uer1 ch k o0 m
 duerchkucken	d uer1 ch k u0 k ax0 n
 duerchkucke	d uer1 ch k u0 k ax0
-duerchgekuckt	d uer1 ch zz ax0 k u0 k t
+duerchgekuckt	d uer1 ch g ax0 k u0 k t
 duerchkucken	d uer0 ch k u1 k ax0 n
 duerchkucke	d uer0 ch k u1 k ax0
 duerchkucks	d uer0 ch k u1 k s
 duerchkuckt	d uer0 ch k u1 k t
 duerchliesen	d uer1 ch l ie0 z ax0 n
 duerchliese	d uer1 ch l ie0 z ax0
-duerchgelies	d uer1 ch zz ax0 l ie0 s
+duerchgelies	d uer1 ch g ax0 l ie0 s
 duerchliichten	d uer0 ch l ii1 ch t ax0 n
 duerchliichte	d uer0 ch l ii1 ch t ax0
 duerchliicht	d uer0 ch l ii1 ch t
 duerchliichts	d uer0 ch l ii1 ch t s
 duerchloossen	d uer1 ch l oo0 s ax0 n
 duerchloosse	d uer1 ch l oo0 s ax0
-duerchgelooss	d uer1 ch zz ax0 l oo0 s
+duerchgelooss	d uer1 ch g ax0 l oo0 s
 duerchmaachen	d uer1 ch m aa0 xh ax0 n
 duerchmaache	d uer1 ch m aa0 xh ax0
-duerchgemaach	d uer1 ch zz ax0 m aa0 xh
-duerchgemaacht	d uer1 ch zz ax0 m aa0 xh t
+duerchgemaach	d uer1 ch g ax0 m aa0 xh
+duerchgemaacht	d uer1 ch g ax0 m aa0 xh t
 Duerchmiesser	d uer1 ch m ie0 s er0
 duerchpëtzen	d uer1 ch p ax0 ts ax0 n
 duerchpëtze	d uer1 ch p ax0 ts ax0
-duerchgepëtzt	d uer1 ch zz ax0 p ax0 ts t
+duerchgepëtzt	d uer1 ch g ax0 p ax0 ts t
 duerchschaffen	d uer1 ch sh a0 f ax0 n
 duerchschloen	d uer1 ch sh l oo0 ax0 n
 duerchschloe	d uer1 ch sh l oo0 ax0
@@ -14929,12 +14844,12 @@ duerchgesat	d uer1 ch zz ae0 z a0 t
 duerchsichen	d uer0 ch z i1 ch ax0 n
 duerchsiche	d uer0 ch z i1 ch ax0
 duerchsich	d uer0 ch z i1 ch
-duerchsichs	d uer0 ch z i1 k s
+duerchsichs	d uer0 ch z i1 ch s
 duerchsicht	d uer0 ch z i1 ch t
 duerchsichteg	d uer1 ch z i0 ch t ax0 ch
 duerchsickeren	d uer1 ch z i0 k ax0 r ax0 n
 duerchsickere	d uer1 ch z i0 k ax0 r ax0
-duerchgesickert	d uer1 ch zz ax0 z i0 k er0 t
+duerchgesickert	d uer1 ch g ax0 z i0 k er0 t
 duerchsiichteg	d uer1 ch z ii0 ch t ax0 ch
 duerchstoen	d uer1 ch sh t oo0 ax0 n
 duerchstoe	d uer1 ch sh t oo0 ax0
@@ -14945,12 +14860,10 @@ duerchwuesse	d uer0 ch v ue1 s ax0
 duerchwuessene	d uer0 ch v ue1 s ax0 n ax0
 duerchwullen	d uer1 ch v u0 l ax0 n
 duerchwulle	d uer1 ch v u0 l ax0
-duerchgewullt	d uer1 ch zz ax0 v u0 l t
-duerchwullen	d uer0 ch v u1 l ax0 n
-duerchwulle	d uer0 ch v u1 l ax0
-duerchwull	d uer0 ch v u1 l
-duerchwulls	d uer0 ch v u1 l s
-duerchwullt	d uer0 ch v u1 l t
+duerchgewullt	d uer1 ch g ax0 v u0 l t
+duerchwull	d uer1 ch v u0 l
+duerchwulls	d uer1 ch v u0 l s
+duerchwullt	d uer1 ch v u0 l t
 duerchzéien	d uer1 ch ts ei0 ax0 n
 duerchzéie	d uer1 ch ts ei0 ax0
 Duerchzoch	d uer1 ch ts o0 xh
@@ -14967,8 +14880,8 @@ duerfs	d uer1 f s
 duerft	d uer1 f t
 duerfir	d uer0 f ier1
 Duerfkär	d uer1 f k aer0
-Duerfkären	d uer1 f k aer0 ax0 n
-Duerfkäre	d uer1 f k aer0 ax0
+Duerfkären	d uer1 f k aer0 r ax0 n
+Duerfkäre	d uer1 f k aer0 r ax0
 Duerfkierch	d uer1 f k ier0 ch
 Duerfkierche	d uer1 f k ier0 ch ax0
 Duerfkierchen	d uer1 f k ier0 ch ax0 n
@@ -14980,7 +14893,7 @@ Duerfmuseken	d uer1 f m u0 z e0 k ax0 n
 Duerfmuseke	d uer1 f m u0 z e0 k ax0
 duerfueren	d uer1 f uer0 r ax0 n
 duerfuere	d uer1 f uer0 r ax0
-duergefuer	d uer1 zz ax0 f uer0
+duergefuer	d uer1 g ax0 f uer0
 Duerfveräin	d uer1 f ax0 r aei0 n
 Duerfveräi	d uer1 f ax0 r aei0
 Duerfveräiner	d uer1 f ax0 r aei0 n er0
@@ -14995,21 +14908,21 @@ duergoe	d uer1 g oo0 ax0
 duergaang	d uer1 g aa0 ng
 duerhalen	d uer1 h aa0 l ax0 n
 duerhale	d uer1 h aa0 l ax0
-duergehal	d uer1 zz ax0 h a0 l
-duergehalen	d uer1 zz ax0 h aa0 l ax0 n
+duergehal	d uer1 g ax0 h a0 l
+duergehalen	d uer1 g ax0 h aa0 l ax0 n
 duerkommen	d uer1 k o0 m ax0 n
 duerkomme	d uer1 k o0 m ax0
 duerkënnt	d uer1 k ax0 n t
 duerkomm	d uer1 k o0 m
 duerlafen	d uer1 l aa0 f ax0 n
 duerlafe	d uer1 l aa0 f ax0
-duergelaf	d uer1 zz ax0 l a0 f
+duergelaf	d uer1 g ax0 l a0 f
 duerleeën	d uer1 l ee0 ax0 n
 duerleeë	d uer1 l ee0 ax0
 duermaachen	d uer1 m aa0 xh ax0 n
 duermaache	d uer1 m aa0 xh ax0
-duergemaach	d uer1 zz ax0 m aa0 xh
-duergemaacht	d uer1 zz ax0 m aa0 xh t
+duergemaach	d uer1 g ax0 m aa0 xh
+duergemaacht	d uer1 g ax0 m aa0 xh t
 duerno	d uer1 n oo0
 duerop	d uer1 r o0 p
 Duerscht	d uer1 sh t
@@ -15077,8 +14990,8 @@ Dusch	d u1 sh
 Duschen	d u1 sh ax0 n
 Dusche	d u1 sh ax0
 Duschcabine	d u1 sh k a0 b i0 n
-Duschcabinnen	d u1 sh k a0 b i0 n n
-Duschcabinne	d u1 sh k a0 b i0 n
+Duschcabinnen	d u1 sh k a0 b i0 n ax0 n
+Duschcabinne	d u1 sh k a0 b i0 n ax0
 duschen	d u1 sh ax0 n
 dusche	d u1 sh ax0
 dusch	d u1 sh
@@ -15132,7 +15045,7 @@ dynamiséiert	d i0 n a0 m i0 z ei1 er0 t
 Dynamit	d i0 n a0 m i1 t
 Dynastie	d i0 n a0 s t ii1
 Dynastië	d i0 n a0 s t ii1 ax1
-Dynastien	d i0 n a0 s t ii1 n
+Dynastien	d i0 n a0 s t ii1 ax0 n
 Dysfonctionement	d i0 s f on0 ng k s j o0 n ax0 m ae1 n t
 Dysfonctionnement	d i0 s f on0 k s j o0 n ax1 m ae0 n t
 Dysfonctionnementer	d i0 s f on0 k s j o0 n ax1 m ae0 n t er0
@@ -15152,8 +15065,7 @@ dystopesch	d i0 s t oo1 p ax0 sh
 dystopesche	d i0 s t oo1 p ax0 sh ax0
 Dystopie	d i0 s t o0 p ii1
 Dystopië	d i0 s t o0 p ii1 ax1
-Dystopien	d i0 s t o0 p ii1 n
-e	ee1
+Dystopien	d i0 s t o0 p ii1 ax0 n
 Eau-de-vie	oo0 d ax0 v ii1
 Ebbe	ae1 b ax0
 Ebben	ae1 b ax0 n
@@ -15171,7 +15083,7 @@ ecartéiers	e0 k a0 r t ei1 er0 s
 ecartéiert	e0 k a0 r t ei1 er0 t
 ech	ax1 ch
 Echange	e0 sh an1 sh
-Echangen	e0 sh an1 sh n
+Echangen	e0 sh an1 zh ax0 n
 Echangë	e0 sh an1 sh
 echangéieren	e0 sh an0 zh ei1 ax0 r ax0 n
 echangéiere	e0 sh an0 zh ei1 ax0 r ax0
@@ -15185,7 +15097,7 @@ Echantillon	e0 sh an1 t j on0
 Echantillonen	e0 sh an1 t j on0 ax0 n
 Echantillone	e0 sh an1 t j on0 ax0
 Echeance	e0 sh e0 an1 s
-Echeancen	e0 sh e0 an1 s n
+Echeancen	e0 sh e0 an1 s ax0 n
 Echeancë	e0 sh e0 an1 s
 Echec	e0 sh ae1 k
 Echecken	e0 sh ae1 k ax0 n
@@ -15194,10 +15106,10 @@ Echo	ee1 k oo0
 Echoen	ee1 k oo0 ax0 n
 Echoe	ee1 k oo0 ax0
 Echografie	e0 k oo0 g r a0 f ii1
-Echografien	e0 k oo0 g r a0 f ii1 n
+Echografien	e0 k oo0 g r a0 f ii1 ax0 n
 Echografië	e0 k oo0 g r a0 f ii1 ax1
 Echographie	e0 k oo0 g r a0 f ii1
-Echographien	e0 k oo0 g r a0 f ii1 n
+Echographien	e0 k oo0 g r a0 f ii1 ax0 n
 Echographië	e0 k oo0 g r a0 f ii1 ax1
 echt	ae1 ch t
 echter	ae1 ch t er0
@@ -15218,11 +15130,11 @@ Eclat	e0 k l aa1
 Eclaten	e0 k l aa1 ax0 n
 Eclate	e0 k l aa1 ax0
 Ecoute	ee0 k u1 t
-Ecoutten	ee0 k u1 t n
-Ecoutte	ee0 k u1 t
+Ecoutten	ee0 k u1 t ax0 n
+Ecoutte	ee0 k u1 t ax0
 Ecran	ee1 k r an0
-Ecranen	ee1 k r aa0 ax0 n
-Ecrane	ee1 k r aa0 ax0
+Ecranen	ee1 k r an0 ax0 n
+Ecrane	ee1 k r an0 ax0
 Ecuador	ee1 k w a0 d oo0 r
 Ecuadorianer	ee0 k w a0 d oo0 r j aa1 n er0
 Ecuadorianerin	ee0 k w a0 d oo0 r j aa1 n ax0 r i0 n
@@ -15262,7 +15174,7 @@ Educatiounsprojet	e0 d y0 k a0 s j o1 w n s p r o0 zh ee0
 Educatiounsprojeten	e0 d y0 k a0 s j o1 w n s p r o0 zh ee0 ax0 n
 Educatiounsprojete	e0 d y0 k a0 s j o1 w n s p r o0 zh ee0 ax0
 Educatrice	ee1 d y0 k a0 t r i0 s
-Educatricen	ee1 d y0 k a0 t r i0 s n
+Educatricen	ee1 d y0 k a0 t r i0 s ax0 n
 Educatricë	ee1 d y0 k a0 t r i0 s
 edukativ	ee0 d u0 k a0 t ii1 f
 edukative	ee0 d u0 k a0 t ii1 v ax0
@@ -15383,8 +15295,7 @@ eelz	ee1 l ts
 eelzt	ee1 l ts t
 gëeelzt	g ax0 ee1 l ts t
 Eemaischen	ee1 m ai0 s j ax0 n
-Eemaische	ee1 m ai0 s
-Eemaischen	ee1 m ai0 s j
+Eemaische	ee1 m ai0 s j ax0
 Eemer	ee1 m er0
 Eemeren	ee1 m ax0 r ax0 n
 Eemere	ee1 m ax0 r ax0
@@ -15547,11 +15458,9 @@ Egoen	ee1 g oo0 ax0 n
 Egoe	ee1 g oo0 ax0
 Egoismus	e0 g o0 i1 s m u0 s
 Egoist	e0 g o0 i1 s t
-Egoist	e0 g o0 i1 s
-Egoisten	e0 g o0 i1 s ax0 n
-Egoiste	e0 g o0 i1 s ax0
+Egoisten	e0 g o0 i1 s t ax0 n
+Egoiste	e0 g o0 i1 s t ax0
 egoistesch	e0 g o0 i1 s t ax0 sh
-egoistesch	e0 g o0 i1 s t
 egozentresch	e0 g o0 ts ae1 n t r ax0 sh
 egozentresche	e0 g o0 ts ae1 n t r ax0 sh ax0
 Egozentriker	e0 g o0 ts ae1 n t r i0 k er0
@@ -15562,11 +15471,11 @@ Egozentrismus	e0 g oo0 ts ae0 n t r i1 s m u0 s
 eichen	ai1 ch ax0 n
 eiche	ai1 ch ax0
 eich	ai1 ch
-eichs	ai1 k s
+eichs	ai1 ch s
 eicht	ai1 ch t
 Eidechs	ai1 d ae0 k s
-Eidechsen	ai1 d ae0 ch z ax0 n
-Eidechse	ai1 d ae0 ch z ax0
+Eidechsen	ai1 d ae0 k z ax0 n
+Eidechse	ai1 d ae0 k z ax0
 eidel	ai1 d ax0 l
 eidele	ai1 d ax0 l ax0
 eidelen	ai1 d ax0 l ax0 n
@@ -15624,7 +15533,7 @@ Eileseech	ai1 l ax0 z ee0 ch
 Eileseechen	ai1 l ax0 z ee0 ch ax0 n
 Eileseeche	ai1 l ax0 z ee0 ch ax0
 Éimaischen	ei1 m ai0 s j ax0 n
-Éimaische	ei1 m ai0 s
+Éimaische	ei1 m ai0 s j ax0
 Éimereng	ei1 m ax0 r e0 ng
 Éimeschbaach	ei1 m ax0 sh b aa0 xh
 Éimischbaach	ei1 m i0 sh b aa0 xh
@@ -15680,11 +15589,11 @@ Eisebunnsschwell	ai0 z e0 b u0 n s sh w ae1 l
 Eisebunnsschwellen	ai1 z e0 b u0 n s sh w ae0 l ax0 n
 Eisebunnsschwelle	ai0 z e0 b u0 n s sh w ae1 l ax0
 Eisebunnsstreck	ai1 z e0 b u0 n s sh t r ae0 k
-Eisebunnsstrecke	ai1 z e0 b u0 n s sh t r ax0
-Eisebunnsstrecken	ai1 z e0 b u0 n s sh t r ax0 n
+Eisebunnsstrecke	ai1 z e0 b u0 n s sh t r ae0 k ax0
+Eisebunnsstrecken	ai1 z e0 b u0 n s sh t r ae0 k ax0 n
 Eisebunnswaggon	ai1 z e0 b u0 n s v a0 g on0
-Eisebunnswaggonen	ai1 z e0 b u0 n s v a0 g oo0 ax0 n
-Eisebunnswaggone	ai1 z e0 b u0 n s v a0 g oo0 ax0
+Eisebunnswaggonen	ai1 z e0 b u0 n s v a0 g on0 ax0 n
+Eisebunnswaggone	ai1 z e0 b u0 n s v a0 g on0 ax0
 Eisegelänner	ai1 z ax0 g ax0 l ae0 n er0
 Eisegelännere	ai1 z ax0 g ax0 l ae0 n ax0 r ax0
 Eisegelänneren	ai1 z ax0 g ax0 l ae0 n ax0 r ax0 n
@@ -15747,7 +15656,7 @@ Ekippen	e0 k i1 p ax0 n
 Ekippe	e0 k i1 p ax0
 Ekippegeescht	e0 k i1 p ax0 g ee0 sh t
 Eklampsie	e0 k l a0 m p s ii1
-Eklampsien	e0 k l a0 m p s ii1 n
+Eklampsien	e0 k l a0 m p s ii1 ax0 n
 Eklampsië	e0 k l a0 m p s ii1 ax1
 Eko	ee1 k oo0
 ekologesch	e0 k o0 l oo1 g ax0 sh
@@ -15850,8 +15759,8 @@ eliminéiert	e0 l i0 m i0 n ei1 er0 t
 elitär	e0 l i0 t aae1 r
 elitäre	e0 l i0 t aae1 r ax0
 Elite	e0 l i1 t
-Elitten	e0 l i1 t n
-Elitte	e0 l i1 t
+Elitten	e0 l i1 t ax0 n
+Elitte	e0 l i1 t ax0
 Elitt	e0 l i1 t
 Elittezaldot	e0 l i1 t ax0 ts a0 l d oo0 t
 Elittezaldoten	e0 l i1 t ax0 ts a0 l d oo0 t ax0 n
@@ -15903,7 +15812,7 @@ emailléier	e0 m a0 j ei1 er0
 emailléiers	e0 m a0 j ei1 er0 s
 emailléiert	e0 m a0 j ei1 er0 t
 Emaischen	ee1 m ai0 s j ax0 n
-Emaische	ee1 m ai0 s
+Emaische	ee1 m ai0 s j ax0
 ëmänneren	ax1 m ae0 n ax0 r ax0 n
 ëmännere	ax1 m ae0 n ax0 r ax0
 Ëmännerung	ax1 m ae0 n ax0 r u0 ng
@@ -15918,7 +15827,7 @@ emanzipéier	e0 m a0 n ts i0 p ei1 er0
 emanzipéiers	e0 m a0 n ts i0 p ei1 er0 s
 emanzipéiert	e0 m a0 n ts i0 p ei1 er0 t
 Emballage	an0 m b a0 l aa1 sh
-Emballagen	an0 m b a0 l aa1 sh n
+Emballagen	an0 m b a0 l aa1 zh ax0 n
 Emballagë	an0 m b a0 l aa1 zh ax0
 Embargo	ae0 m b a1 r g oo0
 Embargoen	ae0 m b a1 r g oo0 ax0 n
@@ -15940,14 +15849,14 @@ embêtéiert	an0 m b aae0 t ei1 er0 t
 ëmbilde	ax1 m b i0 l d ax0
 ëmbitzen	ax1 m b i0 ts ax0 n
 ëmbitze	ax1 m b i0 ts ax0
-ëmgebitzt	ax1 m zz ax0 b i0 ts t
+ëmgebitzt	ax1 m g ax0 b i0 ts t
 ëmgebutt	ax1 m zz ax0 b u0 t
 ëmbliederen	ax1 m b l ie0 d ax0 r ax0 n
 ëmbliedere	ax1 m b l ie0 d ax0 r ax0
 ëmblosen	ax1 m b l oo0 z ax0 n
 ëmblose	ax1 m b l oo0 z ax0
 Embolie	an0 m b o0 l ii1
-Embolien	an0 m b o0 l ii1 n
+Embolien	an0 m b o0 l ii1 ax0 n
 Embolië	an0 m b o0 l ii1 ax1
 ëmbréngen	ax1 m b r e0 ng ax0 n
 ëmbrénge	ax1 m b r e0 ng ax0
@@ -15959,10 +15868,10 @@ Embryoen	ae1 m b r i0 oo0 ax0 n
 Embryoe	ae1 m b r i0 oo0 ax0
 ëmbuchen	ax1 m b u0 xh ax0 n
 ëmbuche	ax1 m b u0 xh ax0
-ëmgebucht	ax1 m zz ax0 b u0 xh t
+ëmgebucht	ax1 m g ax0 b u0 xh t
 ëmdeefen	ax1 m d ee0 f ax0 n
 ëmdeefe	ax1 m d ee0 f ax0
-ëmgedeeft	ax1 m zz ax0 d ee0 f t
+ëmgedeeft	ax1 m g ax0 d ee0 f t
 ëmdenken	ax1 m d ae0 ng k ax0 n
 ëmdenke	ax1 m d ae0 ng k ax0
 ëmdëppen	ax1 m d ax0 p ax0 n
@@ -15970,7 +15879,7 @@ Embryoe	ae1 m b r i0 oo0 ax0
 ëmgedëppt	ax1 m zz ax0 d ax0 p t
 ëmdinn	ax1 m d i0 n
 ëmdi	ax1 m d i0
-ëmgedoen	ax1 m zz ax0 d o0 ax0 n
+ëmgedoen	ax1 m g ax0 d o0 ax0 n
 ëmdirigéieren	ax1 m d i0 r i0 zh ei0 ax0 r ax0 n
 ëmdirigéiere	ax1 m d i0 r i0 zh ei0 ax0 r ax0
 ëmdirigéiert	ax1 m d i0 r i0 zh ei0 er0 t
@@ -15992,13 +15901,13 @@ Emeringerhaff	ee0 m ax0 r i0 ng er0 h a1 f
 ëmfaasst	ax0 m f aa1 s t
 ëmfalen	ax1 m f aa0 l ax0 n
 ëmfale	ax1 m f aa0 l ax0
-ëmgefall	ax1 m zz ax0 f a0 l
+ëmgefall	ax1 m g ax0 f a0 l
 Ëmfang	ax1 m f a0 ng
 Ëmfank	ax1 m f a0 ng k
 Ëmfeld	ax1 m f ae0 l t
 ëmfëllen	ax1 m f ax0 l ax0 n
 ëmfëlle	ax1 m f ax0 l ax0
-ëmgefëllt	ax1 m zz ax0 f ax0 l t
+ëmgefëllt	ax1 m g ax0 f ax0 l t
 ëmfonctionéieren	ax1 m f on0 ng k s j o0 n ei0 ax0 r ax0 n
 ëmformuléieren	ax1 m f o0 r m u0 l ei0 ax0 r ax0 n
 ëmformuléiere	ax1 m f o0 r m u0 l ei0 ax0 r ax0
@@ -16049,14 +15958,10 @@ Emeringerhaff	ee0 m ax0 r i0 ng er0 h a1 f
 ëmgoen	ax0 m g oo1 ax0 n
 ëmgoe	ax0 m g oo1 ax0
 ëmgaang	ax0 m g aa1 ng
-ëmgees	ax0 m g ee1 s
 ëmgeet	ax0 m g ee1 t
 ëmgéi	ax0 m g ei1
 ëmginn	ax0 m g i1 n
 ëmgitt	ax0 m g i1 t
-ëmgoen	ax1 m g oo0 ax0 n
-ëmgoe	ax1 m g oo0 ax0
-ëmgaang	ax1 m g aa0 ng
 ëmgees	ax1 m g ee0 s
 ëmgruewen	ax1 m g r ue0 v ax0 n
 ëmgruewe	ax1 m g r ue0 v ax0
@@ -16094,7 +15999,7 @@ Emissioune	e0 m i0 s j o1 w n ax0
 Emissiounen	e0 m i0 s j o1 w n ax0 n
 ëmkippen	ax1 m k i0 p ax0 n
 ëmkippe	ax1 m k i0 p ax0
-ëmgekippt	ax1 m zz ax0 k i0 p t
+ëmgekippt	ax1 m g ax0 k i0 p t
 ëmkippt	ax1 m k i0 p t
 ëmklameren	ax0 m k l aa1 m ax0 r ax0 n
 ëmklamere	ax0 m k l aa1 m ax0 r ax0
@@ -16117,7 +16022,7 @@ Emissiounen	e0 m i0 s j o1 w n ax0 n
 Ëmkrees	ax1 m k r ee0 s
 ëmkucken	ax1 m k u0 k ax0 n
 ëmkucke	ax1 m k u0 k ax0
-ëmgekuckt	ax1 m zz ax0 k u0 k t
+ëmgekuckt	ax1 m g ax0 k u0 k t
 ëmzekucken	ax1 m ts ax0 k u0 k ax0 n
 Ëmlaf	ax1 m l aa0 f
 Ëmlaut	ax1 m l aeu0 t
@@ -16135,7 +16040,7 @@ Emissiounen	e0 m i0 s j o1 w n ax0 n
 ëmleie	ax1 m l ai0 ax0
 ëmlueden	ax1 m l ue0 d ax0 n
 ëmluede	ax1 m l ue0 d ax0
-ëmgelueden	ax1 m zz ax0 l ue0 d ax0 n
+ëmgelueden	ax1 m g ax0 l ue0 d ax0 n
 ëmmellen	ax1 m ae0 l ax0 n
 ëmmelle	ax1 m ae0 l ax0
 Emmentaler	ae1 m ax0 n t aa0 l er0
@@ -16149,7 +16054,7 @@ Emmerdeur	an0 m aae0 r d ooe1 r
 Emmerdeuren	an0 m aae0 r d ooe1 r ax0 n
 Emmerdeure	an0 m aae0 r d ooe1 r ax0
 Emmerdeuse	an0 m aae0 r d yy1 s
-Emmerdeusen	an0 m aae0 r d yy1 s n
+Emmerdeusen	an0 m aae0 r d yy1 z ax0 n
 Emmerdeusë	an0 m aae0 r d yy1 s
 ëmmerhin	ax0 m er0 h i1 n
 ëmmerhi	ax0 m er0 h i1
@@ -16165,8 +16070,8 @@ Emotioune	e0 m o0 s j o1 w n ax0
 Emotiounen	e0 m o0 s j o1 w n ax0 n
 ëmpaken	ax1 m p aa0 k ax0 n
 ëmpake	ax1 m p aa0 k ax0
-ëmgepaakt	ax1 m zz ax0 p aa0 k t
-ëmgepak	ax1 m zz ax0 p a0 k
+ëmgepaakt	ax1 m g ax0 p aa0 k t
+ëmgepak	ax1 m g ax0 p a0 k
 empêchéieren	an0 m p aae0 sh ei1 ax0 r ax0 n
 empêchéiere	an0 m p aae0 sh ei1 ax0 r ax0
 empêchéier	an0 m p aae0 sh ei1 er0
@@ -16228,7 +16133,7 @@ Employée	an0 m p l w a1 j ee0
 Employeur	an0 m p l w a1 j ooe0 r
 ëmpolen	ax1 m p oo0 l ax0 n
 ëmpole	ax1 m p oo0 l ax0
-ëmgepoolt	ax1 m zz ax0 p oo0 l t
+ëmgepoolt	ax1 m g ax0 p oo0 l t
 emprisonéieren	an0 m p r i0 z o0 n ei1 ax0 r ax0 n
 emprisonéiere	an0 m p r i0 z o0 n ei1 ax0 r ax0
 emprisonéier	an0 m p r i0 z o0 n ei1 er0
@@ -16239,7 +16144,7 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmprogramméiert	ax1 m p r o0 g r a0 m ei0 er0 t
 ëmpuchen	ax1 m p u0 xh ax0 n
 ëmpuche	ax1 m p u0 xh ax0
-ëmgepucht	ax1 m zz ax0 p u0 xh t
+ëmgepucht	ax1 m g ax0 p u0 xh t
 ëmpuchs	ax1 m p u0 xh s
 ëmquartéieren	ax1 m k w a0 r t ei0 ax0 r ax0 n
 ëmquartéiere	ax1 m k w a0 r t ei0 ax0 r ax0
@@ -16254,10 +16159,10 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmräisst	ax0 m r aei1 s t
 ëmrappen	ax1 m r a0 p ax0 n
 ëmrappe	ax1 m r a0 p ax0
-ëmgerappt	ax1 m zz ax0 r a0 p t
+ëmgerappt	ax1 m g ax0 r a0 p t
 ëmraumen	ax1 m r au0 m ax0 n
 ëmraume	ax1 m r au0 m ax0
-ëmgeraumt	ax1 m zz ax0 r au0 m t
+ëmgeraumt	ax1 m g ax0 r au0 m t
 ëmzeraumen	ax1 m ts ax0 r au0 m ax0 n
 ëmrechnen	ax1 m r ae0 ch n ax0 n
 ëmrechne	ax1 m r ae0 ch n ax0
@@ -16270,7 +16175,7 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 Ëmsätz	ax1 m z ae0 ts
 ëmschaffen	ax1 m sh a0 f ax0 n
 ëmschaffe	ax1 m sh a0 f ax0
-ëmgeschafft	ax1 m zz ax0 sh a0 f t
+ëmgeschafft	ax1 m g ax0 sh a0 f t
 ëmschalten	ax1 m sh a0 l t ax0 n
 ëmschalte	ax1 m sh a0 l t ax0
 ëmschëdden	ax1 m sh ax0 d ax0 n
@@ -16285,7 +16190,7 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmschmäisse	ax1 m sh m aei0 s ax0
 ëmschoulen	ax1 m sh o0 w l ax0 n
 ëmschoule	ax1 m sh o0 w l ax0
-ëmgeschoult	ax1 m zz ax0 sh o0 w l t
+ëmgeschoult	ax1 m g ax0 sh o0 w l t
 ëmschreiwen	ax0 m sh r ai1 v ax0 n
 ëmschreiwe	ax0 m sh r ai1 v ax0
 ëmschreif	ax0 m sh r ai1 f
@@ -16328,8 +16233,6 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmstell	ax0 m sh t ae1 l
 ëmstells	ax0 m sh t ae1 l s
 ëmstellt	ax0 m sh t ae1 l t
-ëmstellen	ax1 m sh t ae0 l ax0 n
-ëmstelle	ax1 m sh t ae0 l ax0
 Ëmstellung	ax1 m sh t ae0 l u0 ng
 Ëmstellungen	ax1 m sh t ae0 l u0 ng ax0 n
 Ëmstellunge	ax1 m sh t ae0 l u0 ng ax0
@@ -16344,13 +16247,13 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmstrukturéiert	ax1 m sh t r u0 k t u0 r ei0 er0 t
 ëmsuedelen	ax1 m z ue0 d ax0 l ax0 n
 ëmsuedele	ax1 m z ue0 d ax0 l ax0
-ëmgesuedelt	ax1 m zz ax0 z ue0 d ax0 l t
+ëmgesuedelt	ax1 m g ax0 z ue0 d ax0 l t
 ëmtauschen	ax1 m t aeu0 sh ax0 n
 ëmtausche	ax1 m t aeu0 sh ax0
 ëmgetosch	ax1 m g ax0 t o0 sh
 ëmtippen	ax1 m t i0 p ax0 n
 ëmtippe	ax1 m t i0 p ax0
-ëmgetippt	ax1 m zz ax0 t i0 p t
+ëmgetippt	ax1 m g ax0 t i0 p t
 ëmtrëllen	ax1 m t r ax0 l ax0 n
 ëmtrëlle	ax1 m t r ax0 l ax0
 ëmverdeelen	ax1 m f er0 d ee0 l ax0 n
@@ -16401,7 +16304,7 @@ emprisonéiert	an0 m p r i0 z o0 n ei1 er0 t
 ëmgeworf	ax1 m zz ax0 r v o0 r f
 ëmwiesselen	ax1 m v ie0 s ax0 l ax0 n
 ëmwiessele	ax1 m v ie0 s ax0 l ax0
-ëmgewiesselt	ax1 m zz ax0 v ie0 s ax0 l t
+ëmgewiesselt	ax1 m g ax0 v ie0 s ax0 l t
 ëmzéngelen	ax1 m ts e0 ng ax0 l ax0 n
 ëmzéngele	ax1 m ts e0 ng ax0 l ax0
 ëmzéngel	ax1 m ts e0 ng ax0 l
@@ -16456,7 +16359,7 @@ Endometriose	an0 d o0 m e0 t r i0 oo1 s
 Endoskop	ae0 n d o0 s k oo1 p
 Endoskoper	ae0 n d o0 s k oo1 p er0
 Endoskopie	ae0 n d o0 s k oo0 p ii1
-Endoskopien	ae0 n d o0 s k oo0 p ii1 n
+Endoskopien	ae0 n d o0 s k oo0 p ii1 ax0 n
 Endoskopië	ae0 n d o0 s k oo0 p ii1 ax1
 Endprodukt	ae1 n t p r o0 d u0 k t
 Endprodukter	ae1 n t p r o0 d u0 k t er0
@@ -16587,7 +16490,7 @@ Enns	ae1 n s
 ënnerbueden	ax1 n er0 b ue0 d ax0 n
 ënnerbotteren	ax1 n er0 b o0 t ax0 r ax0 n
 ënnerbottere	ax1 n er0 b o0 t ax0 r ax0
-ënnergebottert	ax1 n er0 zz ax0 b o0 t er0 t
+ënnergebottert	ax1 n er0 g ax0 b o0 t er0 t
 ënnerbreeden	ax1 n er0 b r ee0 d ax0 n
 ënnerbreede	ax1 n er0 b r ee0 d ax0
 ënnerbreet	ax1 n er0 b r ee0 t
@@ -16609,7 +16512,7 @@ Enns	ae1 n s
 ënnerdaach	ax0 n er0 d aa1 xh
 ënnerdauchen	ax1 n er0 d aeu0 xh ax0 n
 ënnerdauche	ax1 n er0 d aeu0 xh ax0
-ënnergedaucht	ax1 n er0 zz ax0 d au0 xh t
+ënnergedaucht	ax1 n er0 g ax0 d aeu0 xh t
 ënnerdeelen	ax0 n er0 d ee1 l ax0 n
 ënnerdeele	ax0 n er0 d ee1 l ax0
 ënnerdeel	ax0 n er0 d ee1 l
@@ -16661,8 +16564,6 @@ Enns	ae1 n s
 ënnergruef	ax0 n er0 g r ue1 f
 ënnergruefs	ax0 n er0 g r ue1 f s
 ënnergrueft	ax0 n er0 g r ue1 f t
-ënnergruewen	ax1 n er0 g r ue0 v ax0 n
-ënnergruewe	ax1 n er0 g r ue0 v ax0
 ënnerhalen	ax0 n er0 h aa1 l ax0 n
 ënnerhale	ax0 n er0 h aa1 l ax0
 ënnerhaalt	ax0 n er0 h aa1 l t
@@ -16769,7 +16670,7 @@ Enns	ae1 n s
 ënnersichen	ax1 n er0 z i0 ch ax0 n
 ënnersiche	ax1 n er0 z i0 ch ax0
 ënnersich	ax1 n er0 z i0 ch
-ënnersichs	ax1 n er0 z i0 k s
+ënnersichs	ax1 n er0 z i0 ch s
 ënnersicht	ax1 n er0 z i0 ch t
 Ënnersichung	ax0 n er0 z i1 ch u0 ng
 Ënnersichungen	ax0 n er0 z i1 ch u0 ng ax0 n
@@ -16784,8 +16685,6 @@ Enns	ae1 n s
 ënnerstell	ax0 n er0 sh t ae1 l
 ënnerstells	ax0 n er0 sh t ae1 l s
 ënnerstellt	ax0 n er0 sh t ae1 l t
-ënnerstellen	ax1 n er0 sh t ae0 l ax0 n
-ënnerstelle	ax1 n er0 sh t ae0 l ax0
 Ënnerstellung	ax1 n er0 sh t ae0 l u0 ng
 Ënnerstellungen	ax1 n er0 sh t ae0 l u0 ng ax0 n
 Ënnerstellunge	ax1 n er0 sh t ae0 l u0 ng ax0
@@ -16808,12 +16707,12 @@ Enns	ae1 n s
 ënnersträiche	ax0 n er0 sh t r aei1 ch ax0
 ënnerstrach	ax1 n er0 sh t r a0 xh
 ënnersträich	ax0 n er0 sh t r aei1 ch
-ënnersträichs	ax0 n er0 sh t r aei1 k s
+ënnersträichs	ax0 n er0 sh t r aei1 ch s
 ënnersträicht	ax0 n er0 sh t r aei1 ch t
 ënnert	ax1 n er0 t
 ënnertauchen	ax1 n er0 t aeu0 xh ax0 n
 ënnertauche	ax1 n er0 t aeu0 xh ax0
-ënnergetaucht	ax1 n er0 zz ax0 t au0 xh t
+ënnergetaucht	ax1 n er0 g ax0 t aeu0 xh t
 ënnertenaner	ax0 n er0 d ax0 n aa1 n er0
 ënnerteneen	ax0 n er0 t ax0 n ee1 n
 ënnertenee	ax0 n er0 t ax0 n ee1
@@ -16850,7 +16749,6 @@ enoncéiers	e0 n on0 s ei1 er0 s
 enoncéiert	e0 n on0 s ei1 er0 t
 enorm	e0 n o1 r m
 enormen	e0 n o1 r m ax0 n
-enorm	ee0 n o1 r m
 Enquête	an0 k aae1 t
 enquêtéieren	an0 k aae0 t ei1 ax0 r ax0 n
 Enquêteur	an0 k aae1 t ooe0 r
@@ -16864,13 +16762,13 @@ enregistréiert	an0 r e0 zh i0 s t r ei1 er0 t
 Ënsber	ax1 n s b er0
 Enseignant	an0 s ei1 nh an0
 Enseignantë	an0 s ei1 nh an0 t ax1
-Enseignanten	an0 s ei1 nh an0 t ax0 n
+Enseignanten	an0 s ei1 nh an0 ax0 n
 Enseignante	an0 s ae1 nh an0 t
 enseignéieren	an0 s ae0 nh ei1 ax0 r ax0 n
 enseignéiere	an0 s ae0 nh ei1 ax0 r ax0
-enseignéier	an0 s ae0 nh ei1 ax0
-enseignéiers	an0 s ae0 nh ei1 ax0 s
-enseignéiert	an0 s ae0 nh ei1 ax0 t
+enseignéier	an0 s ae0 nh ei1 er0
+enseignéiers	an0 s ae0 nh ei1 er0 s
+enseignéiert	an0 s ae0 nh ei1 er0 t
 Enseignement	an0 s ae1 nh ax0 m ae0 n t
 Ensembel	an0 s an1 m b ax0 l
 Ensembelen	an0 s an1 m b ax0 l ax0 n
@@ -16962,8 +16860,8 @@ entgéintgoe	ae0 n t g ei1 n t g oo0 ax0
 entgéintgaang	ae0 n t g ei1 n t g aa0 ng
 entgéinthalen	ae0 n t g ei1 n t h aa0 l ax0 n
 entgéinthale	ae0 n t g ei1 n t h aa0 l ax0
-entgéintgehal	ae0 n t g ei1 n t zz ax0 h a0 l
-entgéintgehalen	ae0 n t g ei1 n t zz ax0 h aa0 l ax0 n
+entgéintgehal	ae0 n t g ei1 n t g ax0 h a0 l
+entgéintgehalen	ae0 n t g ei1 n t g ax0 h aa0 l ax0 n
 entgéinthuelen	ae0 n t g ei1 n t h ue0 l ax0 n
 entgéinthuele	ae0 n t g ei1 n t h ue0 l ax0
 entgéintgeholl	ae0 n t g ei1 n t zz ax0 h o0 l
@@ -16972,13 +16870,13 @@ entgéintkomme	ae0 n t g ei1 n t k o0 m ax0
 entgéintkomm	ae0 n t g ei1 n t k o0 m
 entgéintkucken	ae0 n t g ei1 n t k u0 k ax0 n
 entgéintkucke	ae0 n t g ei1 n t k u0 k ax0
-entgéintgekuckt	ae0 n t g ei1 n t zz ax0 k u0 k t
+entgéintgekuckt	ae0 n t g ei1 n t g ax0 k u0 k t
 entgéintlafen	ae0 n t g ei1 n t l aa0 f ax0 n
 entgéintlafe	ae0 n t g ei1 n t l aa0 f ax0
-entgéintgelaf	ae0 n t g ei1 n t zz ax0 l a0 f
+entgéintgelaf	ae0 n t g ei1 n t g ax0 l a0 f
 entgéintwierken	ae0 n t g ei1 n t v ier0 k ax0 n
 entgéintwierke	ae0 n t g ei1 n t v ier0 k ax0
-entgéintgewierkt	ae0 n t g ei1 n t zz ax0 v ier0 k t
+entgéintgewierkt	ae0 n t g ei1 n t g ax0 v ier0 k t
 entgleisen	ae0 n t g l ai1 z ax0 n
 entgleise	ae0 n t g l ai1 z ax0
 entgleis	ae0 n t g l ai1 s
@@ -17064,7 +16962,7 @@ entnäips	ae0 n t n aei1 p s
 entnäipt	ae0 n t n aei1 p t
 Entourage	an0 t u0 r aa1 sh
 Entrecôte	an1 t r ax0 k oo0 t
-Entrecôten	an1 t r ax0 k oo0 t n
+Entrecôten	an1 t r ax0 k oo0 t ax0 n
 Entrecôtë	an1 t r ax0 k oo0 t
 Entrée	an1 t r ee0
 Entréeë	an1 t r ee0 ax1
@@ -17085,12 +16983,12 @@ Entrepreneurin	an0 t r ax0 p r ax0 n ooe1 r i0 n
 Entrepreneurinnen	an0 t r ax0 p r ax0 n ooe1 r i0 n ax0 n
 Entrepreneurinne	an0 t r ax0 p r ax0 n ooe1 r i0 n ax0
 Entreprise	an0 t r ax0 p r ii1 s
-Entreprisen	an0 t r ax0 p r ii1 s n
+Entreprisen	an0 t r ax0 p r ii1 z ax0 n
 Entreprisë	an0 t r ax0 p r ii1 z ax0
 entre-temps	an0 t r ax0 t an1
 Entretien	an1 t r ax0 t j in0
 Entrevue	an0 t r ax0 v yy1
-Entrevuen	an0 t r ax0 v yy1 n
+Entrevuen	an0 t r ax0 v yy1 ax0 n
 Entrevuë	an0 t r ax0 v u1 ax1
 entsat	ae0 n t z aa1 t
 entschäerfen	ae0 n t sh aer1 f ax0 n
@@ -17212,7 +17110,7 @@ entwërfs	ae0 n t v aae1 r f s
 entwerfs	ae0 n t v aae1 r f s
 entwërft	ae0 n t v aae1 r f t
 entwerft	ae0 n t v aae1 r f t
-entworf	ae0 n t v o1 r r f
+entworf	ae0 n t v o1 r f
 entwëschen	ae0 n t v ax1 sh ax0 n
 entwësche	ae0 n t v ax1 sh ax0
 entwësch	ae0 n t v ax1 sh
@@ -17261,10 +17159,10 @@ envisagéier	an0 v i0 z a0 zh ei1 er0
 envisagéiers	an0 v i0 z a0 zh ei1 er0 s
 envisagéiert	an0 v i0 z a0 zh ei1 er0 t
 Enzyklopädie	ae0 n ts i0 k l o0 p e0 d ii1
-Enzyklopädien	ae0 n ts i0 k l o0 p e0 d ii1 n
+Enzyklopädien	ae0 n ts i0 k l o0 p e0 d ii1 ax0 n
 Enzyklopädië	ae0 n ts i0 k l o0 p e0 d ii1 ax1
 Enzyklopedie	ae0 n ts i0 k l o0 p e0 d ii1
-Enzyklopedien	ae0 n ts i0 k l o0 p e0 d ii1 n
+Enzyklopedien	ae0 n ts i0 k l o0 p e0 d ii1 ax0 n
 Enzyklopedië	ae0 n ts i0 k l o0 p e0 d ii1 ax1
 Epaulette	e0 p o0 l ae1 t
 Epaulettë	e0 p o0 l ae1 t
@@ -17272,7 +17170,7 @@ Epauletten	e0 p o0 l ae1 t ax0 n
 E-peritif	e1 p e0 r i0 t i0 f
 E-peritifer	e1 p e0 r i0 t i0 f er0
 Epicerie	e0 p i0 s ax0 r ii1
-Epicerien	e0 p i0 s ax0 r ii1 n
+Epicerien	e0 p i0 s ax0 r ii1 ax0 n
 Epicerië	e0 p i0 s ax0 r ii1 ax1
 Epicier	e0 p i1 s j ee0
 Epicière	e0 p i1 s j aae0 r
@@ -17303,7 +17201,7 @@ Epileptikerin	e0 p i0 l ae1 p t i0 k ax0 r i0 n
 Epileptikerinnen	e0 p i0 l ae1 p t i0 k ax0 r i0 n ax0 n
 Epileptikerinne	e0 p i0 l ae1 p t i0 k ax0 r i0 n ax0
 Episiotomie	e0 p i0 z j o0 t o0 m ii1
-Episiotomien	e0 p i0 z j o0 t o0 m ii1 n
+Episiotomien	e0 p i0 z j o0 t o0 m ii1 ax0 n
 Episiotomië	e0 p i0 z j o0 t o0 m ii1 ax1
 Episod	e0 p i0 z oo1 t
 Episoden	e0 p i0 z oo1 d ax0 n
@@ -17319,7 +17217,7 @@ eponge	e0 p on1 zh ax0
 Eppelduerf	ae1 p ax0 l d uer0 f
 eppes	ae1 p ax0 s
 Epreuve	e0 p r ooe1 f
-Epreuven	e0 p r ooe1 f n
+Epreuven	e0 p r ooe1 v ax0 n
 Epreuvë	e0 p r ooe1 f
 Equiliber	e0 k i0 l ii1 b er0
 equilibréieren	e0 k i0 l i0 b r ei1 ax0 r ax0 n
@@ -17362,7 +17260,7 @@ eragaang	ax0 r a1 g aa0 ng
 eräiferen	er0 aei1 f ax0 r ax0 n
 erakäppen	ax0 r a1 k ae0 p ax0 n
 erakäppe	ax0 r a1 k ae0 p ax0
-eragekäppt	ax0 r a1 rh ae0 k ae0 p t
+eragekäppt	ax0 r a1 g ax0 k ae0 p t
 eraklammen	ax0 r a1 k l a0 m ax0 n
 eraklamme	ax0 r a1 k l a0 m ax0
 eraklappen	ax0 r a1 k l a0 p ax0 n
@@ -17492,7 +17390,7 @@ erausféieren	ax0 r aeu1 s f ei0 ax0 r ax0 n
 erausféiere	ax0 r aeu1 s f ei0 ax0 r ax0
 erausfëschen	ax0 r aeu1 s f ax0 sh ax0 n
 erausfësche	ax0 r aeu1 s f ax0 sh ax0
-erausgefëscht	ax0 r aeu1 s zz ax0 f ax0 sh t
+erausgefëscht	ax0 r aeu1 s g ax0 f ax0 sh t
 erausfilteren	ax0 r aeu1 s f i0 l t ax0 r ax0 n
 erausfiltere	ax0 r aeu1 s f i0 l t ax0 r ax0
 erausfizen	ax0 r aeu1 s f ii0 ts ax0 n
@@ -17502,13 +17400,13 @@ erausfléien	ax0 r aeu1 s f l ei0 ax0 n
 erausfléie	ax0 r aeu1 s f l ei0 ax0
 erausfuerderen	ax0 r aeu1 s f uer0 d ax0 r ax0 n
 erausfuerdere	ax0 r aeu1 s f uer0 d ax0 r ax0
-erausgefuerdert	ax0 r aeu1 s zz ax0 f uer0 d er0 t
+erausgefuerdert	ax0 r aeu1 s g ax0 f uer0 d er0 t
 Erausfuerderung	ax0 r aeu1 s f uer1 d ax0 r u0 ng
 Erausfuerderungen	ax0 r aeu1 s f uer1 d ax0 r u0 ng ax0 n
 Erausfuerderunge	ax0 r aeu1 s f uer1 d ax0 r u0 ng ax0
 erausfueren	ax0 r aeu1 s f uer0 r ax0 n
 erausfuere	ax0 r aeu1 s f uer0 r ax0
-erausgefuer	ax0 r aeu1 s zz ax0 f uer0
+erausgefuer	ax0 r aeu1 s g ax0 f uer0
 erausgeheien	ax0 r aeu1 s g ax0 h ai0 ax0 n
 erausgeheie	ax0 r aeu1 s g ax0 h ai0 ax0
 erausgeheit	ax0 r aeu1 s g ax0 h ai0 t
@@ -17546,7 +17444,7 @@ erauskéieren	ax0 r aeu1 s k ei0 ax0 r ax0 n
 erauskéiere	ax0 r aeu1 s k ei0 ax0 r ax0
 erauskieren	ax0 r aeu1 s k ier0 r ax0 n
 erauskiere	ax0 r aeu1 s k ier0 r ax0
-erausgekiert	ax0 r aeu1 s zz ax0 k ier0 t
+erausgekiert	ax0 r aeu1 s g ax0 k ier0 t
 erauskiers	ax0 r aeu1 s k ier0 s
 erausklammen	ax0 r aeu1 s k l a0 m ax0 n
 erausklamme	ax0 r aeu1 s k l a0 m ax0
@@ -17568,7 +17466,7 @@ erauskucke	ax0 r aeu1 s k u0 k ax0
 erausgekuckt	ax0 r aeu1 s zz ax0 k u0 k t
 erauslackelen	ax0 r aeu1 s l a0 k ax0 l ax0 n
 erauslackele	ax0 r aeu1 s l a0 k ax0 l ax0
-erausgelackelt	ax0 r aeu1 s zz ax0 l a0 k ax0 l t
+erausgelackelt	ax0 r aeu1 s g ax0 l a0 k ax0 l t
 erauszelackelen	ax0 r aeu1 s ts ax0 l a0 k ax0 l ax0 n
 erauslafen	ax0 r aeu1 s l aa0 f ax0 n
 erauslafe	ax0 r aeu1 s l aa0 f ax0
@@ -17578,7 +17476,7 @@ erausleeën	ax0 r aeu1 s l ee0 ax0 n
 erausleeë	ax0 r aeu1 s l ee0 ax0
 erausliesen	ax0 r aeu1 s l ie0 z ax0 n
 erausliese	ax0 r aeu1 s l ie0 z ax0
-erausgelies	ax0 r aeu1 s zz ax0 l ie0 s
+erausgelies	ax0 r aeu1 s g ax0 l ie0 s
 erauszeliesen	ax0 r aeu1 s ts ax0 l ie0 z ax0 n
 erausloossen	ax0 r aeu1 s l oo0 s ax0 n
 erausloosse	ax0 r aeu1 s l oo0 s ax0
@@ -17586,21 +17484,21 @@ erausgelooss	ax0 r aeu1 s zz ax0 l oo0 s
 erauszeloossen	ax0 r aeu1 s ts ax0 l oo0 s ax0 n
 erausluussen	ax0 r aeu1 s l uu0 s ax0 n
 erausluusse	ax0 r aeu1 s l uu0 s ax0
-erausgeluusst	ax0 r aeu1 s zz ax0 l uu0 s t
+erausgeluusst	ax0 r aeu1 s g ax0 l uu0 s t
 erausmaachen	ax0 r aeu1 s m aa0 xh ax0 n
 erausmaache	ax0 r aeu1 s m aa0 xh ax0
 erausgemaach	ax0 r aeu1 s zz ax0 m aa0 xh
 erausgemaacht	ax0 r aeu1 s zz ax0 m aa0 xh t
 erauspicken	ax0 r aeu1 s p i0 k ax0 n
 erauspicke	ax0 r aeu1 s p i0 k ax0
-erausgepickt	ax0 r aeu1 s zz ax0 p i0 k t
+erausgepickt	ax0 r aeu1 s g ax0 p i0 k t
 erausplécken	ax0 r aeu1 s p l e0 k ax0 n
 erausplécke	ax0 r aeu1 s p l e0 k ax0
 erausplënneren	ax0 r aeu1 s p l ax0 n ax0 r ax0 n
 erausplënnere	ax0 r aeu1 s p l ax0 n ax0 r ax0
 erauspuchen	ax0 r aeu1 s p u0 xh ax0 n
 erauspuche	ax0 r aeu1 s p u0 xh ax0
-erausgepucht	ax0 r aeu1 s zz ax0 p u0 xh t
+erausgepucht	ax0 r aeu1 s g ax0 p u0 xh t
 erausräissen	ax0 r aeu1 s r aei0 s ax0 n
 erausräisse	ax0 r aeu1 s r aei0 s ax0
 erausgerass	ax0 r aeu1 s zz ax0 r a0 s
@@ -17609,10 +17507,10 @@ erausrappe	ax0 r aeu1 s r a0 p ax0
 erausgerappt	ax0 r aeu1 s zz ax0 r a0 p t
 erausréckelen	ax0 r aeu1 s r e0 k ax0 l ax0 n
 erausréckele	ax0 r aeu1 s r e0 k ax0 l ax0
-erausgeréckelt	ax0 r aeu1 s zz ax0 r e0 k ax0 l t
+erausgeréckelt	ax0 r aeu1 s g ax0 r e0 k ax0 l t
 erausreechen	ax0 r aeu1 s r ee0 ch ax0 n
 erausreeche	ax0 r aeu1 s r ee0 ch ax0
-erausgereecht	ax0 r aeu1 s zz ax0 r ee0 ch t
+erausgereecht	ax0 r aeu1 s g ax0 r ee0 ch t
 erausrennen	ax0 r aeu1 s r ae0 n ax0 n
 erausrenne	ax0 r aeu1 s r ae0 n ax0
 erausgerannt	ax0 r aeu1 s zz ae0 r a0 n t
@@ -17659,15 +17557,14 @@ erausspäizen	ax0 r aeu1 s sh p aei0 ts ax0 n
 eraussprangen	ax0 r aeu1 s sh p r a0 ng ax0 n
 erausspruddelen	ax0 r aeu1 s sh p r u0 d ax0 l ax0 n
 erausstellen	ax0 r aeu1 s sh t ae0 l ax0 n
-erausstelle	ax0 r aeu1 s sh t ae0
+erausstelle	ax0 r aeu1 s sh t ae0 l ax0
 erausstiechen	ax0 r aeu1 s sh t ie0 ch ax0 n
 erausstiermen	ax0 r aeu1 s sh t ier0 m ax0 n
 erausstierzen	ax0 r aeu1 s sh t ier0 ts ax0 n
 erausstoen	ax0 r aeu1 s sh t oo0 ax0 n
 eraussträichen	ax0 r aeu1 s sh t r aei0 ch ax0 n
 erausstrecken	ax0 r aeu1 s sh t r ae0 k ax0 n
-erausstrecke	ax0 r aeu1 s sh t r ae0
-erausstrecken	ax0 r aeu1 s sh t r ae0 k
+erausstrecke	ax0 r aeu1 s sh t r ae0 k ax0
 erauswäschen	ax0 r aeu1 s v ae0 sh ax0 n
 erauswäsche	ax0 r aeu1 s v ae0 sh ax0
 erausgewäsch	ax0 r aeu1 s zz ae0 v ae0 sh
@@ -17680,7 +17577,7 @@ erauswerfe	ax0 r aeu1 s v aae0 r f ax0
 erausgeworf	ax0 r aeu1 s zz ax0 r v o0 r f
 erauswuessen	ax0 r aeu1 s v ue0 s ax0 n
 erauswuesse	ax0 r aeu1 s v ue0 s ax0
-erausgewuess	ax0 r aeu1 s zz ax0 v ue0 s
+erausgewuess	ax0 r aeu1 s g ax0 v ue0 s
 erauszéien	ax0 r aeu1 s ts ei0 ax0 n
 erauszéie	ax0 r aeu1 s ts ei0 ax0
 eraversetzen	ax0 r a1 f er0 z ae0 ts ax0 n
@@ -17716,18 +17613,18 @@ erbäikomm	er0 b aei1 k o0 m
 erbäikoumen	er0 b aei1 k o0 w m ax0 n
 erbäilackelen	er0 b aei1 l a0 k ax0 l ax0 n
 erbäilackele	er0 b aei1 l a0 k ax0 l ax0
-erbäigelackelt	er0 b aei1 zz ax0 l a0 k ax0 l t
+erbäigelackelt	er0 b aei1 g ax0 l a0 k ax0 l t
 erbäiruffen	er0 b aei1 r u0 f ax0 n
 erbäiruffe	er0 b aei1 r u0 f ax0
 erbäigeruff	er0 b aei1 g ax0 r u0 f
 erbäischafen	er0 b aei1 sh aa0 f ax0 n
 erbäischafe	er0 b aei1 sh aa0 f ax0
-erbäigeschaaft	er0 b aei1 zz ax0 sh aa0 f t
+erbäigeschaaft	er0 b aei1 g ax0 sh aa0 f t
 erbäischleefen	er0 b aei1 sh l ee0 f ax0 n
 erbäischleefe	er0 b aei1 sh l ee0 f ax0
 erbäizauberen	er0 b aei1 ts au0 b ax0 r ax0 n
 erbäizaubere	er0 b aei1 ts au0 b ax0 r ax0
-erbäigezaubert	er0 b aei1 zz ax0 ts au0 b er0 t
+erbäigezaubert	er0 b aei1 g ax0 ts au0 b er0 t
 erbäizéien	er0 b aei1 ts ei0 ax0 n
 erbäizéie	er0 b aei1 ts ei0 ax0
 Erbium	aae1 r b j u0 m
@@ -17817,7 +17714,7 @@ erëmfroen	ax0 r ax1 m f r oo0 ax0 n
 erëmfroe	ax0 r ax1 m f r oo0 ax0
 erëmfuerderen	ax0 r ax1 m f uer0 d ax0 r ax0 n
 erëmfuerdere	ax0 r ax1 m f uer0 d ax0 r ax0
-erëmgefuerdert	ax0 r ax1 m zz ax0 f uer0 d er0 t
+erëmgefuerdert	ax0 r ax1 m g ax0 f uer0 d er0 t
 erëmgesinn	ax0 r ax1 m g ax0 z i0 n
 erëmgesi	ax0 r ax1 m g ax0 z i0
 erëmgewannen	ax0 r ax1 m g ax0 v a0 n ax0 n
@@ -17844,7 +17741,7 @@ erëmkaaft	ax0 r ax1 m k aa0 f t
 erëmkaf	ax0 r ax1 m k aa0 f
 erëmkatzen	ax0 r ax1 m k a0 ts ax0 n
 erëmkatze	ax0 r ax1 m k a0 ts ax0
-erëmgekatzt	ax0 r ax1 m zz ax0 k a0 ts t
+erëmgekatzt	ax0 r ax1 m g ax0 k a0 ts t
 erëmkennen	ax0 r ax1 m k ae0 n ax0 n
 erëmkenne	ax0 r ax1 m k ae0 n ax0
 erëmkannt	ax0 r ax1 m k a0 n t
@@ -17868,10 +17765,10 @@ erëmmaule	ax0 r ax1 m au0 l ax0
 erëmmault	ax0 r ax1 m au0 l t
 erëmschalen	ax0 r ax1 m sh aa0 l ax0 n
 erëmschale	ax0 r ax1 m sh aa0 l ax0
-erëmgeschaalt	ax0 r ax1 m zz ax0 sh aa0 l t
+erëmgeschaalt	ax0 r ax1 m g ax0 sh aa0 l t
 erëmschécken	ax0 r ax1 m sh e0 k ax0 n
 erëmschécke	ax0 r ax1 m sh e0 k ax0
-erëmgeschéckt	ax0 r ax1 m zz ax0 sh e0 k t
+erëmgeschéckt	ax0 r ax1 m g ax0 sh e0 k t
 erëmschloen	ax0 r ax1 m sh l oo0 ax0 n
 erëmschloe	ax0 r ax1 m sh l oo0 ax0
 erëmschwätzen	ax0 r ax1 m sh w ae0 ts ax0 n
@@ -17879,7 +17776,7 @@ erëmschwätze	ax0 r ax1 m sh w ae0 ts ax0
 schwätzt	sh v ae1 ts t
 erëmsichen	ax0 r ax1 m z i0 ch ax0 n
 erëmsiche	ax0 r ax1 m z i0 ch ax0
-erëmgesicht	ax0 r ax1 m zz ax0 z i0 ch t
+erëmgesicht	ax0 r ax1 m g ax0 z i0 ch t
 erëmsoen	ax0 r ax1 m z oo0 ax0 n
 erëmsoe	ax0 r ax1 m z oo0 ax0
 erëmspigelen	ax0 r ax1 m sh p i0 zz ax0 l ax0 n
@@ -17890,7 +17787,7 @@ erëmwénken	ax0 r ax1 m v e0 ng k ax0 n
 erëmwénke	ax0 r ax1 m v e0 ng k ax0
 erëmwielen	ax0 r ax1 m v ie0 l ax0 n
 erëmwiele	ax0 r ax1 m v ie0 l ax0
-erëmgewielt	ax0 r ax1 m zz ax0 v ie0 l t
+erëmgewielt	ax0 r ax1 m g ax0 v ie0 l t
 erënneren	er0 r ax1 n ax0 r ax0 n
 erënnere	er0 r ax1 n ax0 r ax0
 erënner	er0 r ax1 n er0
@@ -18092,13 +17989,13 @@ eriwwerloosse	ax0 r i1 v er0 l oo0 s ax0
 eriwwergelooss	ax0 r i1 v er0 g ax0 l oo0 s
 eriwwerréckelen	ax0 r i1 v er0 r e0 k ax0 l ax0 n
 eriwwerréckele	ax0 r i1 v er0 r e0 k ax0 l ax0
-eriwwergeréckelt	ax0 r i1 v er0 zz ax0 r e0 k ax0 l t
+eriwwergeréckelt	ax0 r i1 v er0 g ax0 r e0 k ax0 l t
 eriwwerreechen	ax0 r i1 v er0 r ee0 ch ax0 n
 eriwwerreeche	ax0 r i1 v er0 r ee0 ch ax0
 eriwwergereecht	ax0 r i1 v er0 g ax0 r ee0 ch t
 eriwwerschécken	ax0 r i1 v er0 sh e0 k ax0 n
 eriwwerschécke	ax0 r i1 v er0 sh e0 k ax0
-eriwwergeschéckt	ax0 r i1 v er0 zz ax0 sh e0 k t
+eriwwergeschéckt	ax0 r i1 v er0 g ax0 sh e0 k t
 eriwwerwénken	ax0 r i1 v er0 v e0 ng k ax0 n
 eriwwerwénke	ax0 r i1 v er0 v e0 ng k ax0
 erkalen	er0 k aa1 l ax0 n
@@ -18202,7 +18099,7 @@ Ermächtegunge	er0 m ae1 ch t ax0 zz u0 ng ax0
 erméiglechen	er0 m ei1 zz l ax0 ch ax0 n
 erméigleche	er0 m ei1 zz l ax0 ch ax0
 erméiglech	er0 m ei1 zz l ax0 ch
-erméiglechs	er0 m ei1 zz l ax0 k s
+erméiglechs	er0 m ei1 zz l ax0 ch s
 erméiglecht	er0 m ei1 zz l ax0 ch t
 ermëlzen	er0 m ax1 l ts ax0 n
 ermëlze	er0 m ax1 l ts ax0
@@ -18236,8 +18133,8 @@ ermuerks	er0 m uer1 k s
 ermuerkst	er0 m uer1 k s t
 ermurksen	er0 m uer1 k s ax0 n
 ermurkse	er0 m uer1 k s ax0
-ermurks	er0 m uer1 k s s
-ermurkst	er0 m uer1 k s s
+ermurks	er0 m uer1 k s
+ermurkst	er0 m uer1 k s t
 ernären	er0 n aae1 r ax0 n
 ernäre	er0 n aae1 r ax0
 ernär	er0 n aae1 r
@@ -18310,7 +18207,7 @@ erofbrénge	ax0 r oo1 f b r e0 ng ax0
 erofbruecht	ax0 r oo1 f b r ue0 ch t
 erofdiebelen	ax0 r oo1 f d ie0 b ax0 l ax0 n
 erofdiebele	ax0 r oo1 f d ie0 b ax0 l ax0
-erofgediebelt	ax0 r oo1 f zz ax0 d ie0 b ax0 l t
+erofgediebelt	ax0 r oo1 f g ax0 d ie0 b ax0 l t
 erofdrécken	ax0 r oo1 f d r e0 k ax0 n
 erofdrécke	ax0 r oo1 f d r e0 k ax0
 erofdréien	ax0 r oo1 f d r ei0 ax0 n
@@ -18376,10 +18273,10 @@ erofgemaacht	ax0 r oo1 f zz ax0 m aa0 xh t
 erofzemaachen	ax0 r oo1 f ts ax0 m aa0 xh ax0 n
 erofmiessen	ax0 r oo1 f m ie0 s ax0 n
 erofmiesse	ax0 r oo1 f m ie0 s ax0
-erofgemiess	ax0 r oo1 f zz ax0 m ie0 s
+erofgemiess	ax0 r oo1 f g ax0 m ie0 s
 erofmoossen	ax0 r oo1 f m oo0 s ax0 n
 erofmoosse	ax0 r oo1 f m oo0 s ax0
-erofgemooss	ax0 r oo1 f zz ax0 m oo0 s
+erofgemooss	ax0 r oo1 f g ax0 m oo0 s
 erofrappen	ax0 r oo1 f r a0 p ax0 n
 erofrappe	ax0 r oo1 f r a0 p ax0
 erofgerappt	ax0 r oo1 f zz ax0 r a0 p t
@@ -18391,7 +18288,7 @@ erofrëtschen	ax0 r oo1 f r ax0 t sh ax0 n
 erofrëtsche	ax0 r oo1 f r ax0 t sh ax0
 erofrullen	ax0 r oo1 f r u0 l ax0 n
 erofrulle	ax0 r oo1 f r u0 l ax0
-erofgerullt	ax0 r oo1 f zz ax0 r u0 l t
+erofgerullt	ax0 r oo1 f g ax0 r u0 l t
 erofrutschen	ax0 r oo1 f r u0 t sh ax0 n
 erofrutsche	ax0 r oo1 f r u0 t sh ax0
 erofschäffen	ax0 r oo1 f sh ae0 f ax0 n
@@ -18399,7 +18296,7 @@ erofschäffe	ax0 r oo1 f sh ae0 f ax0
 erofgeschäfft	ax0 r oo1 f zz ae0 sh ae0 f t
 erofschappen	ax0 r oo1 f sh a0 p ax0 n
 erofschappe	ax0 r oo1 f sh a0 p ax0
-erofgeschappt	ax0 r oo1 f zz ax0 sh a0 p t
+erofgeschappt	ax0 r oo1 f g ax0 sh a0 p t
 erofschéissen	ax0 r oo1 f sh ei0 s ax0 n
 erofschéisse	ax0 r oo1 f sh ei0 s ax0
 erofgeschoss	ax0 r oo1 f zz ax0 sh o0 s
@@ -18433,7 +18330,7 @@ eropbrénge	ax0 r o1 p b r e0 ng ax0
 eropbruecht	ax0 r o1 p b r ue0 ch t
 eropdiebelen	ax0 r o1 p d ie0 b ax0 l ax0 n
 eropdiebele	ax0 r o1 p d ie0 b ax0 l ax0
-eropgediebelt	ax0 r o1 p zz ax0 d ie0 b ax0 l t
+eropgediebelt	ax0 r o1 p g ax0 d ie0 b ax0 l t
 eropdrécken	ax0 r o1 p d r e0 k ax0 n
 eropdrécke	ax0 r o1 p d r e0 k ax0
 eropdréien	ax0 r o1 p d r ei0 ax0 n
@@ -18492,7 +18389,7 @@ eropgemaach	ax0 r o1 p zz ax0 m aa0 xh
 eropgemaacht	ax0 r o1 p zz ax0 m aa0 xh t
 eropreechen	ax0 r o1 p r ee0 ch ax0 n
 eropreeche	ax0 r o1 p r ee0 ch ax0
-eropgereecht	ax0 r o1 p zz ax0 r ee0 ch t
+eropgereecht	ax0 r o1 p g ax0 r ee0 ch t
 eroprëtschen	ax0 r o1 p r ax0 t sh ax0 n
 eroprëtsche	ax0 r o1 p r ax0 t sh ax0
 eroprullen	ax0 r o1 p r u0 l ax0 n
@@ -18547,7 +18444,7 @@ erreechbar	er0 r ee1 ch b aa0 r
 erreechen	er0 r ee1 ch ax0 n
 erreeche	er0 r ee1 ch ax0
 erreech	er0 r ee1 ch
-erreechs	er0 r ee1 k s
+erreechs	er0 r ee1 ch s
 erreecht	er0 r ee1 ch t
 Erreeger	er0 r ee1 zz er0
 Errongenschaft	er0 r o1 ng ax0 n sh a0 f t
@@ -18758,7 +18655,7 @@ Erwaardunge	er0 v aa1 r d u0 ng ax0
 erwächen	er0 v ae1 ch ax0 n
 erwäche	er0 v ae1 ch ax0
 erwäch	er0 v ae1 ch
-erwächs	er0 v ae1 k s
+erwächs	er0 v ae1 ch s
 erwächt	er0 v ae1 ch t
 erwänen	er0 v aae1 n ax0 n
 erwäne	er0 v aae1 n ax0
@@ -18768,7 +18665,7 @@ erwäänt	er0 v aae1 n t
 erweechen	er0 v ee1 ch ax0 n
 erweeche	er0 v ee1 ch ax0
 erweech	er0 v ee1 ch
-erweechs	er0 v ee1 k s
+erweechs	er0 v ee1 ch s
 erweecht	er0 v ee1 ch t
 erweideren	er0 v ai1 d ax0 r ax0 n
 erweidere	er0 v ai1 d ax0 r ax0
@@ -18868,12 +18765,11 @@ esoudass	ax0 z o0 w d a1 s
 esoudatt	ax0 z o0 w d a1 t
 esouguer	ax0 z o0 w g uer1
 esoulaang	ax0 z o1 w l aa0 ng
-esoulaang	ax0 z o0 w l aa1 ng
 esouvill	ax0 z o0 w f i1 l
 esouwäit	ax0 z o0 w v aei1 t
 esouwuel	ax0 z o0 w v ue1 l
 Espace	ae0 s p a1 s
-Espacen	ae0 s p a1 s n
+Espacen	ae0 s p a1 s ax0 n
 Espacë	ae0 s p a1 s
 espacéieren	ae0 s p a0 s ei1 ax0 r ax0 n
 espacéiere	ae0 s p a0 s ei1 ax0 r ax0
@@ -18903,10 +18799,10 @@ essoréier	ae0 s o0 r ei1 er0
 essoréiers	ae0 s o0 r ei1 er0 s
 essoréiert	ae0 s o0 r ei1 er0 t
 Essoreuse	ae0 s o0 r yy1 s
-Essoreusen	ae0 s o0 r yy1 s n
+Essoreusen	ae0 s o0 r yy1 z ax0 n
 Essoreusë	ae0 s o0 r yy1 s
 Est	ae1 s t
-est	e1
+est	ae1 s t
 Esten	ae1 s t ax0 n
 Este	ae1 s t ax0
 Estheticien	ae0 s t ee0 t i1 s j in0
@@ -18939,16 +18835,16 @@ Etablissement	e0 t a0 b l i0 s ax0 m ae1 n t
 Etablissementer	e0 t a0 b l i0 s ax0 m ae1 n t er0
 Etage	e0 t aa1 sh
 Etagë	e0 t aa1 sh
-Etagen	e0 t aa1 sh n
+Etagen	e0 t aa1 zh ax0 n
 Etagère	ee1 t a0 zh aae0 r
-Etagèren	ee1 t a0 zh aae0 r n
+Etagèren	ee1 t a0 zh aae0 r ax0 n
 Etagèrë	ee1 t a0 zh aae0 r
 Etapp	e0 t a1 p
 Etappe	e0 t a1 p ax0
 Etappen	e0 t a1 p ax0 n
 Etappecourse	e0 t a1 p ax0 k u0 r s
-Etappecourssen	e0 t a1 p ax0 k u0 r s n
-Etappecoursse	e0 t a1 p ax0 k u0 r s
+Etappecourssen	e0 t a1 p ax0 k u0 r s ax0 n
+Etappecoursse	e0 t a1 p ax0 k u0 r s ax0
 Ether	ee1 t er0
 ethesch	ee1 t ax0 sh
 Ethik	ee1 t i0 k
@@ -18959,7 +18855,7 @@ etikettéier	e0 t i0 k ae0 t ei1 er0
 etikettéiers	e0 t i0 k ae0 t ei1 er0 s
 etikettéiert	e0 t i0 k ae0 t ei1 er0 t
 Etiquette	e0 t i0 k ae1 t
-Etiquetten	e0 t i0 k ae1 t n
+Etiquetten	e0 t i0 k ae1 t ax0 n
 Etiquettë	e0 t i0 k ae1 t
 etlech	ae1 t l ax0 ch
 etlechen	ae1 t l ax0 ch ax0 n
@@ -18973,11 +18869,11 @@ ettlecher	ae1 t l ax0 ch er0
 Etüd	ee0 t yy1 t
 Etüden	ee0 t yy1 d ax0 n
 Etude	e0 t yy1 t
-Etuden	e0 t yy1 t n
+Etuden	e0 t yy1 d ax0 n
 Etudë	e0 t u1 t
 Etui	e0 t w ii1
-Etuien	e0 t w ie1 n
-Etuie	e0 t w ie1
+Etuien	e0 t w ii1 ax0 n
+Etuie	e0 t w ii1 ax0
 Etymologie	e0 t i0 m o0 l o0 zh ii1
 Eucharistie	oi0 k a0 r i0 s t ii1
 euphemistesch	oi0 f e0 m i1 s t ax0 sh
@@ -19024,11 +18920,10 @@ evaluéier	ee0 v a0 l u0 ei1 er0
 evaluéiers	ee0 v a0 l u0 ei1 er0 s
 evaluéiert	e0 v a0 l u0 ei1 er0 t
 evangeliséieren	e0 v a0 n zh e0 l i0 z ei1 ax0 r ax0 n
-evangeliséiere	e0 v a0 n zh e0 l i0 z ei1
-evangeliséier	e1 v a0 n zh e0 l i0
-evangeliséieren	e0 v a0 n zh e0 l i0 z ei1 ax0
-evangeliséiers	e1 v a0 n zh e0 l i0 s
-evangeliséiert	e1 v a0 n zh e0 l i0 t
+evangeliséiere	e0 v a0 n zh e0 l i0 z ei1 ax0 r ax0
+evangeliséier	e0 v a0 n zh e0 l i0 z ei1 er0
+evangeliséiers	e0 v a0 n zh e0 l i0 z ei1 er0 s
+evangeliséiert	e0 v a0 n zh e0 l i0 z ei1 er0 t
 Evangelium	e0 v a0 ng g ee1 l j u0 m
 evaporéieren	e0 v a0 p o0 r ei1 ax0 r ax0 n
 evaporéiere	e0 v a0 p o0 r ei1 ax0 r ax0
@@ -19060,8 +18955,8 @@ Evolutiounen	e0 v o0 l u0 s j o1 w n ax0 n
 Evolutioune	e0 v o0 l u0 s j o1 w n ax0
 evoquéieren	e0 v o0 k ei1 ax0 r ax0 n
 evoquéiere	e0 v o0 k ei1 ax0 r ax0
-evoquéier	e0 v o0 k ei1 ax0
-evoquéiers	e0 v o0 k ei1 ax0 s
+evoquéier	e0 v o0 k ei1 er0
+evoquéiers	e0 v o0 k ei1 er0 s
 evoquéiert	e0 v o0 k ei1 er0 t
 ewechbleiwen	ax0 v ae1 ch b l ai0 v ax0 n
 ewechbleiwe	ax0 v ae1 ch b l ai0 v ax0
@@ -19088,7 +18983,7 @@ ewechféieren	ax0 v ae1 ch f ei0 ax0 r ax0 n
 ewechféiere	ax0 v ae1 ch f ei0 ax0 r ax0
 ewechfëschen	ax0 v ae1 ch f ax0 sh ax0 n
 ewechfësche	ax0 v ae1 ch f ax0 sh ax0
-ewechgefëscht	ax0 v ae1 ch zz ax0 f ax0 sh t
+ewechgefëscht	ax0 v ae1 ch g ax0 f ax0 sh t
 ewechfléien	ax0 v ae1 ch f l ei0 ax0 n
 ewechfléie	ax0 v ae1 ch f l ei0 ax0
 ewechfriessen	ax0 v ae1 ch f r ie0 s ax0 n
@@ -19111,7 +19006,7 @@ ewechhae	ax0 v ae1 ch h aa0 ax0
 ewechhalen	ax0 v ae1 ch h aa0 l ax0 n
 ewechhale	ax0 v ae1 ch h aa0 l ax0
 ewechgehal	ax0 v ae1 ch g ax0 h a0 l
-ewechgehalen	ax0 v ae1 ch zz ax0 h aa0 l ax0 n
+ewechgehalen	ax0 v ae1 ch g ax0 h aa0 l ax0 n
 ewechhänken	ax0 v ae1 ch h ae0 ng k ax0 n
 ewechhänke	ax0 v ae1 ch h ae0 ng k ax0
 ewechhuelen	ax0 v ae1 ch h ue0 l ax0 n
@@ -19160,7 +19055,7 @@ ewechraume	ax0 v ae1 ch r au0 m ax0
 ewechgeraumt	ax0 v ae1 ch g ax0 r au0 m t
 ewechréckelen	ax0 v ae1 ch r e0 k ax0 l ax0 n
 ewechréckele	ax0 v ae1 ch r e0 k ax0 l ax0
-ewechgeréckelt	ax0 v ae1 ch zz ax0 r e0 k ax0 l t
+ewechgeréckelt	ax0 v ae1 ch g ax0 r e0 k ax0 l t
 ewechrëtschen	ax0 v ae1 ch r ax0 t sh ax0 n
 ewechrëtsche	ax0 v ae1 ch r ax0 t sh ax0
 ewechrullen	ax0 v ae1 ch r u0 l ax0 n
@@ -19194,7 +19089,7 @@ ewechwerfe	ax0 v ae1 ch v aae0 r f ax0
 ewechgeworf	ax0 v ae1 ch g ax0 r v o0 r f
 ewechwëschen	ax0 v ae1 ch v ax0 sh ax0 n
 ewechwësche	ax0 v ae1 ch v ax0 sh ax0
-ewechgewëscht	ax0 v ae1 ch zz ax0 v ax0 sh t
+ewechgewëscht	ax0 v ae1 ch g ax0 v ax0 sh t
 ewechzéien	ax0 v ae1 ch ts ei0 ax0 n
 ewechzéie	ax0 v ae1 ch ts ei0 ax0
 ewéi	ax0 v ei1
@@ -19216,7 +19111,6 @@ Examensfroen	ae0 g z aa1 m ax0 n s f r oo0 ax0 n
 Examensresultat	ae0 g z aa1 m ax0 n s r ax0 z u0 l t aa0 t
 Examensresultater	ae0 g z aa1 m ax0 n s r ax0 z u0 l t aa0 t er0
 Examensstress	ae0 g z aa1 m ax0 n s sh t r ae0 s
-Examensstress	ae0 g z aa1 m ax0 n s sh t r
 Examenszäit	ae0 g z aa1 m ax0 n s ts aei0 t
 Examenszäiten	ae0 g z aa1 m ax0 n s ts aei0 t ax0 n
 Examenszäite	ae0 g z aa1 m ax0 n s ts aei0 t ax0
@@ -19236,7 +19130,7 @@ Excisioun	ae0 k s i0 z j o1 w n
 excitéieren	ae0 k s i0 t ei1 ax0 r ax0 n
 excitéiert	ae0 k s i0 t ei1 er0 t
 Excuse	ae0 k s k yy1 s
-Excusen	ae0 k s k yy1 s n
+Excusen	ae0 k s k yy1 z ax0 n
 Excusë	ae0 k s k u1 s
 exekutéieren	ae0 g z e0 k u0 t ei1 ax0 r ax0 n
 exekutéiere	ae0 g z e0 k u0 t ei1 ax0 r ax0
@@ -19248,14 +19142,14 @@ Exekutiounen	ae0 g z e0 k u0 s j o1 w n ax0 n
 Exekutioune	ae0 g z e0 k u0 s j o1 w n ax0
 Exemplaire	ae0 g z an0 m p l aae1 r
 Exemplairë	ae0 g z an0 m p l aae1 r
-Exemplairen	ae0 g z an0 m p l aae1 r n
+Exemplairen	ae0 g z an0 m p l aae1 r ax0 n
 Exemplar	ae0 g z ae0 m p l aa1 r
 Exemplare	ae0 g z ae0 m p l aa1 r ax0
 Exemplaren	ae0 g z ae0 m p l aa1 r ax0 n
 exemplaresch	ae0 g z ae0 m p l aa1 r ax0 sh
 exemplareschen	ae0 g z ae0 m p l aa1 r ax0 sh ax0 n
 Exercice	ae0 g z aae0 r s i1 s
-Exercicen	ae0 g z aae0 r s i1 s n
+Exercicen	ae0 g z aae0 r s i1 s ax0 n
 Exercicë	ae0 g z aae0 r s i1 s
 exerzéieren	ae0 g z aae0 r ts ei1 ax0 r ax0 n
 exerzéiere	ae0 g z aae0 r ts ei1 ax0 r ax0
@@ -19313,11 +19207,11 @@ Existenzialistin	ae0 g z i0 s t ae0 n ts j a0 l i1 s t i0 n
 Existenzialistinnen	ae0 g z i0 s t ae0 n ts j a0 l i1 s t i0 n ax0 n
 Existenzialistinne	ae0 g z i0 s t ae0 n ts j a0 l i1 s t i0 n ax0
 Exit-Strategie	ae1 g z i0 ts t r a0 t ee0 zh ii0
-Exit-Strategien	ae1 g z i0 ts t r a0 t ee0 zh ii0 n
+Exit-Strategien	ae1 g z i0 ts t r a0 t ee0 zh ii0 ax0 n
 Exit-Strategië	ae1 g z i0 ts t r a0 t ee0 zh ii0 ax1
 Exitstrategie	ae1 g z i0 ts t r a0 t e0 zh ii0
 Exitstrategië	ae1 g z i0 ts t r a0 t e0 zh ii0 ax1
-Exitstrategien	ae1 g z i0 ts t r a0 t e0 zh ii0 n
+Exitstrategien	ae1 g z i0 ts t r a0 t e0 zh ii0 ax0 n
 exklusiv	ae0 k s k l u0 z ii1 f
 exklusive	ae0 k s k l u0 z ii1 v ax0
 exklusiven	ae0 k s k l u0 z ii1 v ax0 n
@@ -19377,14 +19271,13 @@ Expediteur	ae0 k s p e0 d i0 t ooe1 r
 Expediteuren	ae0 k s p e0 d i0 t ooe1 r ax0 n
 Expediteure	ae0 k s p e0 d i0 t ooe1 r ax0
 Expeditionaire	ae0 k s p e0 d i0 s j o0 n aae1 r
-Expeditionairen	ae0 k s p e0 d i0 s j o0 n aae1 r n
+Expeditionairen	ae0 k s p e0 d i0 s j o0 n aae1 r ax0 n
 Expeditionairë	ae0 k s p e0 d i0 s j o0 n aae1 r
 Expeditionnaire	ae0 k s p e0 d i0 s j o0 n aae1 r
-Expeditionnairen	ae0 k s p e0 d i0 s j o0 n aae1 r n
+Expeditionnairen	ae0 k s p e0 d i0 s j o0 n aae1 r ax0 n
 Expeditionnairë	ae0 k s p e0 d i0 s j o0 n aae1 r
 Expeditioun	ae0 k s p e0 d i0 s j o1 w n
 Experienz	ae0 k s p e0 r i0 ae1 n ts
-Experienz	ae0 k s p e0 r i0 ae1 n
 Experiment	ae0 k s p e0 r i0 m ae1 n t
 Experimenter	ae0 k s p e0 r i0 m ae1 n t er0
 experimentéieren	ae0 k s p e0 r i0 m ae0 n t ei1 ax0 r ax0 n
@@ -19641,13 +19534,13 @@ fabuléier	f a0 b u0 l ei1 er0
 fabuléiers	f a0 b u0 l ei1 er0 s
 fabuléiert	f a0 b u0 l ei1 er0 t
 Façade	f a0 s aa1 t
-Façaden	f a0 s aa1 t n
+Façaden	f a0 s aa1 d ax0 n
 Façadë	f a0 s aa1 t
 Face	f a1 s
-Facen	f a1 s n
+Facen	f a1 s ax0 n
 Facë	f a1 s
 Facette	f a1 s ae0 t
-Facetten	f a1 s ae0 t n
+Facetten	f a1 s ae0 t ax0 n
 Facettë	f a1 s ae0 t
 Fach	f a1 xh
 Fächer	f ae1 ch er0
@@ -19682,8 +19575,8 @@ Fachidiotin	f a1 xh i0 d j oo0 t i0 n
 Fachidiotinnen	f a1 xh i0 d j oo0 t i0 n ax0 n
 Fachidiotinne	f a1 xh i0 d j oo0 t i0 n ax0
 Fachjargon	f a1 xh zh a0 r g on0
-Fachjargonen	f a1 xh zh a0 r g oo0 ax0 n
-Fachjargone	f a1 xh zh a0 r g oo0 ax0
+Fachjargonen	f a1 xh zh a0 r g on0 ax0 n
+Fachjargone	f a1 xh zh a0 r g on0 ax0
 Fachkenntnes	f a1 xh k ae0 n t n ax0 s
 Fachkenntnesser	f a1 xh k ae0 n t n ax0 s er0
 Fachkenntnis	f a1 xh k ae0 n t n i0 s
@@ -19721,7 +19614,7 @@ Facturatioun	f a0 k t y0 r a0 s j o1 w n
 Facturatiounen	f a0 k t y0 r a0 s j o1 w n ax0 n
 Facturatioune	f a0 k t y0 r a0 s j o1 w n ax0
 Facture	f a1 k t yy0 r
-Facturen	f a1 k t yy0 r n
+Facturen	f a1 k t yy0 r ax0 n
 Facturë	f a1 k t u0 r
 facturéieren	f a0 k t y0 r ei1 ax0 r ax0 n
 facturéiere	f a0 k t y0 r ei1 ax0 r ax0
@@ -19751,7 +19644,7 @@ Fagott	f a0 g o1 t
 Fagotter	f a0 g o1 t er0
 Fahrerflucht	f aa1 r er0 f l u0 xh t
 Fahrlehrer	f aa1 r l ee0 r er0
-Fahrlehrere	f aa1 r l ee0 r er0 r ax0
+Fahrlehrere	f aa1 r l ee0 r ax0 r ax0
 Fahrlehrerin	f aa1 r l ee0 r ax0 r i0 n
 Fahrlehrerinnen	f aa1 r l ee0 r ax0 r i0 n ax0 n
 Fahrlehrerinne	f aa1 r l ee0 r ax0 r i0 n ax0
@@ -19765,13 +19658,13 @@ Faibelen	f aae1 b ax0 l ax0 n
 Faibele	f aae1 b ax0 l ax0
 Faïence	f a0 j an1 s
 Faïencerie	f a0 j an0 s ax0 r ii1
-Faïencerien	f a0 j an0 s ax0 r ii1 n
+Faïencerien	f a0 j an0 s ax0 r ii1 ax0 n
 Faïencerië	f a0 j an0 s ax0 r ii1 ax1
 Fäil	f aei1 l
 Fäiler	f aei1 l er0
 Faillite	f a0 j i1 t
-Faillitten	f a0 j i1 t n
-Faillitte	f a0 j i1 t
+Faillitten	f a0 j i1 t ax0 n
+Faillitte	f a0 j i1 t ax0
 faillite	f a0 j i1 t
 fair	f aer1
 Fairness	f aer1 n ae0 s
@@ -19780,11 +19673,10 @@ Fäischtche	f aei1 sh t ch ax0
 Fait	f aae1
 Faiten	f aae1 ax0 n
 Faite	f aae1 ax0
-Fait	f ae1 t
 Faitten	f ae1 t ax0 n
 Faitte	f ae1 t ax0
 Fake	f ei1 k
-Faken	f ei1 k n
+Faken	f ei1 k ax0 n
 Fakë	f a1 k
 Fakel	f aa1 k ax0 l
 Fakele	f aa1 k ax0 l ax0
@@ -19792,14 +19684,13 @@ Fakelen	f aa1 k ax0 l ax0 n
 Fakelzuch	f aa1 k ax0 l ts u0 xh
 Fakelzich	f aa1 k ax0 l ts i0 ch
 faken	f ei1 k ax0 n
-fakë	f a1 k ax0
+fakë	f ei1 k ax0
 fake	f ei1 k ax0
 fakes	f ei1 k ax0 s
 faket	f ei1 k ax0 t
 gefaked	g ax0 f ei1 k ax0 t
 gefaket	g ax0 f ei1 k ax0 t
 Fakenews	f ei1 k n j uu0 s
-Fakenews	f ei1 k n j uu0
 Fakt	f a1 k t
 Fakten	f a1 k t ax0 n
 Fakte	f a1 k t ax0
@@ -19874,7 +19765,7 @@ faméis	f a0 m ei1 s
 faméise	f a0 m ei1 z ax0
 faméisen	f a0 m ei1 z ax0 n
 familiär	f a0 m i0 l j aer1
-familiäre	f a0 m i0 l j aer1 ax0
+familiäre	f a0 m i0 l j aer1 r ax0
 familiariséieren	f a0 m i0 l j a0 r i0 z ei1 ax0 r ax0 n
 familiariséiere	f a0 m i0 l j a0 r i0 z ei1 ax0 r ax0
 familiariséier	f a0 m i0 l j a0 r i0 z ei1 er0
@@ -19926,13 +19817,13 @@ Familljesituatioune	f a0 m i1 l j ax0 s i0 t w a0 s j o0 w n ax0
 Familljesituatiounen	f a0 m i1 l j ax0 s i0 t w a0 s j o0 w n ax0 n
 Familljestand	f a0 m i1 l j ax0 sh t a0 n t
 Familljestruktur	f a0 m i1 l j ax0 sh t r u0 k t uer0
-Familljestrukturen	f a0 m i1 l j ax0 sh t r u0 k t uu0 ax0 n
-Familljestrukture	f a0 m i1 l j ax0 sh t r u0 k t uu0 ax0
+Familljestrukturen	f a0 m i1 l j ax0 sh t r u0 k t uu0 r ax0 n
+Familljestrukture	f a0 m i1 l j ax0 sh t r u0 k t uu0 r ax0
 Familljeverhältnesser	f a0 m i1 l j ax0 f er0 h ae0 l t n ax0 s er0
 Familljeverhältnisser	f a0 m i1 l j ax0 f er0 h ae0 l t n i0 s er0
 famous	f a0 m o1 w s
 Fan	f ae1 n
-Fanne	f a1 n ax0
+Fanne	f ae1 n ax0
 fanatesch	f a0 n aa1 t ax0 sh
 fanatesche	f a0 n aa1 t ax0 sh ax0
 Fanatiker	f a0 n aa1 t i0 k er0
@@ -20003,10 +19894,10 @@ Far	f aa1 r
 Faren	f aa1 r ax0 n
 Fare	f aa1 r ax0
 Fär	f aer1
-Fären	f aer1 ax0 n
-Färe	f aer1 ax0
+Fären	f aer1 r ax0 n
+Färe	f aer1 r ax0
 Farce	f a1 r s
-Farcen	f a1 r s n
+Farcen	f a1 r s ax0 n
 Farcë	f a1 r s
 Fard	f a1 r t
 Farde	f a1 r d ax0
@@ -20150,8 +20041,8 @@ fautels	f aeu1 t ax0 l s
 fautelt	f aeu1 t ax0 l t
 gefautelt	g ax0 f aeu1 t ax0 l t
 Faux-filet	f oo0 f i1 l ee0
-Faux-fileten	f oo0 f i1 l i0 ax0 n
-Faux-filete	f oo0 f i1 l i0 ax0
+Faux-fileten	f oo0 f i1 l ee0 ax0 n
+Faux-filete	f oo0 f i1 l ee0 ax0
 Faveur	f a1 v ooe0 r
 Faveuren	f a1 v ooe0 r ax0 n
 Faveure	f a1 v ooe0 r ax0
@@ -20357,8 +20248,8 @@ Felder	f ae1 l d er0
 Feldbett	f ae1 l t b ae0 t
 Feldbetter	f ae1 l t b ae0 t er0
 Feldhär	f ae1 l t h aer0
-Feldhären	f ae1 l t h aer0 ax0 n
-Feldhäre	f ae1 l t h aer0 ax0
+Feldhären	f ae1 l t h aer0 r ax0 n
+Feldhäre	f ae1 l t h aer0 r ax0
 Feldhärin	f ae1 l t h aae0 r i0 n
 Feldhärinnen	f ae1 l t h aae0 r i0 n ax0 n
 Feldhärinne	f ae1 l t h aae0 r i0 n ax0
@@ -20398,7 +20289,6 @@ Fëllung	f ax1 l u0 ng
 Fëllungen	f ax1 l u0 ng ax0 n
 Fëllunge	f ax1 l u0 ng ax0
 Fëlschdref	f ax1 l sh d r ax0 f
-feminin	f e0 m i0 n ii1 n
 feminin	f ee1 m i0 n i0 n
 Feminismus	f e0 m i0 n i1 s m u0 s
 Feminist	f e0 m i0 n i1 s t
@@ -20524,7 +20414,7 @@ Fernlaster	f aae1 r n l a0 s t er0
 Fernlastere	f aae1 r n l a0 s t ax0 r ax0
 Fernsee	f aae1 r n z ee0
 Fernseeserie	f aae1 r n z ee0 s e0 r ii0
-Fernseeserien	f aae1 r n z ee0 s e0 r ii0 n
+Fernseeserien	f aae1 r n z ee0 s e0 r ii0 ax0 n
 Fernseeserië	f aae1 r n z ee0 s e0 r ii0 ax1
 Fernseesprogramm	f aae1 r n z ee0 s p r o0 g r a0 m
 Fernseesprogrammen	f aae1 r n z ee0 s p r o0 g r a0 m ax0 n
@@ -20533,20 +20423,20 @@ Fernseessender	f aae1 r n z ee0 s z ae0 n d er0
 Fernseessenderen	f aae1 r n z ee0 s z ae0 n d ax0 r ax0 n
 Fernseessendere	f aae1 r n z ee0 s z ae0 n d ax0 r ax0
 Fernseesserie	f aae1 r n z ee0 s e0 r ii0
-Fernseesserien	f aae1 r n z ee0 s e0 r ii0 n
+Fernseesserien	f aae1 r n z ee0 s e0 r ii0 ax0 n
 Fernseesserië	f aae1 r n z ee0 s e0 r ii0 ax1
 Fernseh	f aae1 r n z ee0
 Fernsehen	f aae1 r n z ee0 ax0 n
 Fernsehe	f aae1 r n z ee0 ax0
 Fernsehserie	f aae1 r n z ee0 z e0 r ii0
-Fernsehserien	f aae1 r n z ee0 z e0 r ii0 n
+Fernsehserien	f aae1 r n z ee0 z e0 r ii0 ax0 n
 Fernsehserië	f aae1 r n z ee0 z e0 r ii0 ax1
 Fernsehsprogramm	f aae1 r n z ee0 s p r o0 g r a0 m
 Fernsehssender	f aae1 r n z ee0 s z ae0 n d er0
 Fernsehssenderen	f aae1 r n z ee0 s z ae0 n d ax0 r ax0 n
 Fernsehssendere	f aae1 r n z ee0 s z ae0 n d ax0 r ax0
 Fernsehsserie	f aae1 r n z ee0 s e0 r ii0
-Fernsehsserien	f aae1 r n z ee0 s e0 r ii0 n
+Fernsehsserien	f aae1 r n z ee0 s e0 r ii0 ax0 n
 Fernsehsserië	f aae1 r n z ee0 s e0 r ii0 ax1
 fernsteieren	f aae1 r n sh t ai0 ax0 r ax0 n
 fernsteiere	f aae1 r n sh t ai0 ax0 r ax0
@@ -20624,7 +20514,7 @@ festfréiere	f ae1 s t f r ei0 ax0 r ax0
 festhalen	f ae1 s t h aa0 l ax0 n
 festhale	f ae1 s t h aa0 l ax0
 festgehal	f ae1 s t g ax0 h a0 l
-festgehalen	f ae1 s t zz ax0 h aa0 l ax0 n
+festgehalen	f ae1 s t g ax0 h aa0 l ax0 n
 festhuelen	f ae1 s t h ue0 l ax0 n
 festhuele	f ae1 s t h ue0 l ax0
 festgeholl	f ae1 s t g ax0 h o0 l
@@ -20767,7 +20657,7 @@ Fidschianerinnen	f i0 t sh j aa1 n ax0 r i0 n ax0 n
 Fidschianerinne	f i0 t sh j aa1 n ax0 r i0 n ax0
 fidschianesch	f i0 t sh j aa1 n ax0 sh
 Fiduciaire	f i1 d y0 s j aae0 r
-Fiduciairen	f i1 d y0 s j aae0 r n
+Fiduciairen	f i1 d y0 s j aae0 r ax0 n
 Fiduciairë	f i1 d y0 s j aae0 r
 Fiedemchen	f ie1 d ax0 m ch ax0 n
 Fiedemche	f ie1 d ax0 m ch ax0
@@ -20837,8 +20727,8 @@ Fies	f ie1 s
 Fiese	f ie1 z ax0
 Fiesen	f ie1 z ax0 n
 Fiffi	f i1 f ii0
-Fiffien	f i1 f ie0 n
-Fiffie	f i1 f ie0
+Fiffien	f i1 f ii0 ax0 n
+Fiffie	f i1 f ii0 ax0
 Fig	f ii1 k
 Figen	f i1 g ax0 n
 Fige	f ii1 g ax0
@@ -20918,8 +20808,8 @@ filters	f i1 l t er0 s
 filtert	f i1 l t er0 t
 gefiltert	g ax0 f i1 l t er0 t
 Filterkaffi	f i1 l t er0 k a0 f ii0
-Filterkaffien	f i1 l t er0 k a0 f ie0 n
-Filterkaffie	f i1 l t er0 k a0 f ie0
+Filterkaffien	f i1 l t er0 k a0 f ii0 ax0 n
+Filterkaffie	f i1 l t er0 k a0 f ii0 ax0
 Filtertut	f i1 l t er0 t uu0 t
 Filtertuten	f i1 l t er0 t uu0 t ax0 n
 Filtertute	f i1 l t er0 t uu0 t ax0
@@ -21035,8 +20925,8 @@ fiscaliséier	f i0 s k a0 l i0 z ei1 er0
 fiscaliséiers	f i0 s k a0 l i0 z ei1 er0 s
 fiscaliséiert	f i0 s k a0 l i0 z ei1 er0 t
 Fischi	f i1 sh ii0
-Fischien	f i1 sh ie0 n
-Fischie	f i1 sh ie0
+Fischien	f i1 sh ii0 ax0 n
+Fischie	f i1 sh ii0 ax0
 fiselen	f i1 z ax0 l ax0 n
 fisele	f i1 z ax0 l ax0
 fiselt	f i1 z ax0 l t
@@ -21057,8 +20947,8 @@ Fiss	f i1 s
 Fissen	f i1 s ax0 n
 Fisse	f i1 s ax0
 Fissi	f i1 s ii0
-Fissien	f i1 s ie0 n
-Fissie	f i1 s ie0
+Fissien	f i1 s ii0 ax0 n
+Fissie	f i1 s ii0 ax0
 Fistel	f i1 s t ax0 l
 Fistelen	f i1 s t ax0 l ax0 n
 Fistele	f i1 s t ax0 l ax0
@@ -21103,7 +20993,7 @@ flaachen	f l aa1 xh ax0 n
 flaacher	f l aa1 xh er0
 flaachfalen	f l aa1 xh f aa0 l ax0 n
 flaachfale	f l aa1 xh f aa0 l ax0
-flaachgefall	f l aa1 xh zz ax0 f a0 l
+flaachgefall	f l aa1 xh g ax0 f a0 l
 flaachleeën	f l aa1 xh l ee0 ax0 n
 flaachleeë	f l aa1 xh l ee0 ax0
 flaachleien	f l aa1 xh l ai0 ax0 n
@@ -21134,8 +21024,8 @@ flackers	f l a1 k er0 s
 flackert	f l a1 k er0 t
 geflackert	g ax0 f l a1 k er0 t
 Flacon	f l a1 k on0
-Flaconen	f l a1 k oo0 ax0 n
-Flacone	f l a1 k oo0 ax0
+Flaconen	f l a1 k on0 ax0 n
+Flacone	f l a1 k on0 ax0
 fladderen	f l a1 d ax0 r ax0 n
 fladdere	f l a1 d ax0 r ax0
 fladder	f l a1 d er0
@@ -21486,8 +21376,8 @@ Fluchhäfe	f l uu1 xh h ae0 f ax0
 Fluchhond	f l u1 xh h o0 n t
 Fluchhënn	f l u1 xh h ax0 n
 Fluchroute	f l u1 xh r u0 t
-Fluchroutten	f l u1 xh r u0 t n
-Fluchroutte	f l u1 xh r u0 t
+Fluchroutten	f l u1 xh r u0 t ax0 n
+Fluchroutte	f l u1 xh r u0 t ax0
 Fluchschäin	f l u1 xh sh aei0 n
 Fluchschäi	f l u1 xh sh aei0
 Fluchschäiner	f l u1 xh sh aei0 n er0
@@ -21542,8 +21432,8 @@ Flughäfe	f l uu1 xh h ae0 f ax0
 Flughond	f l u1 xh h o0 n t
 Flughënn	f l u1 xh h ax0 n
 Flugroute	f l u1 xh r u0 t
-Flugroutten	f l u1 xh r u0 t n
-Flugroutte	f l u1 xh r u0 t
+Flugroutten	f l u1 xh r u0 t ax0 n
+Flugroutte	f l u1 xh r u0 t ax0
 Flugschäin	f l u1 xh sh aei0 n
 Flugschäi	f l u1 xh sh aei0
 Flugschäiner	f l u1 xh sh aei0 n er0
@@ -21729,7 +21619,7 @@ Formatioun	f o0 r m a0 s j o1 w n
 Formatiounen	f o0 r m a0 s j o1 w n ax0 n
 Formatioune	f o0 r m a0 s j o1 w n ax0
 Formatrice	f o0 r m a0 t r i1 s
-Formatricen	f o0 r m a0 t r i1 s n
+Formatricen	f o0 r m a0 t r i1 s ax0 n
 Formatricë	f o0 r m a0 t r i1 s
 forméieren	f o0 r m ei1 ax0 r ax0 n
 forméiere	f o0 r m ei1 ax0 r ax0
@@ -21748,7 +21638,7 @@ formt	f o1 r m t
 geformt	g ax0 f o1 r m t
 formidabel	f o0 r m i0 d aa1 b ax0 l
 Formulaire	f o0 r m y0 l aae1 r
-Formulairen	f o0 r m y0 l aae1 r n
+Formulairen	f o0 r m y0 l aae1 r ax0 n
 Formulairë	f o0 r m y0 l aae1 r
 Formular	f o0 r m u0 l aa1 r
 Formularen	f o0 r m u0 l aa1 r ax0 n
@@ -21757,8 +21647,8 @@ Formulatioun	f o0 r m u0 l a0 s j o1 w n
 Formulatiounen	f o0 r m u0 l a0 s j o1 w n ax0 n
 Formulatioune	f o0 r m u0 l a0 s j o1 w n ax0
 Formule	f o0 r m y1 l
-Formullen	f o0 r m u1 l n
-Formulle	f o0 r m u1 l
+Formullen	f o0 r m y1 l ax0 n
+Formulle	f o0 r m y1 l ax0
 formuléieren	f o0 r m u0 l ei1 ax0 r ax0 n
 formuléiere	f o0 r m u0 l ei1 ax0 r ax0
 formuléier	f o0 r m u0 l ei1 er0
@@ -21769,7 +21659,7 @@ Formuléierungen	f o0 r m u0 l ei1 ax0 r u0 ng ax0 n
 Formuléierunge	f o0 r m u0 l ei1 ax0 r u0 ng ax0
 Forschett	f o1 r sh ae0 t
 Forschetten	f o1 r sh ae0 t ax0 n
-Forschette	f o1 r sh ae0 t
+Forschette	f o1 r sh ae0 t ax0
 fort	f o1 r t
 Fortbestand	f o1 r t b ax0 sh t a0 n t
 fortbeweegen	f o1 r t b ax0 v ee0 zz ax0 n
@@ -21786,7 +21676,7 @@ fortfléien	f o1 r t f l ei0 ax0 n
 fortfléie	f o1 r t f l ei0 ax0
 fortfueren	f o1 r t f uer0 r ax0 n
 fortfuere	f o1 r t f uer0 r ax0
-fortgefuer	f o1 r t zz ax0 f uer0
+fortgefuer	f o1 r t g ax0 f uer0
 Fortgang	f o1 r t g a0 ng
 Fortgank	f o1 r t g a0 ng k
 fortgoen	f o1 r t g oo0 ax0 n
@@ -21803,7 +21693,7 @@ fortkomm	f o1 r t k o0 m
 koum	k o1 w m
 fortlafen	f o1 r t l aa0 f ax0 n
 fortlafe	f o1 r t l aa0 f ax0
-fortgelaf	f o1 r t zz ax0 l a0 f
+fortgelaf	f o1 r t g ax0 l a0 f
 fortplënneren	f o1 r t p l ax0 n ax0 r ax0 n
 fortplënnere	f o1 r t p l ax0 n ax0 r ax0
 fortrennen	f o1 r t r ae0 n ax0 n
@@ -21811,7 +21701,7 @@ fortrenne	f o1 r t r ae0 n ax0
 fortgerannt	f o1 r t zz ae0 r a0 n t
 fortschécken	f o1 r t sh e0 k ax0 n
 fortschécke	f o1 r t sh e0 k ax0
-fortgeschéckt	f o1 r t zz ax0 sh e0 k t
+fortgeschéckt	f o1 r t g ax0 sh e0 k t
 fortschläichen	f o1 r t sh l aei0 ch ax0 n
 fortschläiche	f o1 r t sh l aei0 ch ax0
 fortschleefen	f o1 r t sh l ee0 f ax0 n
@@ -22029,8 +21919,8 @@ fräiginn	f r aei1 g i0 n
 fräigi	f r aei1 g i0
 fräihalen	f r aei1 h aa0 l ax0 n
 fräihale	f r aei1 h aa0 l ax0
-fräigehal	f r aei1 zz ax0 h a0 l
-fräigehalen	f r aei1 zz ax0 h aa0 l ax0 n
+fräigehal	f r aei1 g ax0 h a0 l
+fräigehalen	f r aei1 g ax0 h aa0 l ax0 n
 fräihänneg	f r aei1 h ae0 n ax0 ch
 Fräiheet	f r aei1 h ee0 t
 Fräiheeten	f r aei1 h ee0 t ax0 n
@@ -22059,16 +21949,16 @@ Fräiliichtmuséeën	f r aei1 l ii0 ch t m yy0 z ee0 ax1 n
 Fräiliichtmuséeë	f r aei1 l ii0 ch t m yy0 z ee0 ax1
 fräiloossen	f r aei1 l oo0 s ax0 n
 fräiloosse	f r aei1 l oo0 s ax0
-fräigelooss	f r aei1 zz ax0 l oo0 s
+fräigelooss	f r aei1 g ax0 l oo0 s
 fräimaachen	f r aei1 m aa0 xh ax0 n
 fräimaache	f r aei1 m aa0 xh ax0
-fräigemaach	f r aei1 zz ax0 m aa0 xh
-fräigemaacht	f r aei1 zz ax0 m aa0 xh t
+fräigemaach	f r aei1 g ax0 m aa0 xh
+fräigemaacht	f r aei1 g ax0 m aa0 xh t
 fräischalten	f r aei1 sh a0 l t ax0 n
 fräischalte	f r aei1 sh a0 l t ax0
 fräischëppen	f r aei1 sh ax0 p ax0 n
 fräischëppe	f r aei1 sh ax0 p ax0
-fräigeschëppt	f r aei1 zz ax0 sh ax0 p t
+fräigeschëppt	f r aei1 g ax0 sh ax0 p t
 fräischwammen	f r aei1 sh w a0 m ax0 n
 fräischwamme	f r aei1 sh w a0 m ax0
 Fraisen	f r aae1 ax0 n
@@ -22090,8 +21980,8 @@ Fraktioun	f r a0 k s j o1 w n
 Fraktiounen	f r a0 k s j o1 w n ax0 n
 Fraktioune	f r a0 k s j o1 w n ax0
 Fraktur	f r a0 k t uer1
-Frakturen	f r a0 k t uu1 ax0 n
-Frakture	f r a0 k t uu1 ax0
+Frakturen	f r a0 k t uu1 r ax0 n
+Frakture	f r a0 k t uu1 r ax0
 Fraleitsgespréich	f r aa1 l ai0 ts g ax0 sh p r ei0 ch
 Fraleitsgespréicher	f r aa1 l ai0 ts g ax0 sh p r ei0 ch er0
 Framënsch	f r aa1 m ax0 n sh
@@ -22141,7 +22031,7 @@ fräs	f r aae1 s
 frääst	f r aae1 s t
 gefrääst	g ax0 f r aae1 s t
 Fraude	f r oo1 t
-Frauden	f r oo1 t n
+Frauden	f r oo1 d ax0 n
 Fraudë	f r oo1 t
 Freak	f r ii1 k
 frech	f r ae1 ch
@@ -22172,7 +22062,7 @@ freeë	f r ee1 ax0
 free	f r ee1
 gefreet	g ax0 f r ee1 t
 Freelance	f r ii1 l ae0 n s
-Freelancen	f r ii1 l ae0 n s n
+Freelancen	f r ii1 l ae0 n s ax0 n
 Freelancë	f r ii1 l ae0 n s
 Freelancer	f r ii1 l ae0 n s er0
 Freelancerin	f r ii1 l ae0 n s ax0 r i0 n
@@ -22272,7 +22162,7 @@ Fresken	f r ae1 s k ax0 n
 Fric	f r i1 k
 Friche	f r i1 ch
 Frichë	f r i1 ch
-Frichen	f r i1 ch n
+Frichen	f r i1 ch ax0 n
 Fridbësch	f r ii0 t b ax1 sh
 Fridden	f r i1 d ax0 n
 Fridde	f r i1 d ax0
@@ -22325,7 +22215,7 @@ friesst	f r ie1 s t
 gefriess	g ax0 f r ie1 s
 frigid	f r i0 zh ii1 t
 Frigidaire	f r i1 zh i0 d aae0 r
-Frigidairen	f r i1 zh i0 d aae0 r n
+Frigidairen	f r i1 zh i0 d aae0 r ax0 n
 Frigidairë	f r i1 zh i0 d aae0 r
 Frigiditéit	f r i0 zh i0 d i0 t ei1 t
 Frigo	f r i1 g oo0
@@ -22355,10 +22245,10 @@ Frist	f r i1 s t
 Fristen	f r i1 s t ax0 n
 Friste	f r i1 s t ax0
 Frisur	f r ii0 z uer1
-Frisuren	f r ii0 z uu1 ax0 n
-Frisure	f r ii0 z uu1 ax0
+Frisuren	f r ii0 z uu1 r ax0 n
+Frisure	f r ii0 z uu1 r ax0
 Friteuse	f r i1 t yy0 s
-Friteusen	f r i1 t yy0 s n
+Friteusen	f r i1 t yy0 z ax0 n
 Friteusë	f r i1 t yy0 s
 Fritt	f r i1 t
 Fritten	f r i1 t ax0 n
@@ -22376,7 +22266,7 @@ frittéiert	f r i0 t ei1 er0 t
 Frittéierfett	f r i0 t ei1 er0 f ae0 t
 Frittéierfetter	f r i0 t ei1 er0 f ae0 t er0
 Friture	f r i1 t yy0 r
-Frituren	f r i1 t yy0 r n
+Frituren	f r i1 t yy0 r ax0 n
 Friturë	f r i1 t u0 r
 Fro	f r oo1
 Froe	f r oo1 ax0
@@ -22530,13 +22420,13 @@ Fuesbok	f ue1 s b oo0 k
 Fuesboken	f ue1 s b oo0 k ax0 n
 Fuesboke	f ue1 s b oo0 k ax0
 Fuescostume	f ue1 s k o0 s t y0 m
-Fuescostumer	f ue1 s k o0 s t y0 m
+Fuescostumer	f ue1 s k o0 s t y0 m er0
 Fuescostumë	f ue1 s k o0 s t u0 m
 Fuesdënschdeg	f ue0 s d ax1 n sh d ax0 ch
 Fuesdënschdeger	f ue0 s d ax1 n sh d ax0 zz er0
 Fuesent	f ue1 z ax0 n t
 Fuesentscostume	f ue1 z ax0 n ts k o0 s t y0 m
-Fuesentscostumer	f ue1 z ax0 n ts k o0 s t y0 m
+Fuesentscostumer	f ue1 z ax0 n ts k o0 s t y0 m er0
 Fuesentscostumë	f ue1 z ax0 n ts k o0 s t u0 m
 Fuesentskostüm	f ue1 z ax0 n ts k o0 s t y0 m
 Fuesentskostümer	f ue1 z ax0 n ts k o0 s t y0 m er0
@@ -22591,7 +22481,7 @@ Fünfbrunnen	f y1 n f b r u0 n ax0 n
 Fünfbrunne	f y1 n f b r u0 n ax0
 fungéieren	f u0 ng g ei1 ax0 r ax0 n
 Funiculaire	f y0 n i0 k y0 l aae1 r
-Funiculairen	f y0 n i0 k y0 l aae1 r n
+Funiculairen	f y0 n i0 k y0 l aae1 r ax0 n
 Funiculairë	f y0 n i0 k y0 l aae1 r
 Funk	f u1 ng k
 Funkamateur	f u1 ng g a0 m a0 t ooe0 r
@@ -22614,7 +22504,7 @@ funktionéiere	f u0 ng k s j o0 n ei1 ax0 r ax0
 funktionéiert	f u0 ng k s j o0 n ei1 er0 t
 funktionell	f u0 ng k ts j o0 n ae1 l
 Funktioun	f u0 ng k s j o1 w n
-Funktiounen	f u0 ng k ts j o1 w n ax0 n
+Funktiounen	f u0 ng k s j o1 w n ax0 n
 Funktioune	f u0 ng k s j o1 w n ax0
 Funktiounswuert	f u0 ng k s j o1 w n s v uer0 t
 Funktiounswierder	f u0 ng k s j o1 w n s v ier0 d er0
@@ -22692,8 +22582,8 @@ Fussballsspiller	f u1 s b a0 l s sh p i0 l er0
 Fussballsspillerin	f u1 s b a0 l s sh p i0 l ax0 r i0 n
 Fussballsstadion	f u1 s b a0 l s sh t aa0 d j on0
 Fussballstadion	f u1 s b a0 l sh t aa0 d j on0
-Fussballstadionen	f u1 s b a0 l sh t aa0 d j oo0 ax0 n
-Fussballstadione	f u1 s b a0 l sh t aa0 d j oo0 ax0
+Fussballstadionen	f u1 s b a0 l sh t aa0 d j on0 ax0 n
+Fussballstadione	f u1 s b a0 l sh t aa0 d j on0 ax0
 Fussballsterrain	f u0 s b a0 l s t aae1 r in0
 Fussballsterrainen	f u0 s b a0 l s t aae1 r in0 ax0 n
 Fussballsterraine	f u0 s b a0 l s t aae1 r in0 ax0
@@ -22782,8 +22672,8 @@ Futtballsspiller	f u1 t b a0 l s sh p i0 l er0
 Futtballsspillerin	f u1 t b a0 l s sh p i0 l ax0 r i0 n
 Futtballsstadion	f u1 t b a0 l s sh t aa0 d j on0
 Futtballstadion	f u1 t b a0 l sh t aa0 d j on0
-Futtballstadionen	f u1 t b a0 l sh t aa0 d j oo0 ax0 n
-Futtballstadione	f u1 t b a0 l sh t aa0 d j oo0 ax0
+Futtballstadionen	f u1 t b a0 l sh t aa0 d j on0 ax0 n
+Futtballstadione	f u1 t b a0 l sh t aa0 d j on0 ax0
 Futtballsterrain	f u0 t b a0 l s t aae1 r in0
 Futtballsterrainen	f u0 t b a0 l s t aae1 r in0 ax0 n
 Futtballsterraine	f u0 t b a0 l s t aae1 r in0 ax0
@@ -22839,14 +22729,14 @@ futtikréie	f u1 t ii0 k r ei0 ax0
 futtikritt	f u1 t ii0 k r i0 t
 futtilaachen	f u1 t ii0 l aa0 xh ax0 n
 futtilaache	f u1 t ii0 l aa0 xh ax0
-futtigelaacht	f u1 t ii0 zz ax0 l aa0 xh t
+futtigelaacht	f u1 t ii0 g ax0 l aa0 xh t
 futtimaachen	f u1 t ii0 m aa0 xh ax0 n
 futtimaache	f u1 t ii0 m aa0 xh ax0
-futtigemaach	f u1 t ii0 zz ax0 m aa0 xh
-futtigemaacht	f u1 t ii0 zz ax0 m aa0 xh t
+futtigemaach	f u1 t ii0 g ax0 m aa0 xh
+futtigemaacht	f u1 t ii0 g ax0 m aa0 xh t
 futtischaffen	f u1 t ii0 sh a0 f ax0 n
 futtischaffe	f u1 t ii0 sh a0 f ax0
-futtigeschafft	f u1 t ii0 zz ax0 sh a0 f t
+futtigeschafft	f u1 t ii0 g ax0 sh a0 f t
 futtizeschaffen	f u1 t ii0 ts ax0 sh a0 f ax0 n
 Futur	f y1 t yy0 r
 Fuuss	f uu1 s
@@ -22888,7 +22778,6 @@ Gaardendësch	g aa1 r d ax0 n d ax0 sh
 Gaardendëscher	g aa1 r d ax0 n d ax0 sh er0
 Gaardenhaischen	g aa1 r d ax0 n h ai0 s j ax0 n
 Gaardenhaische	g aa1 r d ax0 n h ai0 s j ax0
-Gaardenhaischen	g aa1 r d ax0 n h ai0 s j
 Gaardenhaisercher	g aa1 r d ax0 n h ai0 z ch er0
 Gaardenzonk	g aa1 r d ax0 n ts o0 ng k
 Gaardenzénk	g aa1 r d ax0 n ts e0 ng k
@@ -22979,7 +22868,7 @@ Gafferin	g a1 f ax0 r i0 n
 Gafferinnen	g a1 f ax0 r i0 n ax0 n
 Gafferinne	g a1 f ax0 r i0 n ax0
 Gage	g aa1 sh
-Gagen	g aa1 sh n
+Gagen	g aa1 zh ax0 n
 Gagë	g aa1 sh
 Gäichel	g aei1 ch ax0 l
 gäil	g aei1 l
@@ -23023,7 +22912,7 @@ Galavirstellung	g aa1 l aa0 f ier0 sh t ae0 l u0 ng
 Galavirstellungen	g aa1 l aa0 f ier0 sh t ae0 l u0 ng ax0 n
 Galavirstellunge	g aa1 l aa0 f ier0 sh t ae0 l u0 ng ax0
 Galaxie	g a0 l a0 k s ii1
-Galaxien	g a0 l a0 k s ii1 n
+Galaxien	g a0 l a0 k s ii1 ax0 n
 Galaxië	g a0 l a0 k s ii1 ax1
 Galeblos	g aa1 l ax0 b l oo0 s
 Galeblosen	g aa1 l ax0 b l oo0 z ax0 n
@@ -23032,7 +22921,7 @@ Galekris	g aa1 l ax0 k r ii0 s
 Galekrisen	g aa1 l ax0 k r ii0 z ax0 n
 Galekrise	g aa1 l ax0 k r ii0 z ax0
 Galerie	g a0 l ax0 r ii1
-Galerien	g a0 l ax0 r ii1 n
+Galerien	g a0 l ax0 r ii1 ax0 n
 Galerië	g a0 l ax0 r ii1 ax1
 Galerist	g a0 l ax0 r i1 s t
 Galeristen	g a0 l ax0 r i1 s t ax0 n
@@ -23131,17 +23020,17 @@ Garante	g a0 r a1 n t ax0
 garantéieren	g a0 r an0 n t ei1 ax0 r ax0 n
 garantéiert	g a0 r an0 t ei1 er0 t
 Garantie	g a0 r a0 n t ii1
-Garantien	g a0 r a0 n t ii1 n
+Garantien	g a0 r a0 n t ii1 ax0 n
 Garantië	g a0 r a0 n t ii1 ax1
 Garce	g a1 r s
-Garcen	g a1 r s n
+Garcen	g a1 r s ax0 n
 Garcë	g a1 r s
 Garçon	g a1 r s on0
-Garçonen	g a1 r s oo0 ax0 n
-Garçone	g a1 r s oo0 ax0
+Garçonen	g a1 r s on0 ax0 n
+Garçone	g a1 r s on0 ax0
 Gard	g a1 r t
 Garderie	g a0 r d ax0 r ii1
-Garderien	g a0 r d ax0 r ii1 n
+Garderien	g a0 r d ax0 r ii1 ax0 n
 Garderië	g a0 r d ax0 r ii1 ax1
 Garderob	g a0 r d ax0 r oo1 p
 Gardien	g a1 r d j in0
@@ -23160,8 +23049,8 @@ garnéier	g a0 r n ei1 er0
 garnéiers	g a0 r n ei1 er0 s
 garnéiert	g a0 r n ei1 er0 t
 Garnitur	g a0 r n i0 t uer1
-Garnituren	g a0 r n i0 t uu1 ax0 n
-Garniture	g a0 r n i0 t uu1 ax0
+Garnituren	g a0 r n i0 t uu1 r ax0 n
+Garniture	g a0 r n i0 t uu1 r ax0
 garrelen	g a1 r ax0 l ax0 n
 garrele	g a1 r ax0 l ax0
 garrel	g a1 r ax0 l
@@ -23196,8 +23085,8 @@ Gässel	g ae1 s ax0 l
 Gässelen	g ae1 s ax0 l ax0 n
 Gässele	g ae1 s ax0 l ax0
 Gastrite	g a0 s t r i1 t
-Gastritten	g a0 s t r i1 t n
-Gastritte	g a0 s t r i1 t
+Gastritten	g a0 s t r i1 t ax0 n
+Gastritte	g a0 s t r i1 t ax0
 Gastritt	g a0 s t r i1 t
 Gastroenterolog	g a0 s t r oo0 an0 t e0 r o0 l oo1 k
 Gastroenterologen	g a0 s t r oo0 an0 t e0 r o0 l oo1 g ax0 n
@@ -23215,7 +23104,7 @@ Gastronomin	g a0 s t r o0 n oo1 m i0 n
 Gastronominnen	g a0 s t r o0 n oo1 m i0 n ax0 n
 Gastronominne	g a0 s t r o0 n oo1 m i0 n ax0
 Gastroskopie	g a0 s t r oo0 s k oo0 p ii1
-Gastroskopien	g a0 s t r oo0 s k oo0 p ii1 n
+Gastroskopien	g a0 s t r oo0 s k oo0 p ii1 ax0 n
 Gastroskopië	g a0 s t r oo0 s k oo0 p ii1 ax1
 Gasuschloss	g aa1 s u0 sh l o0 s
 Gasuschlëss	g aa1 s u0 sh l ax0 s
@@ -23543,7 +23432,7 @@ Geheimagentin	g ax0 h ai1 m a0 zh ae0 n t i0 n
 Geheimagentinnen	g ax0 h ai1 m a0 zh ae0 n t i0 n ax0 n
 Geheimagentinne	g ax0 h ai1 m a0 zh ae0 n t i0 n ax0
 Geheimcode	g ax0 h ai1 m k oo0 t
-Geheimcoden	g ax0 h ai1 m k oo0 t n
+Geheimcoden	g ax0 h ai1 m k oo0 d ax0 n
 Geheimcodë	g ax0 h ai1 m k oo0 t
 Geheimdéngscht	g ax0 h ai1 m d e0 ng sh t
 Geheimdéngschter	g ax0 h ai1 m d e0 ng sh t er0
@@ -23615,7 +23504,7 @@ Géigepartei	g ei1 zz ax0 p a0 r t ai0
 Géigeparteien	g ei1 zz ax0 p a0 r t ai0 ax0 n
 Géigeparteie	g ei1 zz ax0 p a0 r t ai0 ax0
 Géigepartie	g ei1 zz ax0 p a0 r t ii0
-Géigepartien	g ei1 zz ax0 p a0 r t ii0 n
+Géigepartien	g ei1 zz ax0 p a0 r t ii0 ax0 n
 Géigepartië	g ei1 zz ax0 p a0 r t ii0 ax1
 Géigerichtung	g ei1 zz ax0 r i0 ch t u0 ng
 Géigerichtungen	g ei1 zz ax0 r i0 ch t u0 ng ax0 n
@@ -23898,27 +23787,26 @@ Gemittlechkeet	g ax0 m i1 t l ax0 ch k ee0 t
 Gemittsrou	g ax0 m i0 ts r o1 w
 Gemools	g ax0 m oo1 l s
 Gen	g ee1 n
-Genen	g ax1 n ax0 n
+Genen	g ee1 n ax0 n
 Gene	g ax1 n ax0
 genau	g e0 n au1
 Genauegkeet	g e0 n au1 ax0 ch k ee0 t
 genausou	g e0 n au1 z o0 w
 Gendaarm	zh an0 d aa1 m
 Gendaarme	zh an0 d aa1 m ax0
-Gendaarmen	g an0 d aa1 m ax0 n
+Gendaarmen	zh an0 d aa1 m ax0 n
 Gendaarmin	zh an0 d aa1 m i0 n
 Gendaarminnen	zh an0 d aa1 m i0 n ax0 n
 Gendaarminne	zh an0 d aa1 m i0 n ax0
 Gendarmerie	zh an0 d a0 r m ax0 r ii1
-Gendarmerien	zh an0 d a0 r m ax0 r ii1 n
+Gendarmerien	zh an0 d a0 r m ax0 r ii1 ax0 n
 Gendarmerië	zh an0 d a0 r m ax0 r ii1 ax1
 genderen	d zh ae1 n d ax0 r ax0 n
-gendere	d zh ae1 n
-gegendert	g ax0 d zh ae1 t
+gendere	d zh ae1 n d ax0 r ax0
+gegendert	g ax0 d zh ae1 n d er0 t
 gender	d zh ae1
-genderen	d zh ae1 n d
 genders	d zh ae1 s
-gendert	d zh ae1 t
+gendert	d zh ae1 n d er0 t
 Genéck	g ax0 n e1 k
 Genécker	g ax0 n e1 k er0
 genee	g ax0 n ee1
@@ -23989,7 +23877,7 @@ generéis	zh ae0 n ax0 r ei1 s
 generéisen	zh ae0 n ax0 r ei1 z ax0 n
 generell	zh ax0 n ax0 r ae1 l
 Generique	zh e0 n e0 r i1 k
-Generiquen	zh e0 n e0 r i1 k n
+Generiquen	zh e0 n e0 r i1 k ax0 n
 Generiquë	zh e0 n e0 r i1 k ax1
 Generol	zh ax0 n ax0 r oo1 l
 Genereel	zh ae0 n ax0 r ee1 l
@@ -24002,7 +23890,7 @@ genial	zh e0 n j aa1 l
 genialen	zh e0 n j aa1 l ax0 n
 Genialitéit	zh e0 n j a0 l i0 t ei1 t
 Genie	zh e0 n ii1
-Genien	zh e0 n ii1 n
+Genien	zh e0 n ii1 ax0 n
 Genië	zh e0 n ii1 ax1
 genital	zh e0 n i0 t aa1 l
 genitaler	zh e0 n i0 t aa1 l er0
@@ -24031,11 +23919,11 @@ Genozid	zh e0 n o0 ts ii1 t
 Genozide	zh e0 n o0 ts ii1 d ax0
 Genoziden	zh e0 n o0 ts ii1 d ax0 n
 Genre	zh an1 r
-Genren	zh an1 r n
+Genren	zh an1 r ax0 n
 Genrë	zh an1 r
 gënschteg	g ax1 n sh t ax0 ch
 Gentechnologie	zh ee1 n t ae0 k n o0 l o0 zh ii0
-Gentechnologien	zh ee1 n t ae0 k n o0 l o0 zh ii0 n
+Gentechnologien	zh ee1 n t ae0 k n o0 l o0 zh ii0 ax0 n
 Gentechnologië	zh ee1 n t ae0 k n o0 l o0 zh ii0 ax1
 gentil	zh an1 t i0
 genuch	g ax0 n u1 xh
@@ -24103,7 +23991,7 @@ Geräisch	g ax0 r aei1 sh
 Geräischer	g ax0 r aei1 sh er0
 Gerät	g ax0 r ae1 t
 Gerance	zh ee1 r an0 s
-Gerancen	zh ee1 r an0 s n
+Gerancen	zh ee1 r an0 s ax0 n
 Gerancë	zh ee1 r an0 s
 Geranie	zh e0 r aa1 n j ax0
 Gerant	zh ee1 r an0
@@ -24113,7 +24001,7 @@ Gerante	g ee1 r an0 t
 Geranteën	g ee1 r an0 t ax1 n
 Geranteë	g ee1 r an0 t ax1
 Gerbe	zh aae1 r p
-Gerben	zh aae1 r p n
+Gerben	zh aae1 r b ax0 n
 Gerbë	zh aae1 r p
 gerecht	g ax0 r ae1 ch t
 Gerechtegkeet	g ax0 r ae1 ch t ax0 ch k ee0 t
@@ -24145,11 +24033,11 @@ Geriicht	g ax0 r ii1 ch t
 Geriichter	g ax0 r ii1 ch t er0
 geriichtlech	g ax0 r ii1 ch t l ax0 ch
 Geriichtsaffaire	g ax0 r ii1 ch t z a0 f aer0
-Geriichtsaffairen	g ax0 r ii1 ch t z a0 f aer0 n
+Geriichtsaffairen	g ax0 r ii1 ch t z a0 f aer0 ax0 n
 Geriichtsaffairë	g ax0 r ii1 ch t z a0 f aer0
 Geriichtsaffär	g ax0 r ii1 zz d z a0 f aer0
-Geriichtsaffären	g ax0 r ii1 zz d z a0 f aer0 ax0 n
-Geriichtsaffäre	g ax0 r ii1 zz d z a0 f aer0 ax0
+Geriichtsaffären	g ax0 r ii1 zz d z a0 f aer0 r ax0 n
+Geriichtsaffäre	g ax0 r ii1 zz d z a0 f aer0 r ax0
 Geriichtsdossier	g ax0 r ii1 ch ts d o0 s j ee0
 Geriichtskäschten	g e0 r ii1 ch ts k ae0 sh t ax0 n
 Geriichtskäschte	g e0 r ii1 ch ts k ae0 sh t ax0
@@ -24157,7 +24045,7 @@ Geriichtsurteel	g ax0 r ii1 zz d z uer0 t ee0 l
 Germanium	g aae0 r m aa1 n j u0 m
 germanofon	g aae0 r m a0 n o0 f oo1 n
 germanophon	g aae0 r m aa0 n oo0 f oo1 n
-germanophone	zh aae0 r m a0 n o0 f o0 n
+germanophone	zh aae1 r m a0 n o0 f o0 n
 Geroch	g ax0 r o1 xh
 Gerécher	g ax0 r e1 ch er0
 geroden	g ax0 r oo1 d ax0 n
@@ -24321,8 +24209,8 @@ Gesellschaftsliewe	g ax0 z ae1 l sh a0 f ts l ie0 v ax0
 Gesellschaftsspill	g ax0 z ae1 l sh a0 f ts sh p i0 l
 Gesellschaftsspiller	g ax0 z ae1 l sh a0 f ts sh p i0 l er0
 Gesellschaftsstruktur	g ax0 z ae1 l sh a0 f ts sh t r u0 k t uer0
-Gesellschaftsstrukture	g ax0 z ae1 l sh a0 f ts sh t r u0 k t uu0 ax0
-Gesellschaftsstrukturen	g ax0 z ae1 l sh a0 f ts sh t r u0 k t uu0 ax0 n
+Gesellschaftsstrukture	g ax0 z ae1 l sh a0 f ts sh t r u0 k t uu0 r ax0
+Gesellschaftsstrukturen	g ax0 z ae1 l sh a0 f ts sh t r u0 k t uu0 r ax0 n
 gesënnt	g ax0 z ax1 n t
 Gesënnung	g ax0 z ax1 n u0 ng
 Gesënnungen	g ax0 z ax1 n u0 ng ax0 n
@@ -24389,7 +24277,7 @@ Gesondheetswiese	g ax0 z o1 n t h ee0 ts v ie0 z ax0
 Gesouers	g ax0 z o1 w er0 s
 gespaant	g ax0 sh p aa1 n t
 Gespär	g ax0 sh p aer1
-Gespärer	g ax0 sh p aer1 er0
+Gespärer	g ax0 sh p aer1 r er0
 Gespenst	g ax0 sh p ae1 n s t
 Gespenster	g ax0 sh p ae1 n s t er0
 gespenstesch	g ax0 sh p ae1 n s t ax0 sh
@@ -24438,7 +24326,7 @@ gestikuléier	zh ae0 s t i0 k u0 l ei1 er0
 gestikuléiers	zh ae0 s t i0 k u0 l ei1 er0 s
 gestikuléiert	zh ae0 s t i0 k u0 l ei1 er0 t
 Gestionnaire	zh ae0 s t j o0 n aae1 r
-Gestionnairen	zh ae0 s t j o0 n aae1 r n
+Gestionnairen	zh ae0 s t j o0 n aae1 r ax0 n
 Gestionnairë	zh ae0 s t j o0 n aae1 r
 Gestionnairin	zh ae0 s t j o0 n aae1 r i0 n
 Gestionnairinnen	zh ae0 s t j o0 n aae1 r i0 n ax0 n
@@ -24480,7 +24368,7 @@ Gevuedesch	g ax0 f ue1 d ax0 sh
 Gevuedeschen	g ax0 f ue1 d ax0 sh ax0 n
 Gevuedesche	g ax0 f ue1 d ax0 sh ax0
 Gewächs	g ax0 v ae1 k s
-Gewächser	g ax0 v ae1 ch z er0
+Gewächser	g ax0 v ae1 k z er0
 gewäerden	g ax0 v aer1 d ax0 n
 Gewalt	g ax0 v a1 l t
 gewalteg	g ax0 v a1 l t ax0 ch
@@ -24655,7 +24543,7 @@ Gilete	zh i1 l ee0 ax0
 Giletstäsch	zh i1 l ee0 s t ae0 sh
 Gillenshaff	g i1 l ax0 n s h a0 f
 Gillette	zh i1 l ae0 t
-Gilletten	zh i1 l ae0 t n
+Gilletten	zh i1 l ae0 t ax0 n
 Gillettë	zh i1 l ae0 t
 Gilsdref	g i1 l s d r ax0 f
 Ginzebierg	g i1 n ts ax0 b ier0 ch
@@ -24683,8 +24571,8 @@ Gisse	g i1 s ax0
 Gisschen	g i1 s j ax0 n
 Gissche	g i1 s j ax0
 Gissi	g i1 s ii0
-Gissie	g i1 s ie0
-Gissien	g i1 s ie0 n
+Gissie	g i1 s ii0 ax0
+Gissien	g i1 s ii0 ax0 n
 Gittar	g i1 t aa0 r
 Gittaren	g i1 t aa0 r ax0 n
 Gittare	g i1 t aa0 r ax0
@@ -24694,7 +24582,7 @@ Gittere	g i1 t ax0 r ax0
 Giwenech	g i1 v ax0 n ax0 ch
 Giwenich	g i1 v ax0 n i0 ch
 Glace	g l a1 s
-Glacen	g l a1 s n
+Glacen	g l a1 s ax0 n
 Glacë	g l a1 s
 Glach	g l a1 xh
 Glacis	g l a1 s i0
@@ -24723,8 +24611,8 @@ Gläichgültegkeet	g l aei1 ch g y0 l t ax0 ch k ee0 t
 Gläichheet	g l aei1 ch h ee0 t
 gläichmaachen	g l aei1 ch m aa0 xh ax0 n
 gläichmaache	g l aei1 ch m aa0 xh ax0
-gläichgemaach	g l aei1 ch zz ax0 m aa0 xh
-gläichgemaacht	g l aei1 ch zz ax0 m aa0 xh t
+gläichgemaach	g l aei1 ch g ax0 m aa0 xh
+gläichgemaacht	g l aei1 ch g ax0 m aa0 xh t
 gläichméisseg	g l aei1 ch m ei0 s ax0 ch
 gläichméissegen	g l aei1 ch m ei0 s ax0 zz ax0 n
 Gläichnes	g l aei1 ch n ax0 s
@@ -24779,8 +24667,8 @@ glaskloer	g l aa1 s k l oo0 er0
 Glasknachekrankheet	g l aa1 s k n a0 xh ax0 k r a0 ng k h ee0 t
 Glaspabeier	g l aa1 s p a0 b ai0 er0
 Glasur	g l a0 z uer1
-Glasuren	g l a0 z uu1 ax0 n
-Glasure	g l a0 z uu1 ax0
+Glasuren	g l a0 z uu1 r ax0 n
+Glasure	g l a0 z uu1 r ax0
 glat	g l aa1 t
 glate	g l aa1 t ax0
 Glatäis	g l aa1 d aei0 s
@@ -24858,7 +24746,7 @@ Glidder	g l i1 d er0
 gliddeg	g l i1 d ax0 ch
 gliddere	g l i1 d ax0 r ax0
 Glieschen	g l ie1 s j ax0 n
-Gliesche	g l ie1 s
+Gliesche	g l ie1 s j ax0
 Gliesercher	g l ie1 z ch er0
 gliesen	g l ie1 z ax0 n
 gliese	g l ie1 z ax0
@@ -24899,8 +24787,8 @@ gnädegt	g n aae1 d ax0 zz t
 Gnocchi	nh o1 k ii0
 Gnod	g n oo1 t
 Gobelin	g oo1 b ax0 l in0
-Gobelinen	g oo1 b ax0 l ii0 ax0 n
-Gobeline	g oo1 b ax0 l ii0 ax0
+Gobelinen	g oo1 b ax0 l in0 ax0 n
+Gobeline	g oo1 b ax0 l in0 ax0
 godronéieren	g o0 d r o0 n ei1 ax0 r ax0 n
 godronéiere	g o0 d r o0 n ei1 ax0 r ax0
 godronéier	g o0 d r o0 n ei1 er0
@@ -25046,10 +24934,9 @@ Grad	g r aa1 t
 grad	g r aa1 t
 gradesou	g r aa1 d ax0 z o0 w
 Gradin	g r a1 d in0
-Gradine	g r a1 d ii0 ax0
-Gradinen	g r a1 d ii0 ax0 n
+Gradine	g r a1 d in0 ax0
+Gradinen	g r a1 d in0 ax0 n
 graduell	g r a0 d u0 ae1 l
-graduell	g r a0 d u0 ae1
 Graf	g r aa1 f
 Griewer	g r ie1 v er0
 grafesch	g r aa0 f ax1 sh
@@ -25058,7 +24945,7 @@ graffe	g r a1 f ax0
 graffen	g r a1 f ax0 n
 Graffiti	g r a0 f i1 t ii0
 Graffitien	g r a0 f i1 t ii0 ax0 n
-Graffitie	g r a0 f i1 t ie0
+Graffitie	g r a0 f i1 t ii0 ax0
 Grafik	g r aa1 f i0 k
 Grafiker	g r aa1 f i0 k er0
 Grafikerin	g r aa1 f i0 k ax0 r i0 n
@@ -25095,7 +24982,7 @@ granatevoll	g r a0 n aa0 t ax0 f o1 l
 Grand-Duc	g r an0 d y1 k
 Grand-Duché	g r an0 d y1 sh ee0
 Grande-Duchesse	g r an0 d y0 sh ae1 s
-Grande-Duchessen	g r an0 d y0 sh ae1 s n
+Grande-Duchessen	g r an0 d y0 sh ae1 s ax0 n
 Grande-Duchessë	g r an0 d y0 sh ae1 s
 Grandsen	g r a1 n d z ax0 n
 Grandse	g r a1 n d z ax0
@@ -25128,7 +25015,7 @@ Graphikerin	g r aa1 f i0 k ax0 r i0 n
 Graphikerinnen	g r aa1 f i0 k ax0 r i0 n ax0 n
 Graphikerinne	g r aa1 f i0 k ax0 r i0 n ax0
 Graphique	g r a0 f i1 k
-Graphiquen	g r a0 f i1 k n
+Graphiquen	g r a0 f i1 k ax0 n
 Graphiquë	g r a0 f i1 k ax1
 Grapp	g r a1 p
 Gräpp	g r ae1 p
@@ -25196,7 +25083,7 @@ gravéiert	g r a0 v ei1 er0 t
 Gravitatioun	g r a0 v i0 t a0 s j o1 w n
 Gravure	g r a0 v yy1 r
 Gravurë	g r a0 v u1 r
-Gravuren	g r a0 v yy1 r n
+Gravuren	g r a0 v yy1 r ax0 n
 Greechen	g r ee1 ch ax0 n
 Greeche	g r ee1 ch ax0
 Greef	g r ee1 f
@@ -25397,8 +25284,8 @@ Gromper	g r o1 m p er0
 Grompere	g r o1 m p ax0 r ax0
 Gromperen	g r o1 m p ax0 r ax0 n
 Gromperegratin	g r o0 m p ax0 r ax0 g r a1 t in0
-Gromperegratinen	g r o0 m p ax0 r ax0 g r a1 t ii0 ax0 n
-Gromperegratine	g r o0 m p ax0 r ax0 g r a1 t ii0 ax0
+Gromperegratinen	g r o0 m p ax0 r ax0 g r a1 t in0 ax0 n
+Gromperegratine	g r o0 m p ax0 r ax0 g r a1 t in0 ax0
 Gromperekichelchen	g r o0 m p ax0 r ax0 k i1 ch ax0 l ch ax0 n
 Gromperekichelche	g r o0 m p ax0 r ax0 k i1 ch ax0 l ch ax0
 Gromperekichelcher	g r o0 m p ax0 r ax0 k i1 ch ax0 l ch er0
@@ -25471,8 +25358,8 @@ Grondsteier	g r o1 n t sh t ai0 er0
 Grondsteieren	g r o1 n t sh t ai0 ax0 r ax0 n
 Grondsteiere	g r o1 n t sh t ai0 ax0 r ax0
 Grondstruktur	g r o1 n t sh t r u0 k t uer0
-Grondstrukturen	g r o1 n t sh t r u0 k t uu0 ax0 n
-Grondstrukture	g r o1 n t sh t r u0 k t uu0 ax0
+Grondstrukturen	g r o1 n t sh t r u0 k t uu0 r ax0 n
+Grondstrukture	g r o1 n t sh t r u0 k t uu0 r ax0
 grondverschidden	g r o0 n t f er0 sh i1 d ax0 n
 grondverschidde	g r o0 n t f er0 sh i1 d ax0
 Grondwaasser	g r o1 n t v aa0 s er0
@@ -25508,8 +25395,8 @@ Grouf	g r o1 w f
 Grouwen	g r o1 w v ax0 n
 Grouwe	g r o1 w v ax0
 Groupe	g r u1 p
-Grouppen	g r u1 p n
-Grouppe	g r u1 p
+Grouppen	g r u1 p ax0 n
+Grouppe	g r u1 p ax0
 groupéieren	g r u0 p ei1 ax0 r ax0 n
 groupéiere	g r u0 p ei1 ax0 r ax0
 groupéier	g r u0 p ei1 er0
@@ -25563,7 +25450,7 @@ grousszéien	g r o1 w s ts ei0 ax0 n
 grousszéie	g r o1 w s ts ei0 ax0
 grousszillen	g r o1 w s ts i0 l ax0 n
 grousszille	g r o1 w s ts i0 l ax0
-groussgezillt	g r o1 w s zz ax0 ts i0 l t
+groussgezillt	g r o1 w s g ax0 ts i0 l t
 Gruef	g r ue1 f
 Grief	g r ie1 f
 gruewe	g r ue1 v ax0
@@ -25660,7 +25547,7 @@ Gumm	g u1 m
 Gummen	g u1 m ax0 n
 Gumme	g u1 m ax0
 Gummi	g u1 m ii0
-Gummie	g u1 m ie0
+Gummie	g u1 m ii0 ax0
 gummis	g u1 m ii0 s
 Gummisstiwwel	g u0 m ii0 s sh t i1 v ax0 l
 Gurjett	g u1 r zh ae0 t
@@ -25693,23 +25580,23 @@ Gutts	g u1 t s
 guttaarteg	g u1 t aa0 r t ax0 ch
 guttdinn	g u1 t d i0 n
 guttdi	g u1 t d i0
-guttgedoen	g u1 t zz ax0 d o1 ax0 n
+guttgedoen	g u1 t g ax0 d o1 ax0 n
 guttdoen	g u1 t d oo0 ax0 n
 guttdoe	g u1 t d oo0 ax0
 gutthalen	g u1 t h aa0 l ax0 n
 gutthale	g u1 t h aa0 l ax0
-guttgehal	g u1 t zz ax0 h a0 l
-guttgehalen	g u1 t zz ax0 h aa0 l ax0 n
+guttgehal	g u1 t g ax0 h a0 l
+guttgehalen	g u1 t g ax0 h aa0 l ax0 n
 guttzehalen	g u1 t ts ax0 h aa0 l ax0 n
 guttheeschen	g u1 t h ee0 sh ax0 n
 guttheesche	g u1 t h ee0 sh ax0
-guttgeheescht	g u1 t zz ax0 h ee0 sh t
+guttgeheescht	g u1 t g ax0 h ee0 sh t
 Guttheet	g u1 t h ee0 t
 Guttland	g u1 t l a0 n t
 guttmaachen	g u1 t m aa0 xh ax0 n
 guttmaache	g u1 t m aa0 xh ax0
-guttgemaach	g u1 t zz ax0 m aa0 xh
-guttgemaacht	g u1 t zz ax0 m aa0 xh t
+guttgemaach	g u1 t g ax0 m aa0 xh
+guttgemaacht	g u1 t g ax0 m aa0 xh t
 guttmiddeg	g u1 t m i0 d ax0 ch
 guttmiddege	g u1 t m i0 d ax0 zz ax0
 Guttmiddegkeet	g u1 t m i0 d ax0 ch k ee0 t
@@ -25741,7 +25628,7 @@ Haaptacteur	h aa1 p t a0 k t ooe0 r
 Haaptacteure	h aa1 p t a0 k t ooe0 r ax0
 Haaptacteuren	h aa1 p t a0 k t ooe0 r ax0 n
 Haaptactrice	h aa1 p t a0 k t r i0 s
-Haaptactricen	h aa1 p t a0 k t r i0 s n
+Haaptactricen	h aa1 p t a0 k t r i0 s ax0 n
 Haaptactricë	h aa1 p t a0 k t r i0 s
 Haaptallee	h aa1 b d a0 l ee0
 Haaptalleeën	h aa1 b d a0 l ee0 ax1 n
@@ -25768,8 +25655,8 @@ Haaptevenementer	h aa1 p t e0 v e0 n ax0 m ae0 n t er0
 Haaptfach	h aa1 p t f a0 xh
 Haaptfächer	h aa1 p t f ae0 ch er0
 Haaptfigur	h aa1 p t f i0 g uer0
-Haaptfiguren	h aa1 p t f i0 g uu0 ax0 n
-Haaptfigure	h aa1 p t f i0 g uu0 ax0
+Haaptfiguren	h aa1 p t f i0 g uu0 r ax0 n
+Haaptfigure	h aa1 p t f i0 g uu0 r ax0
 Haaptgang	h aa1 p t g a0 ng
 Haaptgäng	h aa1 p t g ae0 ng
 Haaptgank	h aa1 p t g a0 ng k
@@ -25788,7 +25675,7 @@ Haaptoder	h aa1 p t oo0 d er0
 Haaptoderen	h aa1 p t oo0 d ax0 r ax0 n
 Haaptodere	h aa1 p t oo0 d ax0 r ax0
 Haaptpersonnage	h aa1 p t p aae0 r s o0 n aa0 sh
-Haaptpersonnagen	h aa1 p t p aae0 r s o0 n aa0 sh n
+Haaptpersonnagen	h aa1 p t p aae0 r s o0 n aa0 zh ax0 n
 Haaptpersonnagë	h aa1 p t p aae0 r s o0 n aa0 sh
 Haaptpersoun	h aa1 p t p aae0 r s o0 w n
 Haaptpersounen	h aa1 p t p aae0 r s o0 w n ax0 n
@@ -25830,8 +25717,8 @@ Haaptstrooss	h aa0 p t sh t r oo1 s
 Haaptstroossen	h aa0 p t sh t r oo1 s ax0 n
 Haaptstroosse	h aa0 p t sh t r oo1 s ax0
 Haaptsujet	h aa1 p ts y0 zh aae0
-Haaptsujeten	h aa1 p ts u0 zh aae0 ax0 n
-Haaptsujete	h aa1 p ts u0 zh aae0 ax0
+Haaptsujeten	h aa1 p ts y0 zh aae0 ax0 n
+Haaptsujete	h aa1 p ts y0 zh aae0 ax0
 Haapttheema	h aa1 p t ee0 m aa0
 Haapttheemaen	h aa1 p t ee0 m aa0 ax0 n
 Haapttheemae	h aa1 p t ee0 m aa0 ax0
@@ -25974,7 +25861,6 @@ Häipchen	h aei1 p ch ax0 n
 Häipche	h aei1 p ch ax0
 Haischen	h ai1 s j ax0 n
 Haische	h ai1 s j ax0
-Haischen	h ai1 s j
 Haisercher	h ai1 z ch er0
 haislech	h ai1 s l ax0 ch
 haiteg	h ai1 t ax0 ch
@@ -26050,7 +25936,7 @@ Hals	h a1 l s
 Halsband	h a1 l s b a0 n t
 Halsbänner	h a1 l s b ae0 n er0
 Hälschen	h ae1 l s j ax0 n
-Hälsche	h ae1 l s
+Hälsche	h ae1 l s j ax0
 Hälsercher	h ae1 l z ch er0
 Halsgenéck	h a0 l s g ax0 n e1 k
 Halsgenécker	h a0 l s g ax0 n e1 k er0
@@ -26099,21 +25985,21 @@ Hammbier	h a1 m b ier0
 Hammbiere	h a1 m b ie0 r ax0
 Hammbieren	h a1 m b ie0 r ax0 n
 Hammbierscrème	h a1 m b ier0 s k r aae0 m
-Hammbierscrèmen	h a1 m b ier0 s k r aae0 m n
+Hammbierscrèmen	h a1 m b ier0 s k r aae0 m ax0 n
 Hammbierscrèmë	h a1 m b ier0 s k r aae0 m
 Hammbiersgebeess	h a1 m b ier0 s g ax0 b ee0 s
 Hammbiersgebeesser	h a1 m b ier0 s g ax0 b ee0 s er0
 Hammbiersjelli	h a0 m b ier0 s zh ae1 l ii0
-Hammbiersjellien	h a0 m b ier0 s zh ae1 l ie0 n
-Hammbiersjellie	h a0 m b ier0 s zh ae1 l ie0
+Hammbiersjellien	h a0 m b ier0 s zh ae1 l ii0 ax0 n
+Hammbiersjellie	h a0 m b ier0 s zh ae1 l ii0 ax0
 Hammel	h a1 m ax0 l
 Hämmel	h ae1 m ax0 l
 Hämmelfleesch	h ae1 m ax0 l f l ee0 sh
 Hammhaff	h a1 m h a0 f
 Hämophilie	h ee0 m oo0 f i0 l ii1
 Hämorrhoid	h aae0 m oo0 r h o0 ii1 t
-Hämorrhoide	h aae1 m oo0 r h o0 d ax0
-Hämorrhoiden	h aae1 m oo0 r h o0 d ax0 n
+Hämorrhoide	h aae1 m oo0 r h o0 ii1 d ax0
+Hämorrhoiden	h aae1 m oo0 r h o0 ii1 d ax0 n
 Hampelmann	h a1 m p ax0 l m a0 n
 Hampelmänner	h a1 m p ax0 l m ae0 n er0
 Hamster	h a1 m s t er0
@@ -26152,7 +26038,7 @@ handele	h a1 n d ax0 l ax0
 gehandelt	g ax0 h a1 n d ax0 l t
 Handelsechange	h a1 n d ax0 l s e0 sh an0 sh
 Handelsechangë	h a1 n d ax0 l s e0 sh an0 sh
-Handelsechangen	h a1 n d ax0 l s e0 sh an0 sh n
+Handelsechangen	h a1 n d ax0 l s e0 sh an0 zh ax0 n
 Handelsermächtegung	h a1 n d ax0 l z er0 m ae0 ch t ax0 zz u0 ng
 Handelsermächtegungen	h a1 n d ax0 l z er0 m ae0 ch t ax0 zz u0 ng ax0 n
 Handelsermächtegunge	h a1 n d ax0 l z er0 m ae0 ch t ax0 zz u0 ng ax0
@@ -26231,8 +26117,8 @@ Handysnummeren	h ae1 n d ii0 s n u0 m ax0 r ax0 n
 Handysnummere	h ae1 n d ii0 s n u0 m ax0 r ax0
 Hanenhaff	h aa1 n ax0 n h a0 f
 Hanfkär	h a1 n f k aer0
-Hanfkäre	h a1 n f k aer0 ax0
-Hanfkären	h a1 n f k aer0 ax0 n
+Hanfkäre	h a1 n f k aer0 r ax0
+Hanfkären	h a1 n f k aer0 r ax0 n
 Hang	h a1 ng
 Hangar	h an1 g aa0 r
 Hangaren	h an1 g aa0 r ax0 n
@@ -26317,8 +26203,6 @@ hannert	h a1 n er0 t
 hannertenaner	h a0 n er0 d ax0 n aa1 n er0
 hannerteneen	h a0 n er0 d ax0 n ee1 n
 hannertenee	h a0 n er0 d ax0 n ee1
-hannerteneen	h a1 n er0 d ax0 n ee0 n
-hannertenee	h a1 n er0 d ax0 n ee0
 hannerum	h a1 n ax0 r u0 m
 hannerun	h a0 n ax0 r u1 n
 hanneru	h a0 n ax0 r u1
@@ -26367,8 +26251,8 @@ hanneschtstelle	h a1 n ax0 sh t sh t ae0 l ax0
 hannevir	h a0 n ax0 f ier1
 hannewidder	h a0 n ax0 v i1 d er0
 Hänni	h ae1 n ii0
-Hännien	h ae1 n ie0 n
-Hännie	h ae1 n ie0
+Hännien	h ae1 n ii0 ax0 n
+Hännie	h ae1 n ii0 ax0
 hänselen	h ae1 n z ax0 l ax0 n
 hänsele	h ae1 n z ax0 l ax0
 gehänselt	g ax0 h ae1 n z ax0 l t
@@ -26396,8 +26280,8 @@ Har	h aa1 r
 Hare	h aa1 r ax0
 Haren	h aa1 r ax0 n
 Här	h aer1
-Häre	h aer1 ax0
-Hären	h aer1 ax0 n
+Häre	h aer1 r ax0
+Hären	h aer1 r ax0 n
 Härchen	h aer1 ch ax0 n
 Härche	h aer1 ch ax0
 Harddisk	h aa1 r t d i0 s k
@@ -26424,7 +26308,7 @@ Harespelen	h aa0 r ae1 s p ax0 l ax0 n
 Harespele	h aa0 r ae1 s p ax0 l ax0
 Harespelsfrësser	h aa0 r ae1 s p ax0 l s f r ax0 s er0
 Härevestiaire	h aae1 r ax0 v ae0 s t j aae0 r
-Härevestiairen	h aae1 r ax0 v ae0 s t j aae0 r n
+Härevestiairen	h aae1 r ax0 v ae0 s t j aae0 r ax0 n
 Härevestiairë	h aae1 r ax0 v ae0 s t j aae0 r
 Härevestiär	h aae1 r ax0 v ae0 s t j aae0 r
 Härevestiären	h aae1 r ax0 v ae0 s t j aae0 r ax0 n
@@ -26512,8 +26396,8 @@ haul	h aeu1 l
 hauls	h aeu1 l s
 hault	h aeu1 l t
 Hauli	h aeu1 l ii0
-Haulien	h aeu1 l ie0 n
-Haulie	h aeu1 l ie0
+Haulien	h aeu1 l ii0 ax0 n
+Haulie	h aeu1 l ii0 ax0
 Haupeschhaff	h aeu1 p ax0 sh h a0 f
 Haus	h aeu1 s
 Haiser	h ai1 z er0
@@ -26596,7 +26480,7 @@ Hausschmuewel	h aeu1 s sh m ue0 v ax0 l
 Hausschmuewelen	h aeu1 s sh m ue0 v ax0 l ax0 n
 Hausschmuewele	h aeu1 s sh m ue0 v ax0 l ax0
 Hausse	h o1 s
-Haussen	h o1 s n
+Haussen	h o1 s ax0 n
 Haussë	h o1 s
 Hausspatz	h aeu1 s sh p a0 ts
 Hausspëtzmaus	h aeu1 s sh p ax0 ts m aeu0 s
@@ -26651,7 +26535,7 @@ Hauwendaucher	h au1 v ax0 n d aeu0 xh er0
 havaréiert	h a0 v a0 r ei1 er0 t
 havaréierte	h a0 v a0 r ei1 er0 t ax0
 Havarie	h a0 v a0 r ii1
-Havarien	h a0 v a0 r ii1 n
+Havarien	h a0 v a0 r ii1 ax0 n
 Havarië	h a0 v a0 r ii1 ax1
 Headset	h ae1 ts ae0 t
 hechelen	h ae1 ch ax0 l ax0 n
@@ -26763,7 +26647,7 @@ heemféieren	h ee1 m f ei0 ax0 r ax0 n
 heemféiere	h ee1 m f ei0 ax0 r ax0
 heemfueren	h ee1 m f uer0 r ax0 n
 heemfuere	h ee1 m f uer0 r ax0
-heemgefuer	h ee1 m zz ax0 f uer0
+heemgefuer	h ee1 m g ax0 f uer0
 heemgoen	h ee1 m g oo0 ax0 n
 heemgoe	h ee1 m g oo0 ax0
 heemgaang	h ee1 m g aa0 ng
@@ -26780,7 +26664,7 @@ Heemlechkeete	h ee1 m l ax0 ch k ee0 t ax0
 Heemlechkeeten	h ee1 m l ax0 ch k ee0 t ax0 n
 heemliwweren	h ee1 m l i0 v ax0 r ax0 n
 heemliwwere	h ee1 m l i0 v ax0 r ax0
-heemgeliwwert	h ee1 m zz ax0 l i0 v er0 t
+heemgeliwwert	h ee1 m g ax0 l i0 v er0 t
 heemmaachen	h ee1 m aa0 xh ax0 n
 heemmaache	h ee1 m aa0 xh ax0
 Heemount	h ee1 m o0 w n t
@@ -26790,7 +26674,7 @@ Heemreesen	h ee1 m r ee0 z ax0 n
 Heemreese	h ee1 m r ee0 z ax0
 heemschécken	h ee1 m sh e0 k ax0 n
 heemschécke	h ee1 m sh e0 k ax0
-heemgeschéckt	h ee1 m zz ax0 sh e0 k t
+heemgeschéckt	h ee1 m g ax0 sh e0 k t
 Heemspill	h ee1 m sh p i0 l
 Heemspiller	h ee1 m sh p i0 l er0
 Heemwee	h ee1 m v ee0
@@ -26871,8 +26755,8 @@ héichgëfteg	h ei0 ch g ax1 f t ax0 ch
 héichgëftege	h ei0 ch g ax1 f t ax0 zz ax0
 héichhalen	h ei1 ch h aa0 l ax0 n
 héichhale	h ei1 ch h aa0 l ax0
-héichgehal	h ei1 ch zz ax0 h a0 l
-héichgehalen	h ei1 ch zz ax0 h aa0 l ax0 n
+héichgehal	h ei1 ch g ax0 h a0 l
+héichgehalen	h ei1 ch g ax0 h aa0 l ax0 n
 Héichhaus	h ei1 ch h aeu0 s
 Héichhaiser	h ei1 ch h ai0 z er0
 héichleeën	h ei1 ch l ee0 ax0 n
@@ -27082,8 +26966,8 @@ Hellegeschäin	h ae1 l ax0 zz ax0 sh aei0 n
 Hellegeschäi	h ae1 l ax0 zz ax0 sh aei0
 Hellegeschäiner	h ae1 l ax0 zz ax0 sh aei0 n er0
 Hellegestatu	h ae1 l ax0 zz ax0 sh t aa0 t uu0
-Hellegestatuen	h ae1 l ax0 zz ax0 sh t aa0 t ue0 n
-Hellegestatue	h ae1 l ax0 zz ax0 sh t aa0 t ue0
+Hellegestatuen	h ae1 l ax0 zz ax0 sh t aa0 t uu0 ax0 n
+Hellegestatue	h ae1 l ax0 zz ax0 sh t aa0 t uu0 ax0
 Hellegowend	h ae0 l ax0 zz oo1 v ax0 n t
 Hellegowenter	h ae0 l ax0 zz oo1 v ax0 n t er0
 hellegspriechen	h ae1 l ax0 ch sh p r ie0 ch ax0 n
@@ -27167,8 +27051,8 @@ Hënneschte	h ax1 n ax0 sh t ax0
 Hënsdref	h ax1 n s d r ax0 f
 hënt	h ax1 n t
 Hepatite	h e0 p a0 t i1 t
-Hepatitten	h e0 p a0 t i1 t n
-Hepatitte	h e0 p a0 t i1 t
+Hepatitten	h e0 p a0 t i1 t ax0 n
+Hepatitte	h e0 p a0 t i1 t ax0
 Hepatitt	h e0 p a0 t i1 t
 Hëpperdang	h ax1 p er0 d a0 ng
 Herberg	h aae1 r b aae0 r ch
@@ -27185,7 +27069,6 @@ Hermeswiss	h aae1 r m ax0 s v i0 s
 hermetesch	h aae0 r m ee1 t ax0 sh
 herno	h aer0 n oo1
 Heroin	h e0 r o0 ii1 n
-Heroin	h e0 r o0 ii1
 Herpes	h aae1 r p ax0 s
 Herrgott	h aae1 r g o0 t
 Herrgottsfréi	h aae0 r g o0 ts f r ei1
@@ -27200,9 +27083,9 @@ herrschaftlechen	h aae1 r sh a0 f t l ax0 ch ax0 n
 herrschen	h aae1 r sh ax0 n
 herrsche	h aae1 r sh ax0
 geherrscht	g ax0 h aae1 r sh t
-herrsch	h ae1 r r sh
-herrschs	h ae1 r r sh s
-herrscht	h ae1 r r sh t
+herrsch	h ae1 r sh
+herrschs	h ae1 r sh s
+herrscht	h ae1 r sh t
 Herrscher	h aae1 r sh er0
 Herrscherhaus	h aae1 r sh er0 h aeu0 s
 Herrscherhaiser	h aae1 r sh er0 h ai0 z er0
@@ -27309,14 +27192,14 @@ Hielenner	h ie1 l ae0 n er0
 Hielennergebeess	h ie1 l ae0 n er0 g ax0 b ee0 s
 Hielennergebeesser	h ie1 l ae0 n er0 g ax0 b ee0 s er0
 Hielennerjelli	h ie0 l ae0 n er0 zh ae1 l ii0
-Hielennerjellien	h ie0 l ae0 n er0 zh ae1 l ie0 n
-Hielennerjellie	h ie0 l ae0 n er0 zh ae1 l ie0
+Hielennerjellien	h ie0 l ae0 n er0 zh ae1 l ii0 ax0 n
+Hielennerjellie	h ie0 l ae0 n er0 zh ae1 l ii0 ax0
 Hielenter	h ie1 l ax0 n t er0
 Hielentergebeess	h ie1 l ae0 n t er0 g ax0 b ee0 s
 Hielentergebeesser	h ie1 l ae0 n t er0 g ax0 b ee0 s er0
 Hielenterjelli	h ie0 l ae0 n t er0 zh ae1 l ii0
-Hielenterjellien	h ie0 l ae0 n t er0 zh ae1 l ie0 n
-Hielenterjellie	h ie0 l ae0 n t er0 zh ae1 l ie0
+Hielenterjellien	h ie0 l ae0 n t er0 zh ae1 l ii0 ax0 n
+Hielenterjellie	h ie0 l ae0 n t er0 zh ae1 l ii0 ax0
 Hiem	h ie1 m
 Hiemer	h ie1 m er0
 Hiemchen	h ie1 m ch ax0 n
@@ -27328,13 +27211,13 @@ Hier	h ier1
 Hiere	h ie1 r ax0
 Hieren	h ie1 r ax0 n
 Hierarchie	h ier0 r a0 r ch ii1
-Hierarchien	h ier0 r a0 r ch ii1 n
+Hierarchien	h ier0 r a0 r ch ii1 ax0 n
 Hierarchië	h ier0 r a0 r ch ii1 ax1
 Hierber	h ier1 b er0
 Hiereschlag	h ier0 r ax0 sh l aa1 xh
 hierfalen	h ier1 f aa0 l ax0 n
 hierfale	h ier1 f aa0 l ax0
-hiergefall	h ier1 zz ax0 f a0 l
+hiergefall	h ier1 g ax0 f a0 l
 hierginn	h ier1 g i0 n
 hiergi	h ier1 g i0
 hiergoen	h ier1 g oo0 ax0 n
@@ -27342,9 +27225,8 @@ hiergoe	h ier1 g oo0 ax0
 hiergaang	h ier1 g aa0 ng
 Hierheck	h ier1 h ae0 k
 hierhuelen	h ie1 er0 h ue0 l ax0 n
-hierhuele	h ie1 er0 h ue0
+hierhuele	h ie1 er0 h ue0 l ax0
 hiergeholl	h ie1 ax0 h o0 l
-hierhuelen	h ie1 er0 h ue0 l
 hierhunn	h ier1 h u0 n
 hierhu	h ier1 h u0
 hiergehat	h ier1 zz ax0 h a0 t
@@ -27392,7 +27274,7 @@ Hiertinnen	h ier1 t i0 n ax0 n
 Hiertinne	h ier1 t i0 n ax0
 Hierzenhaff	h ier0 ts ax0 n h a1 f
 Hieschen	h ie1 s j ax0 n
-Hiesche	h ie1 s
+Hiesche	h ie1 s j ax0
 Hiesercher	h ie1 z ch er0
 Hieselmaus	h ie1 z ax0 l m aeu0 s
 Hieselmais	h ie1 z ax0 l m ai0 s
@@ -27442,7 +27324,7 @@ hi	h i1
 hikritt	h i1 k r i0 t
 hikucken	h i1 k u0 k ax0 n
 hikucke	h i1 k u0 k ax0
-higekuckt	h i1 zz ax0 k u0 k t
+higekuckt	h i1 g ax0 k u0 k t
 him	h i1 m
 Himmel	h i1 m ax0 l
 himmelblo	h i0 m ax0 l b l oo1
@@ -27476,7 +27358,7 @@ Hindernisser	h i1 n d er0 n i0 s er0
 hindoen	h i1 n d oo0 ax0 n
 hindoe	h i1 n d oo0 ax0
 Hindu	h i1 n d uu0
-Hindue	h i1 n d ue0
+Hindue	h i1 n d uu0 ax0
 Hinduismus	h i0 n d u0 i1 s m u0 s
 hinduistesch	h i0 n d u0 i1 s t ax0 sh
 hinduistesche	h i0 n d u0 i1 s t ax0 sh ax0
@@ -27494,7 +27376,7 @@ hinzéien	h i1 n ts ei0 ax0 n
 hinzéie	h i1 n ts ei0 ax0
 hipassen	h i1 p a0 s ax0 n
 hipasse	h i1 p a0 s ax0
-higepasst	h i1 zz ax0 p a0 s t
+higepasst	h i1 g ax0 p a0 s t
 hiplënneren	h i1 p l ax0 n ax0 r ax0 n
 hiplënnere	h i1 p l ax0 n ax0 r ax0
 hippen	h i1 p ax0 n
@@ -27505,7 +27387,7 @@ hipps	h i1 p s
 hippt	h i1 p t
 Hippercher	h i1 p er0 ch er0
 Hippie	h i1 p ii0
-Hippien	h i1 p ii0 n
+Hippien	h i1 p ii0 ax0 n
 Hippië	h i1 p ii0 ax1
 hir	h ier1
 hirem	h ii1 r ax0 m
@@ -27535,7 +27417,7 @@ Hirschkéi	h i1 r sh k ei0
 Hirtzhaff	h i1 r ts h a0 f
 hischaffen	h i1 sh a0 f ax0 n
 hischaffe	h i1 sh a0 f ax0
-higeschafft	h i1 zz ax0 sh a0 f t
+higeschafft	h i1 g ax0 sh a0 f t
 Hisiicht	h i1 z ii0 ch t
 Hisiichten	h i1 z ii0 ch t ax0 n
 Hisiichte	h i1 z ii0 ch t ax0
@@ -27546,7 +27428,7 @@ Historikerin	h i0 s t oo1 r i0 k ax0 r i0 n
 Historikerinnen	h i0 s t oo1 r i0 k ax0 r i0 n ax0 n
 Historikerinne	h i0 s t oo1 r i0 k ax0 r i0 n ax0
 Historique	h i0 s t o0 r i1 k
-Historiquen	h i0 s t o0 r i1 k n
+Historiquen	h i0 s t o0 r i1 k ax0 n
 Historiquë	h i0 s t o0 r i1 k ax1
 Hit	h i1 t
 Hitten	h i1 t ax0 n
@@ -27708,13 +27590,12 @@ Homeopathin	h o0 m e0 o0 p aa1 t i0 n
 Homeopathinnen	h o0 m e0 o0 p aa1 t i0 n ax0 n
 Homeopathinne	h o0 m e0 o0 p aa1 t i0 n ax0
 Homepage	h o1 w m p ei0 t sh
-Homepage	h o1 w m p ei0 t
-Homepagen	h o1 w m p ei0 t n
+Homepagen	h o1 w m p ei0 d zh ax0 n
 Homepagë	h o1 w m p a0 t
 Homeschooling	h o1 w m s k uu0 l i0 ng
 Hometeaching	h o1 w m t ii0 t sh i0 ng
 Hommage	o0 m aa1 sh
-Hommagen	o0 m aa1 sh n
+Hommagen	o0 m aa1 zh ax0 n
 Hommagë	o0 m aa1 sh
 homogeen	h o0 m o0 zh ee1 n
 homogen	h o0 m o0 zh ee1 n
@@ -27733,7 +27614,6 @@ homologéiers	h o0 m o0 l o0 g ei1 er0 s
 homologéiert	h o0 m o0 l o0 g ei1 er0 t
 Homosexualitéit	h o0 m o0 s ae0 k s w a0 l i0 t ei1 t
 homosexuell	h o0 m o0 s ae0 k s u0 ae1 l
-homosexuell	h o0 m o0 s ae0 k s u0 ae1
 Hon	h oo1 n
 Hond	h o1 n t
 Hënn	h ax1 n
@@ -27741,15 +27621,14 @@ Hondel	h o1 n d ax0 l
 Hondsdreck	h o1 n ts d r ae0 k
 hondsen	h o1 n ts ax0 n
 hondse	h o1 n ts ax0
-gehondst	g ax0 h o1 n ts s
-honds	h o1 n ts s
+gehondst	g ax0 h o1 n ts t
+honds	h o1 n ts
 hondst	h o1 n ts s
 hondsfriem	h o0 n ts f r ie1 m
 hondsgemeng	h o0 n ts g ax0 m ae1 ng
 hondsgewéinlech	h o0 n ts g ax0 v ei1 n l ax0 ch
 Hondshaischen	h o1 n ts h ai0 s j ax0 n
-Hondshaische	h o1 n ts h ai0 s
-Hondshaischen	h o1 n ts h ai0 s j
+Hondshaische	h o1 n ts h ai0 s j ax0
 Hondshaisercher	h o1 n ts h ai0 z ch er0
 hondsmiserabel	h o0 n ts m i0 z ax0 r aa1 b ax0 l
 Hondsrass	h o1 n ts r a0 s
@@ -27797,7 +27676,7 @@ Honnertstelsekonnen	h o0 n er0 ts t ax0 l z ax0 k o1 n ax0 n
 Honnertstelsekonne	h o0 n er0 ts t ax0 l z ax0 k o1 n ax0
 Honoraire	o0 n o0 r aae1 r
 Honorairë	o0 n o0 r aae1 r
-Honorairen	o0 n o0 r aae1 r n
+Honorairen	o0 n o0 r aae1 r ax0 n
 honoréieren	o0 n oo0 r ei1 ax0 r ax0 n
 honoréiere	o0 n oo0 r ei1 ax0 r ax0
 honoréier	o0 n oo0 r ei1 er0
@@ -27823,7 +27702,7 @@ Hopsert	h o1 p s er0 t
 Hopserten	h o1 p s er0 t ax0 n
 Hopserte	h o1 p s er0 t ax0
 Horaire	o0 r aae1 r
-Horairen	o0 r aae1 r n
+Horairen	o0 r aae1 r ax0 n
 Horairë	o0 r aae1 r
 Hörapparat	h yy1 r a0 p a0 r aa0 t
 Hörapparaten	h yy1 r a0 p a0 r aa0 t ax0 n
@@ -27894,7 +27773,7 @@ Hotelszëmmere	oo1 t ae0 l s ts ax0 m ax0 r ax0
 Hotelzëmmer	oo1 t ae0 l ts ax0 m er0
 Hotelzëmmere	oo1 t ae0 l ts ax0 m ax0 r ax0
 Hotline	h o1 t l ai0 n
-Hotlinen	h o1 t l ai0 n n
+Hotlinen	h o1 t l ai0 n ax0 n
 Hotlinë	h o1 t l i0 n
 Hotspot	h o1 ts p o0 t
 Hotspotte	h o1 ts p o0 t ax0
@@ -27944,7 +27823,7 @@ Housen	h o1 w z ax0 n
 House	h o1 w z ax0
 Housse	h u1 s
 Houssë	h u1 s
-Houssen	h u1 s n
+Houssen	h u1 s ax0 n
 Houwald	h o1 w v a0 l t
 Huckecht	h u1 k ax0 ch t
 Huckechten	h u1 k ax0 ch t ax0 n
@@ -27991,8 +27870,8 @@ Huese	h ue1 z ax0
 Huesen	h ue1 z ax0 n
 Hueschtert	h ue1 sh t er0 t
 Huesenziwwi	h ue0 z ax0 n ts i1 v ii0
-Huesenziwwien	h ue0 z ax0 n ts i1 v ie0 n
-Huesenziwwie	h ue0 z ax0 n ts i1 v ie0
+Huesenziwwien	h ue0 z ax0 n ts i1 v ii0 ax0 n
+Huesenziwwie	h ue0 z ax0 n ts i1 v ii0 ax0
 Huewel	h ue1 v ax0 l
 Huewer	h ue1 v er0
 Huff	h u1 f
@@ -28092,7 +27971,7 @@ Hydraulik	h i0 d r au1 l i0 k
 hygieenesch	h i0 zh j ee1 n ax0 sh
 Hygiène	h i1 zh j aae0 n
 Hygiènesmesure	h i1 zh j aae0 n s m ax0 z yy0 r
-Hygiènesmesuren	h i1 zh j aae0 n s m ax0 z yy0 r n
+Hygiènesmesuren	h i1 zh j aae0 n s m ax0 z yy0 r ax0 n
 Hygiènesmesurë	h i1 zh j aae0 n s m ax0 z u0 r
 Hygiènesmoossnam	h i1 zh j aae0 n s m oo0 s n aa0 m
 Hygiènesmoossname	h i1 zh j aae0 n s m oo0 s n aa0 m ax0
@@ -28147,8 +28026,8 @@ idderze	i1 d er0 ts ax0
 idderz	i1 d er0 ts
 idderzt	i1 d er0 ts t
 Iddi	i1 d ii0
-Iddien	i1 d ie0 n
-Iddie	i1 d ie0
+Iddien	i1 d ii0 ax0 n
+Iddie	i1 d ii0 ax0
 Ideal	i0 d e0 aa1 l
 Idealer	i0 d e0 aa1 l er0
 ideal	i0 d e0 aa1 l
@@ -28367,8 +28246,8 @@ Igel	ii1 zz ax0 l
 Igelen	ii1 zz ax0 l ax0 n
 Igele	ii1 zz ax0 l ax0
 Iglu	ii1 g l uu0
-Igluen	ii1 g l ue0 n
-Iglue	ii1 g l ue0
+Igluen	ii1 g l uu0 ax0 n
+Iglue	ii1 g l uu0 ax0
 Ignorant	i0 nh o0 r a1 n t
 Ignoranz	i0 nh o0 r a1 n ts
 ignoréieren	i0 nh o0 r ei1 ax0 r ax0 n
@@ -28445,7 +28324,7 @@ Immobiliemaart	i0 m o0 b ii1 l j ax0 m aa0 r t
 Immobilienhändler	i0 m o0 b ii1 l j ax0 n h ae0 n d l er0
 Immobilienhändlerin	i0 m o0 b ii1 l j ax0 n h ae0 n d l ax0 r i0 n
 Immobilière	i0 m o0 b i0 l j aae1 r
-Immobilièren	i0 m o0 b i0 l j aae1 r n
+Immobilièren	i0 m o0 b i0 l j aae1 r ax0 n
 Immobilièrë	i0 m o0 b i0 l j aae1 r
 immobiliséieren	i0 m o0 b i0 l i0 z ei1 ax0 r ax0 n
 immobiliséiere	i0 m o0 b i0 l i0 z ei1 ax0 r ax0
@@ -28538,13 +28417,13 @@ impotent	i0 m p o0 t ae1 n t
 Impotenz	i1 m p o0 t ae0 n ts
 imprägnéieren	i0 m p r aae0 nh ei1 ax0 r ax0 n
 imprägnéiere	i0 m p r aae0 nh ei1 ax0 r ax0
-imprägnéier	i0 m p r aae0 nh ei1 ax0
-imprägnéiers	i0 m p r aae0 nh ei1 ax0 s
-imprägnéiert	i0 m p r aae0 nh ei1 ax0 t
+imprägnéier	i0 m p r aae0 nh ei1 er0
+imprägnéiers	i0 m p r aae0 nh ei1 er0 s
+imprägnéiert	i0 m p r aae0 nh ei1 er0 t
 impregnéieren	i0 m p r e0 nh ei1 ax0 r ax0 n
 impregnéiere	i0 m p r e0 nh ei1 ax0 r ax0
-impregnéier	i0 m p r e0 nh ei1 ax0
-impregnéiers	i0 m p r e0 nh ei1 ax0 s
+impregnéier	i0 m p r e0 nh ei1 er0
+impregnéiers	i0 m p r e0 nh ei1 er0 s
 impregnéiert	i0 m p r ae0 nh ei1 er0 t
 impregnéiertem	i0 m p r e0 nh ei1 ax0 t ax0 m
 impressionant	i0 m p r ae0 s j o0 n a1 n t
@@ -28566,8 +28445,7 @@ impressionnanten	i0 m p r ae0 s j o0 n a1 n t ax0 n
 Impressioun	i0 m p r ae0 s j o1 w n
 Impressiounen	i0 m p r ae0 s j o1 w n ax0 n
 Imprimante	in0 m p r i0 m an1 n t
-Imprimante	in0 m p r i0 m an1 n
-Imprimanten	in0 m p r i0 m an1 n n
+Imprimanten	in0 m p r i0 m an1 n t ax0 n
 Imprimantë	in0 m p r i0 m an1 n
 Improvisatioun	i0 m p r o0 v i0 z a0 s j o1 w n
 Improvisatiounen	i0 m p r o0 v i0 z a0 s j o1 w n ax0 n
@@ -28649,11 +28527,9 @@ individualiséier	i0 n d i0 v i0 d w a0 l i0 z ei1 er0
 individualiséiers	i0 n d i0 v i0 d w a0 l i0 z ei1 er0 s
 individualiséiert	i0 n d i0 v i0 d w a0 l i0 z ei1 er0 t
 individuell	i0 n d i0 v i0 d u0 ae1 l
-individuell	i0 n d i0 v i0 d u0 ae1
 Individuum	i0 n d i0 v ii1 d u0 u0 m
 Individuen	i0 n d i0 v ii1 d ue0 n
 Individue	i0 n d i0 v ii1 d ue0
-Individuum	i0 n d i0 v ii1 d u0 u0
 Indiz	i0 n d ii1 ts
 Indizie	i0 n d ii1 ts ie0
 Indizien	i0 n d ii1 ts ie0 n
@@ -28679,11 +28555,10 @@ Industriebroochen	i0 n d u0 s t r ii1 b r oo0 xh ax0 n
 Industriegebitt	i0 n d u0 s t r ii1 g ax0 b i0 t
 Industriegebidder	i0 n d u0 s t r ii1 g ax0 b i0 d er0
 industriell	i0 n d u0 s t r i0 ae1 l
-industriell	i0 n d u0 s t r i0 ae1
 Industriell	i0 n d u0 s t r i0 ae1 l
-Industrieller	i0 n d u0 s t r i0 ae1 er0
+Industrieller	i0 n d u0 s t r i0 ae1 l er0
 Industriellen	i0 n d u0 s t r i0 ae1 l ax0 n
-Industrielle	i0 n d u0 s t r i0 ae1
+Industrielle	i0 n d u0 s t r i0 ae1 l ax0
 Industriestad	i0 n d u0 s t r ii1 sh t aa0 t
 Industriestied	i0 n d u0 s t r ii1 sh t ie0 t
 Industrieterrain	i0 n d u0 s t r ii1 t aae0 r in0
@@ -28729,7 +28604,7 @@ Infinitivgruppe	i1 n f i0 n i0 t ii0 f g r u0 p ax0
 Infinitivsaz	i1 n f i0 n i0 t ii0 f z aa0 ts
 Infinitivsätz	i1 n f i0 n i0 t ii0 f z ae0 ts
 Infirmerie	in0 f i0 r m ax0 r ii1
-Infirmerien	in0 f i0 r m ax0 r ii1 n
+Infirmerien	in0 f i0 r m ax0 r ii1 ax0 n
 Infirmerië	in0 f i0 r m ax0 r ii1 ax1
 Infirmier	in0 f i1 r m j ee0
 Infirmière	in0 f i1 r m j aae0 r
@@ -28745,9 +28620,8 @@ Inflatioun	i0 n f l a0 s j o1 w n
 Inflatiounen	i0 n f l a0 s j o1 w n ax0 n
 Inflatioune	i0 n f l a0 s j o1 w n ax0
 Influenz	i0 n f l u0 ae1 n ts
-Influenz	i0 n f l u0 ae1 n
-Influenzen	i0 n f l u0 ae1 n ax0 n
-Influenze	i0 n f l u0 ae1 n ax0
+Influenzen	i0 n f l u0 ae1 n ts ax0 n
+Influenze	i0 n f l u0 ae1 n ts ax0
 Influenza	i0 n f l u0 ae1 n ts aa0
 influenzéieren	i0 n f l u0 ae0 n ts ei1 ax0 r ax0 n
 Info	i1 n f oo0
@@ -28772,7 +28646,7 @@ Informatiounsaustausch	i0 n f o0 r m a0 s j o1 w n s aeu0 s t aeu0 sh
 Informatiounsdag	i0 n f o0 r m a0 s j o1 w n s d aa0 xh
 Informatiounsdeeg	i0 n f o0 r m a0 s j o1 w n s d ee0 ch
 Informatiounsfiche	i0 n f o0 r m a0 s j o1 w n s f i0 sh
-Informatiounsfichen	i0 n f o0 r m a0 s j o1 w n s f i0 sh n
+Informatiounsfichen	i0 n f o0 r m a0 s j o1 w n s f i0 sh ax0 n
 Informatiounsfichë	i0 n f o0 r m a0 s j o1 w n s f i0 sh
 Informatiounsgesellschaft	i0 n f o0 r m a0 s j o1 w n s g ax0 z ae0 l sh a0 f t
 informatiséieren	i0 n f o0 r m a0 t i0 z ei1 ax0 r ax0 n
@@ -28797,7 +28671,7 @@ Infraroutstralen	i0 n f r aa0 r o1 w t sh t r aa0 l ax0 n
 Infraroutstrale	i0 n f r aa0 r o1 w t sh t r aa0 l ax0
 Infrastruktur	i1 n f r aa0 sh t r u0 k t uer0
 Infrastrukturen	i0 n f r aa0 sh t r u0 k t uu1 r ax0 n
-Infrastrukture	i1 n f r aa0 sh t r u0 k t uu0 ax0
+Infrastrukture	i1 n f r aa0 sh t r u0 k t uu0 r ax0
 Infusioun	i0 n f u0 z j o1 w n
 Infusiounen	i0 n f u0 z j o1 w n ax0 n
 Infusioune	i0 n f u0 z j o1 w n ax0
@@ -28869,7 +28743,7 @@ Inkontinenz	i1 n k o0 n t i0 n ae0 n ts
 Inkubatiounszäit	i0 n k u0 b a0 s j o1 w n s ts aei0 t
 Inkubatiounszäiten	i0 n k u0 b a0 s j o1 w n s ts aei0 t ax0 n
 Inkubatiounszäite	i0 n k u0 b a0 s j o1 w n s ts aei0 t ax0
-inne	i1 n e0
+inne	i1 n ax0
 innen	i1 n ax0 n
 Inneminister	i1 n e0 m i0 n i0 s t er0
 Inneministeren	i1 n e0 m i0 n i0 s t ax0 r ax0 n
@@ -28956,7 +28830,7 @@ Installatioun	i0 n s t a0 l a0 s j o1 w n
 Installatiounen	i0 n s t a0 l a0 s j o1 w n ax0 n
 Installatioune	i0 n s t a0 l a0 s j o1 w n ax0
 Installatrice	in0 s t a0 l a0 t r i1 s
-Installatricen	in0 s t a0 l a0 t r i1 s n
+Installatricen	in0 s t a0 l a0 t r i1 s ax0 n
 Installatricë	in0 s t a0 l a0 t r i1 s
 installéieren	i0 n s t a0 l ei1 ax0 r ax0 n
 installéiere	i0 n s t a0 l ei1 ax0 r ax0
@@ -29013,8 +28887,8 @@ Intebinnes	i1 n t e0 b i0 n ax0 s
 Intebinnessen	i1 n t e0 b i0 n ax0 s ax0 n
 Intebinnesse	i1 n t e0 b i0 n ax0 s ax0
 Intebinni	i1 n t e0 b i0 n ii0
-Intebinnien	i1 n t e0 b i0 n ie0 n
-Intebinnie	i1 n t e0 b i0 n ie0
+Intebinnien	i1 n t e0 b i0 n ii0 ax0 n
+Intebinnie	i1 n t e0 b i0 n ii0 ax0
 integer	i0 n t ee1 g er0
 integral	i0 n t e0 g r aa1 l
 integraalt	i0 n t e0 g r aa1 l t
@@ -29073,8 +28947,8 @@ Interessevertriedung	i0 n t ax0 r ae1 s ax0 f er0 t r ie0 d u0 ng
 Interessevertriedungen	i0 n t ax0 r ae1 s ax0 f er0 t r ie0 d u0 ng ax0 n
 Interessevertriedunge	i0 n t ax0 r ae1 s ax0 f er0 t r ie0 d u0 ng ax0
 Interessi	i0 n t ax0 r ae1 s ii0
-Interessien	i0 n t ax0 r ae1 s ie0 n
-Interessie	i0 n t ax0 r ae1 s ie0
+Interessien	i0 n t ax0 r ae1 s ii0 ax0 n
+Interessie	i0 n t ax0 r ae1 s ii0 ax0
 Interêt	in1 t e0 r ee0
 Interêten	in1 t e0 r ee0 ax0 n
 Interête	in1 t e0 r ee0 ax0
@@ -29083,7 +28957,7 @@ Interferenzen	i0 n t er0 f e0 r ae1 n ts ax0 n
 Interferenze	i0 n t er0 f e0 r ae1 n ts ax0
 Interieur	in1 t e0 r j ooe0 r
 Intermediaire	in0 t aae0 r m e0 d j aae1 r
-Intermediairen	in0 t aae0 r m e0 d j aae1 r n
+Intermediairen	in0 t aae0 r m e0 d j aae1 r ax0 n
 Intermediairë	in0 t aae0 r m e0 d j aae1 r
 intern	i0 n t aae1 r n
 Internat	i0 n t aae0 r n aa1 t
@@ -29102,11 +28976,11 @@ Internetsäit	i1 n t er0 n ae0 t z aei0 t
 Internetsäiten	i1 n t er0 n ae0 t z aei0 t ax0 n
 Internetsäite	i1 n t er0 n ae0 t z aei0 t ax0
 Internetsite	i1 n t er0 n ae0 ts i0 t
-Internetsitten	i1 n t er0 n ae0 ts i0 t n
-Internetsitte	i1 n t er0 n ae0 ts i0 t
+Internetsitten	i1 n t er0 n ae0 ts i0 t ax0 n
+Internetsitte	i1 n t er0 n ae0 ts i0 t ax0
 Internet-Site	i1 n t er0 n ae0 ts i0 t
-Internet-Sitten	i1 n t er0 n ae0 ts i0 t n
-Internet-Sitte	i1 n t er0 n ae0 ts i0 t
+Internet-Sitten	i1 n t er0 n ae0 ts i0 t ax0 n
+Internet-Sitte	i1 n t er0 n ae0 ts i0 t ax0
 Internist	i0 n t aae0 r n i1 s t
 Internisten	i0 n t aae0 r n i1 s t ax0 n
 Interniste	i0 n t aae0 r n i1 s t ax0
@@ -29180,8 +29054,8 @@ intresséier	i0 n t r ae0 s ei1 er0
 intresséiers	i0 n t r ae0 s ei1 er0 s
 intresséiert	i0 n t r ae0 s ei1 er0 t
 Intressi	i0 n t r ae1 s ii0
-Intressien	i0 n t r ae1 s ie0 n
-Intressie	i0 n t r ae1 s ie0
+Intressien	i0 n t r ae1 s ii0 ax0 n
+Intressie	i0 n t r ae1 s ii0 ax0
 Intrig	i0 n t r ii0 k
 Intrige	i1 n t r ii0 g ax0
 Intrigen	i1 n t r ii0 g ax0 n
@@ -29221,7 +29095,7 @@ Invasioun	i0 n v a0 z j o1 w n
 Invasiounen	i0 n v a0 z j o1 w n ax0 n
 Invasioune	i0 n v a0 z j o1 w n ax0
 Inventaire	in0 v an0 t aae1 r
-Inventairen	in0 v an0 t aae1 r n
+Inventairen	in0 v an0 t aae1 r ax0 n
 Inventairë	in0 v an0 t aae1 r
 Inventar	i0 n v ae0 n t aa1 r
 Inventarer	i0 n v ae0 n t aa1 r er0
@@ -29270,9 +29144,9 @@ invitéiers	in0 v i0 t ei1 er0 s
 invitéiert	in0 v i0 t ei1 er0 t
 invoquéieren	in0 v o0 k ei1 ax0 r ax0 n
 invoquéiere	in0 v o0 k ei1 ax0 r ax0
-invoquéier	in0 v o0 k ei1 ax0
-invoquéiers	in0 v o0 k ei1 ax0 s
-invoquéiert	in0 v o0 k ei1 ax0 t
+invoquéier	in0 v o0 k ei1 er0
+invoquéiers	in0 v o0 k ei1 er0 s
+invoquéiert	in0 v o0 k ei1 er0 t
 inzenéieren	i0 n ts e0 n ei1 ax0 r ax0 n
 inzenéiere	i0 n ts e0 n ei1 ax0 r ax0
 inzenéier	i0 n ts e0 n ei1 er0
@@ -29340,8 +29214,8 @@ isoléiers	i0 z o0 l ei1 er0 s
 isoléiert	i0 z o0 l ei1 er0 t
 israeelesch	i0 s r a0 ee1 l ax0 sh
 Israeeli	i0 s r a0 ee1 l ii0
-Israeelien	i0 s r a0 ee1 l ie0 n
-Israeelie	i0 s r a0 ee1 l ie0
+Israeelien	i0 s r a0 ee1 l ii0 ax0 n
+Israeelie	i0 s r a0 ee1 l ii0 ax0
 Israeelin	i0 s r a0 ee1 l i0 n
 Israeelinnen	i0 s r a0 ee1 l i0 n ax0 n
 Israeelinne	i0 s r a0 ee1 l i0 n ax0
@@ -29458,12 +29332,10 @@ iwwerdréis	i0 v er0 d r ei1 s
 iwwerdréit	i0 v er0 d r ei1 t
 iwwerdro	i0 v er0 d r oo1
 iwwerdrot	i0 v er0 d r oo1 t
-iwwerdroen	i1 v er0 d r oo0 ax0 n
 iwwerdroene	i1 v er0 d r oo0 ax0 n ax0
 Iwwerdroung	i0 v er0 d r oo1 u0 ng
-Iwwerdroung	i0 v er0 d r oo1 u0
-Iwwerdroungen	i0 v er0 d r oo1 u0 ax0 n
-Iwwerdrounge	i0 v er0 d r oo1 u0 ax0
+Iwwerdroungen	i0 v er0 d r oo1 u0 ng ax0 n
+Iwwerdrounge	i0 v er0 d r oo1 u0 ng ax0
 Iwwerdroungswee	i0 v er0 d r oo1 u0 ng s v ee0
 iwwerdubberen	i0 v er0 d u1 b ax0 r ax0 n
 iwwerdubbere	i0 v er0 d u1 b ax0 r ax0
@@ -29482,7 +29354,6 @@ iwwereneen	i0 v ax0 r ax0 n ee1 n
 iwwerenee	i0 v ax0 r ax0 n ee1
 iwwereneestëmmen	i0 v ax0 r ax1 n ee0 sh t ax0 m ax0 n
 iwwereneestëmme	i0 v ax0 r ax1 n ee0 sh t ax0 m ax0
-iwwereneen	i0 v ax0 r ax1 n ee0 n
 stëmmen	sh t ax0 m ax1 n
 Iwwerfaart	i1 v er0 f aa0 r t
 Iwwerfaarten	i1 v er0 f aa0 r t ax0 n
@@ -29567,9 +29438,6 @@ iwwerglécklech	i0 v er0 g l e1 k l ax0 ch
 iwwergoen	i1 v er0 g oo0 ax0 n
 iwwergoe	i1 v er0 g oo0 ax0
 iwwergaang	i1 v er0 g aa0 ng
-iwwergoen	i0 v er0 g oo1 ax0 n
-iwwergoe	i0 v er0 g oo1 ax0
-iwwergaang	i0 v er0 g aa1 ng
 iwwergees	i0 v er0 g ee1 s
 iwwergeet	i0 v er0 g ee1 t
 iwwergéi	i0 v er0 g ei1
@@ -29706,7 +29574,7 @@ iwwernuechts	i0 v er0 n ue1 ch t s
 iwwerpechen	i0 v er0 p ae1 ch ax0 n
 iwwerpeche	i0 v er0 p ae1 ch ax0
 iwwerpech	i0 v er0 p ae1 ch
-iwwerpechs	i0 v er0 p ae1 k s
+iwwerpechs	i0 v er0 p ae1 ch s
 iwwerpecht	i0 v er0 p ae1 ch t
 iwwerpréiwen	i0 v er0 p r ei1 v ax0 n
 iwwerpréiwe	i0 v er0 p r ei1 v ax0
@@ -29736,7 +29604,7 @@ Iwwerreaktioune	i1 v er0 r e0 a0 k s j o0 w n ax0
 iwwerreechen	i0 v ax0 r ee1 ch ax0 n
 iwwerreeche	i0 v ax0 r ee1 ch ax0
 iwwerreech	i0 v ax0 r ee1 ch
-iwwerreechs	i0 v ax0 r ee1 k s
+iwwerreechs	i0 v ax0 r ee1 ch s
 iwwerreecht	i0 v ax0 r ee1 ch t
 Iwwerreechung	i0 v ax0 r ee1 ch u0 ng
 Iwwerreechungen	i0 v ax0 r ee1 ch u0 ng ax0 n
@@ -29984,7 +29852,6 @@ iwwerzeegen	i0 v er0 ts ee1 zz ax0 n
 iwwerzeege	i0 v er0 ts ee1 zz ax0
 iwwerzeeg	i0 v er0 ts ee1 ch
 iwwerzeegs	i0 v er0 ts ee1 zz s
-iwwerzeegt	i0 v er0 ts ee1 zz t
 iwwerzeegend	i0 v er0 ts ee1 zz ax0 n t
 iwwerzeegt	i0 v er0 ts ee1 ch t
 iwwerzeegte	i0 v er0 ts ee1 ch t ax0
@@ -30030,8 +29897,8 @@ Jacketten	zh a1 k ae0 t ax0 n
 Jackette	zh a1 k ae0 t ax0
 Jackpot	d zh ae1 k p o0 t
 Jacuzzi	zh a0 k uu1 z ii0
-Jacuzzien	zh a0 k uu1 z ii0 n
-Jacuzzie	zh a0 k uu1 z ii0
+Jacuzzien	zh a0 k uu1 z ii0 ax0 n
+Jacuzzie	zh a0 k uu1 z ii0 ax0
 jadderen	zh a1 d ax0 r ax0 n
 jaddere	zh a1 d ax0 r ax0
 gejaddert	g ax0 zh a1 d er0 t
@@ -30048,13 +29915,13 @@ jäizeg	zz aei1 ts ax0 ch
 jäizen	zz aei1 ts ax0 n
 jäize	zz aei1 ts ax0
 gejaut	g ax0 zz au1 t
-jäiz	zz aei1 ts
+jäiz	j aei1 ts
 jäizt	zz aei1 ts t
 Jalonen	zh a1 l on0 ax0 n
 Jalone	zh a1 l on0 ax0
 jalous	zh a0 l o1 w s
 Jalousie	zh a0 l u0 z ii1
-Jalousien	zh a0 l u0 z ii1 n
+Jalousien	zh a0 l u0 z ii1 ax0 n
 Jalousië	zh a0 l u0 z ii1 ax1
 Jamaika	d zh a0 m ai1 k aa0
 Jamaikaner	d zh a0 m ai0 k aa1 n er0
@@ -30079,8 +29946,8 @@ japse	zz a1 p s ax0
 jären	j aae1 r ax0 n
 järe	j aae1 r ax0
 Jargon	zh a1 r g on0
-Jargonen	zh a1 r g oo0 ax0 n
-Jargone	zh a1 r g oo0 ax0
+Jargonen	zh a1 r g on0 ax0 n
+Jargone	zh a1 r g on0 ax0
 järlech	j aer1 l ax0 ch
 järleche	j aer1 l ax0 ch ax0
 Jarnéier	zh a0 r n ei1 er0
@@ -30090,7 +29957,7 @@ Jarret	zh a1 r aae0
 Jarrete	zh a1 r aae0 ax0
 Jarreten	zh a1 r aae0 ax0 n
 Jarretelle	zh a1 r t ae0 l
-Jarretellen	zh a1 r t ae0 l n
+Jarretellen	zh a1 r t ae0 l ax0 n
 Jarretellë	zh a1 r t ae0 l
 Jartell	zh a1 r t ae0 l
 Jartellen	zh a1 r t ae0 l ax0 n
@@ -30131,8 +29998,7 @@ Jeansjupe	d zh ii0 n s zh y1 p
 jee	j ee1
 Jeeër	j ee1 er0
 Jeeërhaischen	j ee1 er0 h ai0 s j ax0 n
-Jeeërhaische	j ee1 er0 h ai0 s
-Jeeërhaischen	j ee1 er0 h ai0 s j
+Jeeërhaische	j ee1 er0 h ai0 s j ax0
 Jeeërin	j ee1 ax0 r i0 n
 Jeeërinnen	j ee1 ax0 r i0 n ax0 n
 Jeeërinne	j ee1 ax0 r i0 n ax0
@@ -30176,15 +30042,14 @@ jéngert	zz e1 ng er0 t
 Jénkenhaff	j e1 ng k ax0 n h a0 f
 Jëses	j ax1 s ax0 s
 Jeton	zh ax1 t on0
-Jetone	zh ax1 t oo0 ax0
-Jetonen	zh ax1 t oo0 ax0 n
+Jetone	zh ax1 t on0 ax0
+Jetonen	zh ax1 t on0 ax0 n
 jett	j ae1 t
 jetten	d zh ae1 t ax0 n
-jette	d zh ae1
-gejett	g ax1 d zh
+jette	d zh ae1 t ax0
+gejett	g ax0 d zh ae1 t
 jett	d zh
-jetten	d zh ae1 t
-jetts	d zh s
+jetts	d zh ae1 t s
 jëtzeg	j ax1 ts ax0 ch
 jëtzegen	j ax1 ts ax0 zz ax0 n
 Jick	zz i1 k
@@ -30272,7 +30137,6 @@ joggen	d zh o1 g ax0 n
 Jogger	d zh o0 g er0
 Joggerin	d zh o1 g ax0 r i0 n
 Jogging	d zh o1 g i0 ng
-Joint	d zh oi1 n t
 Joint	zh w in1
 Joker	d zh o1 w k er0
 Jokesbierg	j oo1 k ax0 s b ier0 ch
@@ -30285,7 +30149,7 @@ Jonger	j o1 ng er0
 jongt	j o1 ng t
 Jongentoilette	j o1 ng ax0 n t w a0 l ae0 t
 Jongevestiaire	j o1 ng ax0 v ae0 s t j aae0 r
-Jongevestiairen	j o1 ng ax0 v ae0 s t j aae0 r n
+Jongevestiairen	j o1 ng ax0 v ae0 s t j aae0 r ax0 n
 Jongevestiairë	j o1 ng ax0 v ae0 s t j aae0 r
 Jongevestiär	j o1 ng ax0 v ae0 s t j aae0 r
 Jongevestiären	j o1 ng ax0 v ae0 s t j aae0 r ax0 n
@@ -30385,11 +30249,11 @@ Juegten	j ue1 ch t ax0 n
 Juegdgewier	j ue1 ch t g ax0 v ier0
 Juegdgewierer	j ue1 ch t g ax0 v ie0 r er0
 Juegdhaischen	j ue1 ch t h ai0 s j ax0 n
-Juegdhaische	j ue1 ch t h ai0 s
+Juegdhaische	j ue1 ch t h ai0 s j ax0
 Juegdhaisercher	j ue1 ch t h ai0 z ch er0
 Juegdhär	j ue1 ch t h aer0
-Juegdhären	j ue1 ch t h aer0 ax0 n
-Juegdhäre	j ue1 ch t h aer0 ax0
+Juegdhären	j ue1 ch t h aer0 r ax0 n
+Juegdhäre	j ue1 ch t h aer0 r ax0
 Juegdhärin	j ue1 ch t h aae0 r i0 n
 Juegdhärinnen	j ue1 ch t h aae0 r i0 n ax0 n
 Juegdhärinne	j ue1 ch t h aae0 r i0 n ax0
@@ -30435,10 +30299,10 @@ Jugurt	j u1 g u0 r t
 Jugurten	j u1 g u0 r t ax0 n
 Jugurte	j u1 g u0 r t ax0
 Juli	j uu1 l ii0
-Julien	j uu1 l ie0 n
-Julie	j uu1 l ie0
+Julien	j uu1 l ii0 ax0 n
+Julie	j uu1 l ii0 ax0
 Jumelage	zh y1 m ax0 l aa0 sh
-Jumelagen	zh y1 m ax0 l aa0 sh n
+Jumelagen	zh y1 m ax0 l aa0 zh ax0 n
 Jumelagë	zh y1 m ax0 l aa0 sh
 jumeléieren	zh y0 m ax0 l ei1 ax0 r ax0 n
 jumeléiere	zh y0 m ax0 l ei1 ax0 r ax0
@@ -30454,18 +30318,18 @@ jumms	zz u1 m s
 jummt	zz u1 m t
 Jünger	j y1 ng er0
 Juni	j uu1 n ii0
-Junien	j uu1 n ie0 n
-Junie	j uu1 n ie0
+Junien	j uu1 n ii0 ax0 n
+Junie	j uu1 n ii0 ax0
 Junior	zz y1 n j oo0 r
 Junioren	zz y1 n j oo0 r ax0 n
 Juniore	zz y1 n j oo0 r ax0
 Junkie	d zh a1 ng k ii0
 Jupe	zh y1 p
 Juppen	zh y1 p ax0 n
-Juppe	zh u1 p
+Juppe	zh y1 p ax0
 Jupon	zh y1 p on0
-Juponen	zh u1 p oo0 ax0 n
-Jupone	zh u1 p oo0 ax0
+Juponen	zh y1 p on0 ax0 n
+Jupone	zh y1 p on0 ax0
 juppelen	zz u1 p ax0 l ax0 n
 juppele	zz u1 p ax0 l ax0
 gejuppelt	g ax0 zz u1 p ax0 l t
@@ -30480,8 +30344,8 @@ Juristin	j u0 r i1 s t i0 n
 Juristinnen	j u0 r i1 s t i0 n ax0 n
 Juristinne	j u0 r i1 s t i0 n ax0
 Jury	zh yy1 r ii0
-Juryen	zh u1 r ii0 ax0 n
-Jurye	zh u1 r ii0 ax0
+Juryen	zh yy1 r ii0 ax0 n
+Jurye	zh yy1 r ii0 ax0
 Jus	zh yy1
 Juse	zh yy1 ax0
 just	zh u1 s t
@@ -30532,8 +30396,7 @@ Kaartespill	k aa1 r t ax0 sh p i0 l
 Kaartespiller	k aa1 r t ax0 sh p i0 l er0
 Kaaspelt	k aa1 s p ax0 l t
 Kabaischen	k a0 b ai1 s j ax0 n
-Kabaische	k a0 b ai1 s
-Kabaischen	k a0 b ai1 s j
+Kabaische	k a0 b ai1 s j ax0
 Kabaisercher	k a0 b ai1 z ch er0
 Kabarettist	k a0 b a0 r ae0 t i1 s t
 Kabarettisten	k a0 b a0 r ae0 t i1 s t ax0 n
@@ -30556,7 +30419,7 @@ Kabinne	k a0 b i1 n ax0
 kabott	k a0 b o1 t
 kabottfueren	k a0 b o1 t f uer0 r ax0 n
 kabottfuere	k a0 b o1 t f uer0 r ax0
-kabottgefuer	k a0 b o1 t zz ax0 f uer0
+kabottgefuer	k a0 b o1 t g ax0 f uer0
 kabottgoen	k a0 b o1 t g oo0 ax0 n
 kabottgoe	k a0 b o1 t g oo0 ax0
 kabottgaang	k a0 b o1 t g aa0 ng
@@ -30565,7 +30428,7 @@ kabottkréie	k a0 b o1 t k r ei0 ax0
 kabottkritt	k a0 b o1 t k r i0 t
 kabottlaachen	k a0 b o1 t l aa0 xh ax0 n
 kabottlaache	k a0 b o1 t l aa0 xh ax0
-kabottgelaacht	k a0 b o1 t zz ax0 l aa0 xh t
+kabottgelaacht	k a0 b o1 t g ax0 l aa0 xh t
 Kach	k a1 xh
 Käch	k ae1 ch
 Kachbichelchen	k a1 xh b i0 ch ax0 l ch ax0 n
@@ -30638,7 +30501,7 @@ Käffer	k ae1 f er0
 Käfferen	k ae1 f ax0 r ax0 n
 Käffere	k ae1 f ax0 r ax0
 Kaffi	k a1 f ii0
-Kaffien	k a1 f ie0 n
+Kaffien	k a1 f ii0 ax0 n
 Kaffisbiz	k a1 f ii0 s b ii0 ts
 Kaffisbizen	k a1 f ii0 s b ii0 ts ax0 n
 Kaffisbize	k a1 f ii0 s b ii0 ts ax0
@@ -30677,7 +30540,7 @@ käichen	k aei1 ch ax0 n
 käiche	k aei1 ch ax0
 gekäicht	g ax0 k aei1 ch t
 käich	k aei1 ch
-käichs	k aei1 k s
+käichs	k aei1 ch s
 käicht	k aei1 ch t
 Käil	k aei1 l
 Käiler	k aei1 l er0
@@ -30778,7 +30641,7 @@ Källwinne	k ae1 l v i0 n ax0
 kalmaachen	k aa1 l m aa0 xh ax0 n
 kalmaache	k aa1 l m aa0 xh ax0
 kalgemaach	k a1 l g ax0 m aa0 xh
-kalgemaacht	k aa1 l zz ax0 m aa0 xh t
+kalgemaacht	k aa1 l g ax0 m aa0 xh t
 Kalorie	k a0 l o0 r ii1
 Kalorien	k a0 l o0 r ii1 ax0 n
 Kalorië	k a0 l o0 r ii1 ax1
@@ -30894,7 +30757,7 @@ Kandidatin	k a0 n d i0 d aa1 t i0 n
 Kandidatinnen	k a0 n d i0 d aa1 t i0 n ax0 n
 Kandidatinne	k a0 n d i0 d aa1 t i0 n ax0
 Kandidatur	k a0 n d i0 d aa0 t uer1
-Kandidature	k a0 n d i0 d aa0 t uu1 ax0
+Kandidature	k a0 n d i0 d aa0 t uu1 r ax0
 Kandidaturen	k a0 n d i0 d aa0 t uu1 r ax0 n
 kandidéieren	k a0 n d i0 d ei1 ax0 r ax0 n
 kandidéiere	k a0 n d i0 d ei1 ax0 r ax0
@@ -30987,8 +30850,8 @@ Kanton	k a1 n t o0 n
 Kantonen	k a1 n t o0 n ax0 n
 Kantone	k a1 n t o0 n ax0
 Kanu	k aa1 n uu0
-Kanuen	k aa1 n ue0 n
-Kanue	k aa1 n ue0
+Kanuen	k aa1 n uu0 ax0 n
+Kanue	k aa1 n uu0 ax0
 Kanzler	k a1 n ts l er0
 Kanzleren	k a1 n ts l ax0 r ax0 n
 Kanzlere	k a1 n ts l ax0 r ax0
@@ -31071,7 +30934,7 @@ kapott	k a0 p o1 t
 kapotte	k a0 p o1 t ax0
 kapottfueren	k a0 p o1 t f uer0 r ax0 n
 kapottfuere	k a0 p o1 t f uer0 r ax0
-kapottgefuer	k a0 p o1 t zz ax0 f uer0
+kapottgefuer	k a0 p o1 t g ax0 f uer0
 kapottgoen	k a0 p o1 t g oo0 ax0 n
 kapottgoe	k a0 p o1 t g oo0 ax0
 kapottgaang	k a0 p o1 t g aa0 ng
@@ -31080,7 +30943,7 @@ kapottkréie	k a0 p o1 t k r ei0 ax0
 kapottkritt	k a0 p o1 t k r i0 t
 kapottlaachen	k a0 p o1 t l aa0 xh ax0 n
 kapottlaache	k a0 p o1 t l aa0 xh ax0
-kapottgelaacht	k a0 p o1 t zz ax0 l aa0 xh t
+kapottgelaacht	k a0 p o1 t g ax0 l aa0 xh t
 Kapp	k a1 p
 Käpp	k ae1 p
 Käppchen	k ae1 p ch ax0 n
@@ -31108,8 +30971,8 @@ Kappsprong	k a1 p sh p r o0 ng
 Kappspréng	k a1 p sh p r e0 ng
 Kappwéi	k a1 p v ei0
 Kappzelleri	k a1 p ts ae0 l ax0 r ii0
-Kappzellerien	k a1 p ts ae0 l ax0 r ie0 n
-Kappzellerie	k a1 p ts ae0 l ax0 r ie0
+Kappzellerien	k a1 p ts ae0 l ax0 r ii0 ax0 n
+Kappzellerie	k a1 p ts ae0 l ax0 r ii0 ax0
 Kappzerbrieches	k a1 p ts er0 b r ie0 ch ax0 s
 Kappzich	k a0 p ts i1 ch
 Kappziche	k a0 p ts i1 ch ax0
@@ -31129,8 +30992,8 @@ Kapverdianerinne	k a0 p v aae0 r d j aa1 n ax0 r i0 n ax0
 kapverdianesch	k a0 p v aae0 r d j aa1 n ax0 sh
 Kapweiler	k a1 p v ai0 l er0
 Kär	k aer1
-Käre	k aer1 ax0
-Kären	k aer1 ax0 n
+Käre	k aer1 r ax0
+Kären	k aer1 r ax0 n
 Kar	k aa1 r
 Kare	k aa1 r ax0
 Karen	k aa1 r ax0 n
@@ -31172,7 +31035,7 @@ Kardiologin	k a0 r d j o0 l oo1 g i0 n
 Kardiologinnen	k a0 r d j o0 l oo1 g i0 n ax0 n
 Kardiologinne	k a0 r d j o0 l oo1 g i0 n ax0
 kardiovaskulär	k a0 r d j oo0 v a0 s k u0 l aer1
-kardiovaskuläre	k a0 r d j oo0 v a0 s k u0 l aer1 ax0
+kardiovaskuläre	k a0 r d j oo0 v a0 s k u0 l aer1 r ax0
 Kärebrout	k aae1 r ax0 b r o0 w t
 käreg	k aae1 r ax0 ch
 karéiert	k a0 r ei1 er0 t
@@ -31189,10 +31052,9 @@ Karettae	k a0 r ae0 t aa1 ax0
 Karfreideg	k aa0 f r ai1 d ax0 ch
 kärgesond	k aer0 g ax0 z o1 n t
 Karies	k aa1 r i0 ae0 s
-Karies	k aa1 r i0 ae0
 Karikatur	k a0 r i0 k a0 t uer1
 Karikaturen	k aa0 r i0 k aa0 t uu1 r ax0 n
-Karikature	k a0 r i0 k a0 t uu1 ax0
+Karikature	k a0 r i0 k a0 t uu1 r ax0
 Karikaturist	k a0 r i0 k a0 t u0 r i1 s t
 Karikaturisten	k a0 r i0 k a0 t u0 r i1 s t ax0 n
 Karikaturiste	k a0 r i0 k a0 t u0 r i1 s t ax0
@@ -31204,7 +31066,7 @@ Karo	k aa1 r oo0
 Karoe	k aa1 r oo0 ax0
 Karoen	k aa1 r oo0 ax0 n
 Karosserie	k a0 r o0 s ax0 r ii1
-Karosserien	k a0 r o0 s ax0 r ii1 n
+Karosserien	k a0 r o0 s ax0 r ii1 ax0 n
 Karosserië	k a0 r o0 s ax0 r ii1 ax1
 Karotin	k a0 r o0 t i1 n
 Karriär	k a1 r j aae0 r
@@ -31249,8 +31111,8 @@ Kasachinnen	k a0 z a1 xh i0 n ax0 n
 Kasachinne	k a0 z a1 xh i0 n ax0
 Kasachstan	k a1 z a0 xh s t aa0 n
 Kasär	k a0 z aer1
-Kasären	k a0 z aer1 ax0 n
-Kasäre	k a0 z aer1 ax0
+Kasären	k a0 z aer1 r ax0 n
+Kasäre	k a0 z aer1 r ax0
 Kascht	k a1 sh t
 Käscht	k ae1 sh t
 Käschte	k ae1 sh t ax0
@@ -31375,7 +31237,7 @@ Katchëssem	k a0 t ch ax1 s ax0 m
 Katchëssemen	k a0 t ch ax1 s ax0 m ax0 n
 Katchësseme	k a0 t ch ax1 s ax0 m ax0
 Katecheet	k a0 t ax0 ch ee1 t
-Katecheeten	k a0 t ax0 sh ee1 t ax0 n
+Katecheeten	k a0 t ax0 ch ee1 t ax0 n
 Katecheete	k a0 t ax0 ch ee1 t ax0
 Katecheetin	k a0 t ax0 ch ee1 t i0 n
 Katecheetinnen	k a0 t ax0 ch ee1 t i0 n ax0 n
@@ -31656,8 +31518,8 @@ Kenianerinnen	k e0 n j aa1 n ax0 r i0 n ax0 n
 Kenianerinne	k e0 n j aa1 n ax0 r i0 n ax0
 kenianesch	k e0 n j aa1 n ax0 sh
 Kenki	k ae1 ng k ii0
-Kenkien	k ae1 ng k ie0 n
-Kenkie	k ae1 ng k ie0
+Kenkien	k ae1 ng k ii0 ax0 n
+Kenkie	k ae1 ng k ii0 ax0
 Kënn	k ax1 n
 Kënner	k ax1 n er0
 Kënnbak	k ax1 n b aa0 k
@@ -31977,8 +31839,8 @@ Killtäsch	k i1 l t ae0 sh
 Killtäschen	k i1 l t ae0 sh ax0 n
 Killtäsche	k i1 l t ae0 sh ax0
 Killtru	k i1 l t r uu0
-Killtruen	k i1 l t r ue0 n
-Killtrue	k i1 l t r ue0
+Killtruen	k i1 l t r uu0 ax0 n
+Killtrue	k i1 l t r uu0 ax0
 Killwaasser	k i1 l v aa0 s er0
 Killwon	k i1 l v oo0 n
 Killween	k i1 l v ee0 n
@@ -32082,8 +31944,8 @@ Kittianerinne	k i1 t j aa1 n ax0 r i0 n ax0
 kittianesch	k i0 t j aa1 n ax0 sh
 Kitzebuer	k i1 ts ax0 b uer0
 Kiwi	k ii1 v ii0
-Kiwien	k ii1 v ie0 n
-Kiwie	k ii1 v ie0
+Kiwien	k ii1 v ii0 ax0 n
+Kiwie	k ii1 v ii0 ax0
 Kiwwel	k i1 v ax0 l
 Kiwwele	k i1 v ax0 l ax0
 Kiwwelen	k i1 v ax0 l ax0 n
@@ -32303,7 +32165,6 @@ Kleedungsstil	k l ee1 d u0 ng s t ii0 l
 Kleedungsstiler	k l ee1 d u0 ng s t ii0 l er0
 Kleeschen	k l ee1 s j ax0 n
 Kleesche	k l ee1 s j ax0
-Kleeschen	k l ee1 s j
 Kleesercher	k l ee1 z ch er0
 Kleeserchersdag	k l ee1 z ax0 ch er0 s d aa0 xh
 kleesper	k l ee1 s p er0
@@ -32343,7 +32204,7 @@ kléngt	k l e1 ng t
 klenghalen	k l ae1 ng h aa0 l ax0 n
 klenghale	k l ae1 ng h aa0 l ax0
 klenggehal	k l ae1 ng g ax0 h a0 l
-klenggehalen	k l ae1 ng zz ax0 h aa0 l ax0 n
+klenggehalen	k l ae1 ng g ax0 h aa0 l ax0 n
 klenghält	k l ae1 ng h ae0 l t
 klengzehalen	k l ae1 ng ts ax0 h aa0 l ax0 n
 Klenghouschent	k l ae0 ng h o1 w sh ax0 n t
@@ -32509,8 +32370,8 @@ Klunnes	k l u1 n ax0 s
 Klunnessen	k l u1 n ax0 s ax0 n
 Klunnesse	k l u1 n ax0 s ax0
 Klunni	k l u1 n ii0
-Klunnien	k l u1 n ie0 n
-Klunnie	k l u1 n ie0
+Klunnien	k l u1 n ii0 ax0 n
+Klunnie	k l u1 n ii0 ax0
 Klunsch	k l u1 n sh
 Klunschen	k l u1 n sh ax0 n
 Klunsche	k l u1 n sh ax0
@@ -32586,7 +32447,7 @@ Knäipziedel	k n aei1 p ts ie0 d ax0 l
 Knäipziedelen	k n aei1 p ts ie0 d ax0 l ax0 n
 Knäipziedele	k n aei1 p ts ie0 d ax0 l ax0
 Knaischen	k n ai1 s j ax0 n
-Knaische	k n ai1 s
+Knaische	k n ai1 s j ax0
 Knaisercher	k n ai1 z ch er0
 Knall	k n a1 l
 Knäll	k n ae1 l
@@ -32639,8 +32500,8 @@ Knätschgumm	k n ae1 t sh g u0 m
 Knätschgummen	k n ae1 t sh g u0 m ax0 n
 Knätschgumme	k n ae1 t sh g u0 m ax0
 Knätschgummi	k n ae1 t sh g u0 m ii0
-Knätschgummien	k n ae1 t sh g u0 m ie0 n
-Knätschgummie	k n ae1 t sh g u0 m ie0
+Knätschgummien	k n ae1 t sh g u0 m ii0 ax0 n
+Knätschgummie	k n ae1 t sh g u0 m ii0 ax0
 Knätzel	k n ae1 ts ax0 l
 Knätzelen	k n ae1 ts ax0 l ax0 n
 Knätzele	k n ae1 ts ax0 l ax0
@@ -32792,8 +32653,8 @@ Knosp	k n o1 s p
 Knospen	k n o1 s p ax0 n
 Knospe	k n o1 s p ax0
 Knouterbatti	k n o1 w t er0 b a0 t ii0
-Knouterbattien	k n o1 w t er0 b a0 t ie0 n
-Knouterbattie	k n o1 w t er0 b a0 t ie0
+Knouterbattien	k n o1 w t er0 b a0 t ii0 ax0 n
+Knouterbattie	k n o1 w t er0 b a0 t ii0 ax0
 knouteren	k n o1 w t ax0 r ax0 n
 knoutere	k n o1 w t ax0 r ax0
 geknoutert	g ax0 k n o1 w t er0 t
@@ -32901,7 +32762,6 @@ Koexistenz	k o0 ae0 g z i0 s t ae1 n ts
 Koexistenzen	k o0 ae0 g z i0 s t ae1 n ts ax0 n
 Koexistenze	k o0 ae0 g z i0 s t ae1 n ts ax0
 Koffein	k o0 f e0 i1 n
-Koffein	k o0 f e0 i1
 koffeinfräi	k o0 f e0 i1 n f r aei0
 Koffer	k o1 f er0
 Kofferen	k o1 f ax0 r ax0 n
@@ -32936,11 +32796,10 @@ Kohäsiounen	k o0 h e0 z j o1 w n ax0 n
 Kohäsioune	k o0 h e0 z j o1 w n ax0
 Kohn	k oo1 n
 Koi	k o1 j
-Koien	k o1 ax0 n
-Koie	k o1 ax0
+Koien	k o1 j ax0 n
+Koie	k o1 j ax0
 Koinè	k oi1 n ee0
 Kokain	k o0 k a0 i1 n
-Kokain	k o0 k a0 i1
 Kokosnoss	k o1 k o0 s n o0 s
 Kokosnëss	k o1 k o0 s n ax0 s
 Kokosueleg	k o1 k o0 z ue0 l ax0 ch
@@ -33008,8 +32867,8 @@ koll	k o1 l
 kolls	k o1 l s
 kollt	k o1 l t
 Kolli	k o1 l ii0
-Kollien	k o1 l ie0 n
-Kollie	k o1 l ie0
+Kollien	k o1 l ii0 ax0 n
+Kollie	k o1 l ii0 ax0
 kollidéieren	k o0 l i0 d ei1 ax0 r ax0 n
 kollidéiere	k o0 l i0 d ei1 ax0 r ax0
 kollidéier	k o0 l i0 d ei1 er0
@@ -33025,7 +32884,7 @@ Kollisméckefänkert	k o1 l i0 s m e0 k ax0 f ae0 ng k er0 t
 Kollisméckefänkerten	k o1 l i0 s m e0 k ax0 f ae0 ng k er0 t ax0 n
 Kollisméckefänkerte	k o1 l i0 s m e0 k ax0 f ae0 ng k er0 t ax0
 Kollisperruche	k o1 l i0 s p aae0 r y0 sh
-Kollisperruchen	k o1 l i0 s p ae0 r y0 ch ax0 n
+Kollisperruchen	k o1 l i0 s p ae0 r y0 sh ax0 n
 Kollisperruchë	k o1 l i0 s p aae0 r y0 sh
 Kolonell	k o0 l o0 n ae1 l
 Kolonellen	k o0 l o0 n ae1 l ax0 n
@@ -33055,7 +32914,7 @@ Kolonnenuewe	k o0 l o0 n ax0 n ue1 v ax0
 Kolonneniewen	k o0 l o0 n ax0 n ie1 v ax0 n
 Kolonneniewe	k o0 l o0 n ax0 n ie1 v ax0
 Koloskopie	k o0 l o0 s k oo0 p ii1
-Koloskopien	k o0 l o0 s k oo0 p ii1 n
+Koloskopien	k o0 l o0 s k oo0 p ii1 ax0 n
 Koloskopië	k o0 l o0 s k oo0 p ii1 ax1
 Koloss	k o0 l o1 s
 Kolossen	k o0 l o1 s ax0 n
@@ -33071,8 +32930,8 @@ Kolrab	k o0 l r aa1 p
 Kolraben	k o0 l r aa1 b ax0 n
 Kolrabe	k o0 l r aa1 b ax0
 Kolrabi	k o0 l r aa1 b ii0
-Kolrabien	k o0 l r aa1 b ie0 n
-Kolrabie	k o0 l r aa1 b ie0
+Kolrabien	k o0 l r aa1 b ii0 ax0 n
+Kolrabie	k o0 l r aa1 b ii0 ax0
 Kolraf	k o0 l r aa1 f
 Kolrawe	k o0 l r aa1 v ax0
 Kolrawen	k o0 l r aa1 v ax0 n
@@ -33169,8 +33028,8 @@ Kommiounskanner	k o0 m j o1 w n s k a0 n er0
 Kommiounsunterrecht	k o0 m j o1 w n z u0 n t ax0 r e0 ch t
 Kommiounsunterrechter	k o0 m j o1 w n z u0 n t ax0 r e0 ch t er0
 Kommissär	k o0 m i0 s aer1
-Kommissären	k o0 m i0 s aer1 ax0 n
-Kommissäre	k o0 m i0 s aer1 ax0
+Kommissären	k o0 m i0 s aer1 r ax0 n
+Kommissäre	k o0 m i0 s aer1 r ax0
 Kommissariat	k o0 m i0 s a0 r j aa1 t
 Kommissariater	k o0 m i0 s a0 r j aa1 t er0
 Kommissärin	k o0 m i0 s aae1 r i0 n
@@ -33239,7 +33098,7 @@ Komp	k o1 m p
 Këmp	k ax1 m p
 kompakt	k o0 m p a1 k t
 Kompanie	k o0 m p a0 n ii1
-Kompanien	k o0 m p a0 n ii1 n
+Kompanien	k o0 m p a0 n ii1 ax0 n
 Kompanië	k o0 m p a0 n ii1 ax1
 Komparativ	k o1 m p a0 r a0 t ii0 f
 Komparativen	k o1 m p a0 r a0 t ii0 v ax0 n
@@ -33347,7 +33206,6 @@ Kompresser	k o0 m p r ae1 s er0
 Kompresseren	k o0 m p r ae1 s ax0 r ax0 n
 Kompressere	k o0 m p r ae1 s ax0 r ax0
 Kompressiounsstrëmp	k o0 m p r ae0 s j o1 w n s sh t r ax0 m p
-Kompressiounsstrëmp	k o0 m p r ae0 s j o1 w n s sh t r ax0
 kompriméieren	k o0 m p r i0 m ei1 ax0 r ax0 n
 kompriméiere	k o0 m p r i0 m ei1 ax0 r ax0
 kompriméier	k o0 m p r i0 m ei1 er0
@@ -33428,8 +33286,7 @@ kongoleesesch	k o0 ng g oo0 l ee1 z ax0 sh
 Kongoleesin	k o0 ng g oo0 l ee1 z i0 n
 Kongregatioun	k o0 ng g r e0 g a0 s j o1 w n
 Kongress	k o0 ng g r ae1 s
-Kongress	k o1 ng g r
-Kongresser	k o1 ng g r er0
+Kongresser	k o0 ng g r ae1 s er0
 Konjugatioun	k o0 n j u0 g a0 s j o1 w n
 Konjugatioune	k o0 n j u0 g a0 s j o1 w n ax0
 Konjugatiounen	k o0 n j u0 g a0 s j o1 w n ax0 n
@@ -33442,8 +33299,8 @@ Konjunktioun	k o0 n zh u0 ng k s j o1 w n
 Konjunktiounen	k o0 n zh u0 ng k s j o1 w n ax0 n
 Konjunktioune	k o0 n zh u0 ng k s j o1 w n ax0
 Konjunktur	k o0 n j u0 ng k t uer1
-Konjunkturen	k o0 n j u0 ng k t uu1 ax0 n
-Konjunkture	k o0 n j u0 ng k t uu1 ax0
+Konjunkturen	k o0 n j u0 ng k t uu1 r ax0 n
+Konjunkture	k o0 n j u0 ng k t uu1 r ax0
 konjunkturell	k o0 n j u0 ng k t u0 r ae1 l
 Konkel	k o1 ng k ax0 l
 Konkelen	k o1 ng k ax0 l ax0 n
@@ -33478,14 +33335,14 @@ Konscht	k o1 n sh t
 Konschte	k o1 n sh t ax0
 Konschten	k o1 n sh t ax0 n
 Konschtakademie	k o1 n sh t a0 k a0 d e0 m ii0
-Konschtakademien	k o1 n sh t a0 k a0 d e0 m ii0 n
+Konschtakademien	k o1 n sh t a0 k a0 d e0 m ii0 ax0 n
 Konschtakademië	k o1 n sh t a0 k a0 d e0 m ii0 ax1
 Konschtatelier	k o1 n zh d a0 t ax0 l j ee0
 Konschtdünger	k o1 n sh t d y0 ng er0
 Konschtdüngeren	k o1 n sh t d y0 ng ax0 r ax0 n
 Konschtdüngere	k o1 n sh t d y0 ng ax0 r ax0
 Konschtgalerie	k o1 n sh t g a0 l ax0 r ii0
-Konschtgalerien	k o1 n sh t g a0 l ax0 r ii0 n
+Konschtgalerien	k o1 n sh t g a0 l ax0 r ii0 ax0 n
 Konschtgalerië	k o1 n sh t g a0 l ax0 r ii0 ax1
 Konschtgeschicht	k o1 n sh t g ax0 sh i0 ch t
 Konschtgeschichte	k o1 n sh t g ax0 sh i0 ch t ax0
@@ -33616,8 +33473,8 @@ Kontaktpersoun	k o0 n t a1 k t p aae0 r s o0 w n
 Kontaktpersounen	k o0 n t a1 k t p aae0 r s o0 w n ax0 n
 Kontaktpersoune	k o0 n t a1 k t p aae0 r s o0 w n ax0
 Kontaktspär	k o0 n t a1 k t sh p aer0
-Kontaktspären	k o0 n t a1 k t sh p aer0 ax0 n
-Kontaktspäre	k o0 n t a1 k t sh p aer0 ax0
+Kontaktspären	k o0 n t a1 k t sh p aer0 r ax0 n
+Kontaktspäre	k o0 n t a1 k t sh p aer0 r ax0
 Kontaktverbuet	k o0 n t a1 k t f er0 b ue0 t
 Kontaktverbueter	k o0 n t a1 k t f er0 b ue0 t er0
 Kontaminatioun	k o0 n t a0 m i0 n a0 s j o1 w n
@@ -33652,7 +33509,7 @@ Kontinenter	k o1 n t i0 n ae0 n t er0
 kontinental	k o0 n t i0 n ae0 n t aa1 l
 kontinentaalt	k o0 n t i0 n ae0 n t aa1 l t
 Kontingent	k o0 n t i0 ng g ae1 n t
-Kontingenter	k o0 n t i0 ng g ae1 er0
+Kontingenter	k o0 n t i0 ng g ae1 n t er0
 kontinuéierlech	k o0 n t i0 n u0 ei1 er0 l ax0 ch
 Kontinuitéit	k o0 n t i0 n u0 i0 t ei1 t
 Konto	k o1 n t oo0
@@ -33711,8 +33568,8 @@ Kontroversen	k o0 n t r oo0 v aae1 r z ax0 n
 Kontroverse	k o0 n t r oo0 v aae1 r z ax0
 kontroverséiert	k o0 n t r oo0 v aae0 r s ei1 er0 t
 Kontur	k o0 n t uer1
-Konture	k o0 n t uu1 ax0
-Konturen	k o0 n t uu1 ax0 n
+Konture	k o0 n t uu1 r ax0
+Konturen	k o0 n t uu1 r ax0 n
 Konveniat	k o0 n v ee0 n j aa1 t
 Konveniater	k o0 n v ee0 n j aa1 t er0
 konventionéieren	k o0 n v ae0 n ts j o0 n ei1 ax0 r ax0 n
@@ -33777,16 +33634,14 @@ kooks	k oo1 k s
 kookst	k oo1 k s t
 Kooperatioun	k oo0 o0 p e0 r a0 s j o1 w n
 kooperativ	k oo0 o0 p e0 r a0 t ii1 f
-kooperativ	k oo1 o0 p e0 r a0 t
 Kooperativ	k oo0 o0 p e0 r a0 t ii1 f
-Kooperativen	k oo1 o0 p a0 r ii0 d ax0 n
-Kooperative	k oo1 o0 p a0 r ii0 d ax0
+Kooperativen	k oo0 o0 p e0 r a0 t ii1 v ax0 n
+Kooperative	k oo0 o0 p e0 r a0 t ii1 v ax0
 kooperéieren	k oo0 o0 p e0 r ei1 ax0 r ax0 n
-kooperéiere	k oo0 o0 p e0 r ei1
-kooperéier	k oo1 o0 p e0
-kooperéieren	k oo0 o0 p e0 r ei1 ax0
-kooperéiers	k oo1 o0 p e0 s
-kooperéiert	k oo1 o0 p e0 t
+kooperéiere	k oo0 o0 p e0 r ei1 ax0 r ax0
+kooperéier	k oo0 o0 p e0 r ei1 er0
+kooperéiers	k oo0 o0 p e0 r ei1 er0 s
+kooperéiert	k oo0 o0 p e0 r ei1 er0 t
 Koordinatioun	k oo0 o0 r d i0 n a0 s j o1 w n
 Koordinator	k oo0 o0 r d i0 n aa1 t oo0 r
 Koordinatorin	k oo0 o0 r d i0 n a0 t oo1 r i0 n
@@ -33801,7 +33656,7 @@ Kopéierpabeier	k o0 p ei1 er0 p a0 b ai0 er0
 Kopfhörer	k o1 p f h yy0 r er0
 Kopfhörere	k o1 p f h yy0 r ax0 r ax0
 Kopie	k o1 p ii0
-Kopien	k o1 p ii0 n
+Kopien	k o1 p ii0 ax0 n
 Kopië	k o1 p ii0 ax1
 Kopiesmaschinn	k o1 p ii0 s m a0 sh i0 n
 Kopiesmaschinnen	k o1 p ii0 s m a0 sh i0 n ax0 n
@@ -33870,7 +33725,7 @@ Korrektioun	k o0 r ae0 k s j o1 w n
 Korrektioune	k o0 r ae0 k s j o1 w n ax0
 Korrektiounen	k o0 r ae0 k s j o1 w n ax0 n
 Korrektur	k o0 r ae0 k t uer1
-Korrekture	k o0 r ae0 k t uu1 ax0
+Korrekture	k o0 r ae0 k t uu1 r ax0
 Korrekturen	k o0 r ae0 k t uu1 r ax0 n
 Korrelat	k o0 r e0 l aa1 t
 Korrelaten	k o0 r e0 l aa1 t ax0 n
@@ -34014,7 +33869,7 @@ kräichen	k r aei1 ch ax0 n
 kräiche	k r aei1 ch ax0
 gekroch	g ax0 k r o1 xh
 kräich	k r aei1 ch
-kräichs	k r aei1 k s
+kräichs	k r aei1 ch s
 kräicht	k r aei1 ch t
 Kräid	k r aei1 t
 Kraidergaart	k r ai1 d er0 g aa0 r t
@@ -34126,7 +33981,7 @@ Krankmeldungen	k r a1 ng k m ae0 l d u0 ng ax0 n
 Krankmeldunge	k r a1 ng k m ae0 l d u0 ng ax0
 krankmellen	k r a1 ng k m ae0 l ax0 n
 krankmelle	k r a1 ng k m ae0 l ax0
-krankgemellt	k r a1 ng k zz ae0 m ax0 l t
+krankgemellt	k r a1 ng k g ax0 m ae0 l t
 krankschreiwen	k r a1 ng k sh r ai0 v ax0 n
 krankschreiwe	k r a1 ng k sh r ai0 v ax0
 Kränkt	k r ae1 ng k t
@@ -34216,8 +34071,8 @@ kreativ	k r e0 a0 t ii1 f
 kreatiivt	k r e0 a0 t ii1 v t
 Kreativitéit	k r e0 a0 t i0 v i0 t ei1 t
 Kreatur	k r e0 a0 t uer1
-Kreaturen	k r e0 a0 t uu1 ax0 n
-Kreature	k r e0 a0 t uu1 ax0
+Kreaturen	k r e0 a0 t uu1 r ax0 n
+Kreature	k r e0 a0 t uu1 r ax0
 Kréchel	k r e1 ch ax0 l
 Kréchelen	k r e1 ch ax0 l ax0 n
 Kréchele	k r e1 ch ax0 l ax0
@@ -34296,8 +34151,8 @@ Kréischelen	k r ei1 sh ax0 l ax0 n
 Kréischelsgebeess	k r ei1 sh ax0 l s g ax0 b ee0 s
 Kréischelsgebeesser	k r ei1 sh ax0 l s g ax0 b ee0 s er0
 Kréischelsjelli	k r ei0 sh ax0 l s zh ae1 l ii0
-Kréischelsjellien	k r ei0 sh ax0 l s zh ae1 l ie0 n
-Kréischelsjellie	k r ei0 sh ax0 l s zh ae1 l ie0
+Kréischelsjellien	k r ei0 sh ax0 l s zh ae1 l ii0 ax0 n
+Kréischelsjellie	k r ei0 sh ax0 l s zh ae1 l ii0 ax0
 Krematorium	k r e0 m a0 t oo1 r i0 u0 m
 Krematorien	k r e0 m a0 t oo1 r ie0 n
 Krematorie	k r e0 m a0 t oo1 r ie0
@@ -34346,7 +34201,7 @@ krichen	k r i1 ch ax0 n
 kriche	k r i1 ch ax0
 gekricht	g ax0 k r i1 ch t
 krich	k r i1 ch
-krichs	k r i1 k s
+krichs	k r i1 ch s
 kricht	k r i1 ch t
 Krichserklärung	k r i1 zz z er0 k l aae0 r u0 ng
 Krichserklärungen	k r i1 zz z er0 k l aae0 r u0 ng ax0 n
@@ -34376,8 +34231,8 @@ Kriibsbehandlunge	k r ii1 p s b ax0 h a0 n d l u0 ng ax0
 Kriibsfuerschung	k r ii1 p s f uer0 sh u0 ng
 kriibskrank	k r ii1 p s k r a0 ng k
 Krimi	k r i1 m ii0
-Krimien	k r i1 m ie0 n
-Krimie	k r i1 m ie0
+Krimien	k r i1 m ii0 ax0 n
+Krimie	k r i1 m ii0 ax0
 kriminaliséieren	k r i0 m i0 n a0 l i0 z ei1 ax0 r ax0 n
 kriminaliséiere	k r i0 m i0 n a0 l i0 z ei1 ax0 r ax0
 kriminaliséier	k r i0 m i0 n a0 l i0 z ei1 er0
@@ -34404,7 +34259,6 @@ krisele	k r ii1 z ax0 l ax0
 gekriselt	g ax0 k r ii1 z ax0 l t
 kriselt	k r ii1 z ax0 l t
 Krisemanagement	k r ii1 z ax0 m ae0 n ae0 d zh m ax0 n t
-Krisemanagement	k r ii1 z ax0 m ae0 n ae0 d zh m ax0
 Krisenzäiten	k r ii1 z ax0 n ts aei0 t ax0 n
 Krisenzäite	k r ii1 z ax0 n ts aei0 t ax0
 Krisenzenter	k r ii1 z ax0 n ts ae0 n t er0
@@ -34419,7 +34273,6 @@ Krisesituatiounen	k r ii1 z ax0 s i0 t w a0 s j o0 w n ax0 n
 Krisestab	k r ii1 z ax0 sh t aa0 p
 Krisestief	k r ii1 z ax0 sh t ie0 f
 Krisestaf	k r ii1 z ax0 sh t aa0 f
-Kristall	k r i0 s t a1 l
 Kristalle	k r i0 s t a1 l ax0
 Kristallen	k r i0 s t a1 l ax0 n
 Kristall	k r i1 s t a0 l
@@ -34498,7 +34351,7 @@ Krokusse	k r o1 k u0 s ax0
 Krom	k r oo1 m
 kromen	k r oo1 m ax0 n
 krome	k r oo1 m ax0
-gekroomt	g ax0 k r uu1 m t
+gekroomt	g ax0 k r oo1 m t
 krom	k r oo1 m
 krooms	k r oo1 m s
 kroomt	k r oo1 m t
@@ -34519,7 +34372,7 @@ kropelt	k r oo1 p ax0 l t
 Kropemann	k r oo1 p ax0 m a0 n
 kropen	k r oo1 p ax0 n
 krope	k r oo1 p ax0
-gekroopt	g ax0 k r oo1 o0 p t
+gekroopt	g ax0 k r oo1 p t
 kroops	k r oo1 p s
 kroopt	k r oo1 p t
 krop	k r oo1 p
@@ -34654,7 +34507,7 @@ Kuerzer	k uer1 ts er0
 kuerzerhand	k uer0 ts er0 h a1 n t
 kuerzfaassen	k uer1 ts f aa0 s ax0 n
 kuerzfaasse	k uer1 ts f aa0 s ax0
-kuerzgefaasst	k uer1 ts zz ax0 f aa0 s t
+kuerzgefaasst	k uer1 ts g ax0 f aa0 s t
 kuerzzefaassen	k uer1 ts ts ax0 f aa0 s ax0 n
 Kuerzform	k uer1 ts f o0 r m
 Kuerzformen	k uer1 ts f o0 r m ax0 n
@@ -34756,8 +34609,8 @@ Kürbis	k y1 r b i0 s
 Kürbissen	k y1 r b i0 s ax0 n
 Kürbisse	k y1 r b i0 s ax0
 Kürbiskär	k y1 r b i0 s k aer0
-Kürbiskären	k y1 r b i0 s k aer0 ax0 n
-Kürbiskäre	k y1 r b i0 s k aer0 ax0
+Kürbiskären	k y1 r b i0 s k aer0 r ax0 n
+Kürbiskäre	k y1 r b i0 s k aer0 r ax0
 Kürbiszopp	k y1 r b i0 s ts o0 p
 Kürbiszoppen	k y1 r b i0 s ts o0 p ax0 n
 Kürbiszoppe	k y1 r b i0 s ts o0 p ax0
@@ -34870,7 +34723,7 @@ laanschtbrénge	l aa1 n sh t b r e0 ng ax0
 laanschtbruecht	l aa1 n sh t b r ue0 ch t
 laanschteneefueren	l aa0 n zh d ax0 n ee1 f uer0 r ax0 n
 laanschteneefuere	l aa0 n zh d ax0 n ee1 f uer0 r ax0
-laanschteneegefuer	l aa0 n zh d ax0 n ee1 zz ax0 f uer0
+laanschteneegefuer	l aa0 n zh d ax0 n ee1 g ax0 f uer0
 laanschteneegoen	l aa0 n zh d ax0 n ee1 g oo0 ax0 n
 laanschteneegoe	l aa0 n zh d ax0 n ee1 g oo0 ax0
 laanschteneegaang	l aa0 n zh d ax0 n ee1 g aa0 ng
@@ -34887,7 +34740,7 @@ laanschtfléien	l aa1 n sh t f l ei0 ax0 n
 laanschtfléie	l aa1 n sh t f l ei0 ax0
 laanschtfueren	l aa1 n sh t f uer0 r ax0 n
 laanschtfuere	l aa1 n sh t f uer0 r ax0
-laanschtgefuer	l aa1 n sh t zz ax0 f uer0
+laanschtgefuer	l aa1 n sh t g ax0 f uer0
 laanschtgoen	l aa1 n sh t g oo0 ax0 n
 laanschtgoe	l aa1 n sh t g oo0 ax0
 goung	g o1 w ng
@@ -34897,16 +34750,16 @@ laanschtkomme	l aa1 n sh t k o0 m ax0
 laanschtkomm	l aa1 n sh t k o0 m
 laanschtlafen	l aa1 n sh t l aa0 f ax0 n
 laanschtlafe	l aa1 n sh t l aa0 f ax0
-laanschtgelaf	l aa1 n sh t zz ax0 l a0 f
+laanschtgelaf	l aa1 n sh t g ax0 l a0 f
 laanschtloossen	l aa1 n sh t l oo0 s ax0 n
 laanschtloosse	l aa1 n sh t l oo0 s ax0
-laanschtgelooss	l aa1 n sh t zz ax0 l oo0 s
+laanschtgelooss	l aa1 n sh t g ax0 l oo0 s
 laanschtrennen	l aa1 n sh t r ae0 n ax0 n
 laanschtrenne	l aa1 n sh t r ae0 n ax0
 laanschtgerannt	l aa1 n sh t zz ae0 r a0 n t
 laanschtschécken	l aa1 n sh t sh e0 k ax0 n
 laanschtschécke	l aa1 n sh t sh e0 k ax0
-laanschtgeschéckt	l aa1 n sh t zz ax0 sh e0 k t
+laanschtgeschéckt	l aa1 n sh t g ax0 sh e0 k t
 laanschtschëdden	l aa1 n sh t sh ax0 d ax0 n
 laanschtschëdde	l aa1 n sh t sh ax0 d ax0
 laanschtgeschott	l aa1 n sh t zz ax0 sh o0 t
@@ -34928,8 +34781,8 @@ Laatschen	l aa1 t sh ax0 n
 Laatsche	l aa1 t sh ax0
 labber	l a1 b er0
 Label	l ei1 b ax0 l
-Labelen	l a1 b ax0 l ax0 n
-Labele	l a1 b ax0 l ax0
+Labelen	l ei1 b ax0 l ax0 n
+Labele	l ei1 b ax0 l ax0
 Laberenten	l a0 b ax0 r ae1 n t ax0 n
 Laberente	l a0 b ax0 r ae1 n t ax0
 labil	l a0 b i1 l
@@ -34999,8 +34852,8 @@ lacker	l a1 k er0
 lackers	l a1 k er0 s
 lackert	l a1 k er0 t
 Lacune	l a0 k y1 n
-Lacunnen	l a0 k u1 n n
-Lacunne	l a0 k u1 n
+Lacunnen	l a0 k y1 n ax0 n
+Lacunne	l a0 k y1 n ax0
 lädéieren	l e0 d ei1 ax0 r ax0 n
 lädéiere	l e0 d ei1 ax0 r ax0
 lädéier	l e0 d ei1 er0
@@ -35206,7 +35059,7 @@ Landwirtschaftspolitik	l a1 n t v i0 r t sh a0 f ts p o0 l i0 t i0 k
 Landwirtschaftspoliticken	l a1 n t v i0 r t sh a0 f ts p o0 l i0 t i0 k ax0 n
 Landwirtschaftspoliticke	l a1 n t v i0 r t sh a0 f ts p o0 l i0 t i0 k ax0
 Langage	l an1 g aa0 sh
-Langagen	l an1 g aa0 sh n
+Langagen	l an1 g aa0 zh ax0 n
 Langagë	l an1 g aa0 sh
 Längegrad	l ae1 ng ax0 g r aa0 t
 Längegraden	l ae1 ng ax0 g r aa0 d ax0 n
@@ -35262,8 +35115,8 @@ lanters	l a1 n t er0 s
 lantert	l a1 n t er0 t
 Lanthan	l a0 n t aa1 n
 Lanthanoid	l a0 n t h a0 n o0 ii1 t
-Lanthanoide	l a1 n t h a0 n o0 d ax0
-Lanthanoiden	l a1 n t h a0 n o0 d ax0 n
+Lanthanoide	l a1 n t h a0 n o0 ii1 d ax0
+Lanthanoiden	l a1 n t h a0 n o0 ii1 d ax0 n
 Lanz	l a1 n ts
 Lanzen	l a1 n ts ax0 n
 Lanze	l a1 n ts ax0
@@ -35297,10 +35150,10 @@ Laptoppe	l ae1 p t o0 p ax0
 large	l a1 r sh
 Larifari	l aa0 r i0 f aa1 r ii0
 Laryngite	l a0 r in0 zh i1 t
-Laryngitten	l a0 r in0 zh i1 t n
-Laryngitte	l a0 r in0 zh i1 t
+Laryngitten	l a0 r in0 zh i1 t ax0 n
+Laryngitte	l a0 r in0 zh i1 t ax0
 Lasagne	l a0 z a1 nh
-Lasagnen	l a0 z a1 nh n
+Lasagnen	l a0 z a1 nh ax0 n
 Lasagnë	l a0 z a1 nh
 Lasauvage	l a0 s oo1 v aa0 sh
 läschen	l ae1 sh ax0 n
@@ -35318,18 +35171,18 @@ laséier	l a0 z ei1 er0
 laséiers	l a0 z ei1 er0 s
 laséiert	l a0 z ei1 er0 t
 Laser	l ei1 z er0
-Laseren	l a1 z ax0 r ax0 n
-Lasere	l a1 z ax0 r ax0
+Laseren	l ei1 z ax0 r ax0 n
+Lasere	l ei1 z ax0 r ax0
 Laser	l aa1 z er0
 Laserbehandlung	l ei1 z er0 b ax0 h a0 n d l u0 ng
 Laserbehandlungen	l ei1 z er0 b ax0 h a0 n d l u0 ng ax0 n
 Laserbehandlunge	l ei1 z er0 b ax0 h a0 n d l u0 ng ax0
 laseren	l ei1 z ax0 r ax0 n
 lasere	l ei1 z ax0 r ax0
-gelasert	g ax0 l aa1 z er0 t
+gelasert	g ax0 l ei1 z er0 t
 laser	l aa1 z er0
 lasers	l aa1 z er0 s
-lasert	l aa1 z er0 t
+lasert	l ei1 z er0 t
 lass	l a1 s
 lasse	l a1 s ax0
 Lassenen	l a1 s ax0 n ax0 n
@@ -35354,7 +35207,7 @@ lasshu	l a1 s h u0
 lassgehat	l a1 s zz ax0 h a0 t
 lasskappen	l a1 s k a0 p ax0 n
 lasskappe	l a1 s k a0 p ax0
-lassgekappt	l a1 s zz ax0 k a0 p t
+lassgekappt	l a1 s g ax0 k a0 p t
 lassklappen	l a1 s k l a0 p ax0 n
 lassklappe	l a1 s k l a0 p ax0
 lasskommen	l a1 s k o0 m ax0 n
@@ -35362,7 +35215,7 @@ lasskomme	l a1 s k o0 m ax0
 lasskomm	l a1 s k o0 m
 lasskoppelen	l a1 s k o0 p ax0 l ax0 n
 lasskoppele	l a1 s k o0 p ax0 l ax0
-lassgekoppelt	l a1 s zz ax0 k o0 p ax0 l t
+lassgekoppelt	l a1 s g ax0 k o0 p ax0 l t
 lasskrämpen	l a1 s k r ae0 m p ax0 n
 lasskrämpe	l a1 s k r ae0 m p ax0
 lasskréien	l a1 s k r ei0 ax0 n
@@ -35373,23 +35226,23 @@ lassleeë	l a1 s l ee0 ax0
 lassleet	l a1 s l ee0 t
 lassloossen	l a1 s l oo0 s ax0 n
 lassloosse	l a1 s l oo0 s ax0
-lassgelooss	l a1 s zz ax0 l oo0 s
+lassgelooss	l a1 s g ax0 l oo0 s
 lassmaachen	l a1 s m aa0 xh ax0 n
 lassmaache	l a1 s m aa0 xh ax0
-lassgemaach	l a1 s zz ax0 m aa0 xh
-lassgemaacht	l a1 s zz ax0 m aa0 xh t
+lassgemaach	l a1 s g ax0 m aa0 xh
+lassgemaacht	l a1 s g ax0 m aa0 xh t
 lassmarschéieren	l a1 s m a0 r sh ei0 ax0 r ax0 n
 lassmarschéiere	l a1 s m a0 r sh ei0 ax0 r ax0
 lassmarschéiert	l a1 s m a0 r sh ei0 er0 t
 lassrappen	l a1 s r a0 p ax0 n
 lassrappe	l a1 s r a0 p ax0
-lassgerappt	l a1 s zz ax0 r a0 p t
+lassgerappt	l a1 s g ax0 r a0 p t
 lassschrauwen	l a1 s sh r au0 v ax0 n
 lasssprengen	l a1 s sh p r ae0 ng ax0 n
 lasssprenge	l a1 s sh p r ae0 ng ax0
 lasswéckelen	l a1 s v e0 k ax0 l ax0 n
 lasswéckele	l a1 s v e0 k ax0 l ax0
-lassgewéckelt	l a1 s zz ax0 v e0 k ax0 l t
+lassgewéckelt	l a1 s g ax0 v e0 k ax0 l t
 lasszéien	l a1 s ts ei0 ax0 n
 lasszéie	l a1 s ts ei0 ax0
 lästeg	l ae1 s t ax0 ch
@@ -35404,8 +35257,8 @@ Lastik	l a1 s t i0 k
 Lastiken	l a1 s t i0 k ax0 n
 Lastike	l a1 s t i0 k ax0
 Lasur	l a0 z uer1
-Lasuren	l a0 z uu1 ax0 n
-Lasure	l a0 z uu1 ax0
+Lasuren	l a0 z uu1 r ax0 n
+Lasure	l a0 z uu1 r ax0
 Lat	l aa1 t
 Late	l aa1 t ax0
 Laten	l aa1 t ax0 n
@@ -35502,10 +35355,10 @@ leckt	l ae1 k t
 lecker	l ae1 k er0
 leckerer	l ae1 k ax0 r er0
 Leckerli	l ae1 k er0 l ii0
-Leckerlien	l ae1 k er0 l ie0 n
-Leckerlie	l ae1 k er0 l ie0
+Leckerlien	l ae1 k er0 l ii0 ax0 n
+Leckerlie	l ae1 k er0 l ii0 ax0
 Lecture	l ae1 k t yy0 r
-Lecturen	l ae1 k t yy0 r n
+Lecturen	l ae1 k t yy0 r ax0 n
 Lecturë	l ae1 k t u0 r
 Lee	l ee1
 Leed	l ee1 t
@@ -35579,7 +35432,7 @@ Legend	l e0 zh ae1 n t
 Legenden	l e0 zh ae1 n d ax0 n
 Legende	l e0 zh ae1 n d ax0
 legendär	l e0 zh ae0 n d aer1
-legendäre	l e0 zh ae0 n d aer1 ax0
+legendäre	l e0 zh ae0 n d aer1 r ax0
 legiferéieren	l e0 zh i0 f e0 r ei1 ax0 r ax0 n
 legiferéiere	l e0 zh i0 f e0 r ei1 ax0 r ax0
 legiferéier	l e0 zh i0 f e0 r ei1 er0
@@ -35810,8 +35663,8 @@ Lëns	l ax1 n s
 Lënse	l ax1 n z ax0
 Lënsen	l ax1 n z ax0 n
 Lënsebulli	l ax0 n z ax0 b u1 l ii0
-Lënsebullien	l ax0 n z ax0 b u1 l ie0 n
-Lënsebullie	l ax0 n z ax0 b u1 l ie0
+Lënsebullien	l ax0 n z ax0 b u1 l ii0 ax0 n
+Lënsebullie	l ax0 n z ax0 b u1 l ii0 ax0
 Lënsenzopp	l ax0 n z ax0 n ts o1 p
 Lënsenzoppen	l ax0 n z ax0 n ts o1 p ax0 n
 Lënsenzoppe	l ax0 n z ax0 n ts o1 p ax0
@@ -35954,10 +35807,10 @@ Liblingsschrëftstellerin	l ii1 p l i0 ng s sh r ax0 f t sh t ae0 l ax0 r i0 n
 Liblingsschrëftstellerinnen	l ii1 p l i0 ng s sh r ax0 f t sh t ae0 l ax0 r i0 n ax0 n
 Liblingsschrëftstellerinne	l ii1 p l i0 ng s sh r ax0 f t sh t ae0 l ax0 r i0 n ax0
 Libraire	l i0 b r aae1 r
-Librairen	l i0 b r aae1 r n
+Librairen	l i0 b r aae1 r ax0 n
 Librairë	l i0 b r aae1 r
 Librairie	l i0 b r aae0 r ii1
-Librairien	l i0 b r aae0 r ii1 n
+Librairien	l i0 b r aae0 r ii1 ax0 n
 Librairië	l i0 b r aae0 r ii1 ax1
 Libyen	l ii1 b ie0 n
 Libye	l ii1 b ie0
@@ -35966,13 +35819,13 @@ Libyerin	l ii1 b j ax0 r i0 n
 Libyerinnen	l ii1 b j ax0 r i0 n ax0 n
 Libyerinne	l ii1 b j ax0 r i0 n ax0
 Licence	l i0 s an1 s
-Licencen	l i0 s an1 s n
+Licencen	l i0 s an1 s ax0 n
 Licencë	l i0 s an1 s
 lichen	l i1 ch ax0 n
 liche	l i1 ch ax0
 gelicht	g ax0 l i1 ch t
 lich	l i1 ch
-lichs	l i1 k s
+lichs	l i1 ch s
 licht	l i1 ch t
 Lidd	l i1 t
 Lidder	l i1 d er0
@@ -36172,7 +36025,7 @@ geliicht	g ax0 l ii1 ch t
 liichts	l ii1 ch t s
 liichtfalen	l ii1 ch t f aa0 l ax0 n
 liichtfale	l ii1 ch t f aa0 l ax0
-liichtgefall	l ii1 ch t zz ax0 f a0 l
+liichtgefall	l ii1 ch t g ax0 f a0 l
 Liichtfank	l ii1 ch t f a0 ng k
 Liichtfanken	l ii1 ch t f a0 ng k ax0 n
 Liichtfanke	l ii1 ch t f a0 ng k ax0
@@ -36192,7 +36045,7 @@ Like	l ai1 k
 Likë	l i1 k
 Liken	l ai1 k n
 liken	l ai1 k ax0 n
-likë	l i1 k ax0
+likë	l ai1 k ax0
 geliked	g ax0 l ai1 k ax0 t
 geliket	g ax0 l ai1 k ax0 t
 like	l ai1 k ax0
@@ -36209,7 +36062,7 @@ Limitatioun	l i0 m i0 t a0 s j o1 w n
 Limitatiounen	l i0 m i0 t a0 s j o1 w n ax0 n
 Limitatioune	l i0 m i0 t a0 s j o1 w n ax0
 Limite	l i0 m i1 t
-Limitten	l i0 m i1 t n
+Limitten	l i0 m i1 t ax0 n
 Limitte	l i0 m i1 t
 limitéieren	l i0 m i0 t ei1 ax0 r ax0 n
 limitéiere	l i0 m i0 t ei1 ax0 r ax0
@@ -36225,8 +36078,8 @@ Limoun	l i0 m o1 w n
 Limounen	l i0 m o1 w n ax0 n
 Limoune	l i0 m o1 w n ax0
 Limousine	l i0 m u0 z i1 n
-Limousinnen	l i0 m u0 z i1 n n
-Limousinne	l i0 m u0 z i1 n
+Limousinnen	l i0 m u0 z i1 n ax0 n
+Limousinne	l i0 m u0 z i1 n ax0
 Lineal	l i0 n e0 aa1 l
 Linealen	l i0 n e0 aa1 l ax0 n
 Lineale	l i0 n e0 aa1 l ax0
@@ -36269,7 +36122,7 @@ Literen	l i1 t ax0 r ax0 n
 literaresch	l i0 t ax0 r aa1 r ax0 sh
 literareschen	l i0 t ax0 r aa1 r ax0 sh ax0 n
 Literatur	l i0 t e0 r a0 t uer1
-Literaturen	l i0 t e0 r a0 t uu1 ax0 n
+Literaturen	l i0 t e0 r a0 t uu1 r ax0 n
 Literature	l i0 t e0 r a0 t uu1 ax0
 Literatursprooch	l i0 t e0 r a0 t uer1 sh p r oo0 xh
 Literaturunterrecht	l i0 t ax0 r a0 t uer1 u0 n t ax0 r e0 ch t
@@ -36285,13 +36138,13 @@ Litfasssaile	l i1 t f a0 s z ai0 l ax0
 Litfasssailen	l i1 t f a0 s z ai0 l ax0 n
 Lithium	l ii1 ts j u0 m
 Litti	l i1 t ii0
-Littien	l i1 t ie0 n
-Littie	l i1 t ie0
+Littien	l i1 t ii0 ax0 n
+Littie	l i1 t ii0 ax0
 liturgesch	l i0 t u1 r g ax0 sh
 liturgesche	l i0 t u1 r g ax0 sh ax0
 liturgeschen	l i0 t u1 r g ax0 sh ax0 n
 Liturgie	l i0 t u0 r zz ii1
-Liturgien	l i0 t u0 r zz ii1 n
+Liturgien	l i0 t u0 r zz ii1 ax0 n
 Liturgië	l i0 t u0 r zz ii1 ax1
 live	l ai1 f
 livestream	l ai1 v s t r ii0 m
@@ -36321,7 +36174,7 @@ Liwwerschäin	l i1 v er0 sh aei0 n
 Liwwerschäi	l i1 v er0 sh aei0
 Liwwerschäiner	l i1 v er0 sh aei0 n er0
 Liwwerservice	l i1 v er0 s aae0 r v i0 s
-Liwwerservicer	l i1 v er0 s aae0 r v i0 s
+Liwwerservicer	l i1 v er0 s aae0 r v i0 s er0
 Liwwerservicë	l i1 v er0 s aae0 r v i0 s
 Liwwerung	l i1 v ax0 r u0 ng
 Liwwerungen	l i1 v ax0 r u0 ng ax0 n
@@ -36357,14 +36210,14 @@ Lockerung	l o1 k ax0 r u0 ng
 Lockerungen	l o1 k ax0 r u0 ng ax0 n
 Lockerunge	l o1 k ax0 r u0 ng ax0
 Lodge	l oo1 t sh
-Lodgen	l oo1 t sh n
+Lodgen	l oo1 d zh ax0 n
 Lodgë	l oo1 t sh
 Loft	l o1 f t
 Loftball	l o1 f t b a0 l
 Loftbäll	l o1 f t b ae0 l
 Loftballon	l o1 f t b a0 l on0
-Loftballonen	l o1 f t b a0 l oo0 ax0 n
-Loftballone	l o1 f t b a0 l oo0 ax0
+Loftballonen	l o1 f t b a0 l on0 ax0 n
+Loftballone	l o1 f t b a0 l on0 ax0
 Loftblos	l o1 f t b l oo0 s
 Loftblosen	l o1 f t b l oo0 z ax0 n
 Loftblose	l o1 f t b l oo0 z ax0
@@ -36378,7 +36231,7 @@ Loftpompel	l o1 f t p o0 m p ax0 l
 Loftpompelen	l o1 f t p o0 m p ax0 l ax0 n
 Loftpompele	l o1 f t p o0 m p ax0 l ax0
 Loge	l oo1 sh
-Logen	l oo1 sh n
+Logen	l oo1 zh ax0 n
 Logë	l oo1 sh
 logéieren	l oo0 zh ei1 ax0 r ax0 n
 logéiere	l oo0 zh ei1 ax0 r ax0
@@ -36423,7 +36276,7 @@ Lokal	l o1 k aa0 l
 Lokaler	l o1 k aa0 l er0
 lokal	l o1 k aa0 l
 Lokalanästhesie	l o0 k aa1 l a0 n ae0 s t e0 z ii0
-Lokalanästhesien	l o0 k aa1 l a0 n ae0 s t e0 z ii0 n
+Lokalanästhesien	l o0 k aa1 l a0 n ae0 s t e0 z ii0 ax0 n
 Lokalanästhesië	l o0 k aa1 l a0 n ae0 s t e0 z ii0 ax1
 Lokalekipp	l o1 k aa0 l e0 k i0 p
 Lokalekippen	l o1 k aa0 l e0 k i0 p ax0 n
@@ -36451,7 +36304,7 @@ Lokomotivführerin	l o0 k o0 m o0 t ii1 f yy0 r ax0 r i0 n
 Lokomotivfürer	l o0 k o0 m o0 t ii1 f yy0 r er0
 Lokomotivfürerin	l o0 k o0 m o0 t ii1 f yy0 r ax0 r i0 n
 Lombalgie	l o0 m b a0 l zh ii1
-Lombalgien	l o0 m b a0 l zh ii1 n
+Lombalgien	l o0 m b a0 l zh ii1 ax0 n
 Lombalgië	l o0 m b a0 l zh ii1 ax1
 Lomp	l o1 m p
 Lompe	l o1 m p ax0
@@ -36497,7 +36350,7 @@ Lotioune	l o0 s j o1 w n ax0
 Lotissement	l o0 t i0 s ax0 m ae1 n t
 Lotissementer	l o0 t i0 s ax0 m ae1 n t er0
 Lotterie	l o0 t ax0 r ii1
-Lotterien	l o0 t ax0 r ii1 n
+Lotterien	l o0 t ax0 r ii1 ax0 n
 Lotterië	l o0 t ax0 r ii1 ax1
 Lotterieslous	l o0 t ax0 r ii1 s l o0 w s
 Lotterieslousen	l o0 t ax0 r ii1 s l o0 w z ax0 n
@@ -36508,7 +36361,7 @@ Lottoe	l o1 t oo0 ax0
 Lou	l o1 w
 louche	l u1 sh
 Louche	l u1 sh
-Louchen	l u1 sh n
+Louchen	l u1 sh ax0 n
 Louchë	l u1 sh
 Louder	l o1 w d er0
 Louderen	l o1 w d ax0 r ax0 n
@@ -36629,7 +36482,7 @@ lutsch	l u1 t sh
 lutschs	l u1 t sh s
 lutscht	l u1 t sh t
 Lutte	l y1 t
-Lutten	l y1 t n
+Lutten	l y1 t ax0 n
 Luttë	l y1 t
 Luucht	l uu1 xh t
 Luuchten	l uu1 xh t ax0 n
@@ -36678,7 +36531,7 @@ lynchen	l i1 n ch ax0 n
 lynche	l i1 n ch ax0
 gelyncht	g ax0 l i1 n ch t
 lynch	l i1 n ch
-lynchs	l i1 n k s
+lynchs	l i1 n ch s
 lyncht	l i1 n ch t
 Lyoner	l i1 oo0 n er0
 lyresch	l ii1 r ax0 sh
@@ -36752,8 +36605,8 @@ Madagassin	m a0 d a1 g a0 s i0 n
 Madagassinnen	m a0 d a1 g a0 s i0 n ax0 n
 Madagassinne	m a0 d a1 g a0 s i0 n ax0
 Madame	m a0 d a1 m
-Madammen	m a0 d a1 m n
-Madamme	m a0 d a1 m
+Madammen	m a0 d a1 m ax0 n
+Madamme	m a0 d a1 m ax0
 Madamm	m a0 d a1 m
 Madämmchen	m a1 d ae0 m ch ax0 n
 Madämmche	m a1 d ae0 m ch ax0
@@ -36798,8 +36651,8 @@ Magistratin	m a0 zh i0 s t r aa1 t i0 n
 Magistratinnen	m a0 zh i0 s t r aa1 t i0 n ax0 n
 Magistratinne	m a0 zh i0 s t r aa1 t i0 n ax0
 Magistratur	m a0 g i0 s t r a0 t uer1
-Magistraturen	m a0 g i0 s t r a0 t uu1 ax0 n
-Magistrature	m a0 g i0 s t r a0 t uu1 ax0
+Magistraturen	m a0 g i0 s t r a0 t uu1 r ax0 n
+Magistrature	m a0 g i0 s t r a0 t uu1 r ax0
 Magma	m a1 g m aa0
 Magnéit	m a0 g n ei1 t
 Magnéiter	m a0 g n ei1 t er0
@@ -36838,14 +36691,12 @@ mäin	m aei1 n
 mäi	m aei1
 mäint	m aei1 n t
 Maintenance	m in1 t ax0 n an0 s
-Maintenancen	m in1 t ax0 n an0 s n
+Maintenancen	m in1 t ax0 n an0 s ax0 n
 Maintenancë	m in1 t ax0 n an0 s
 Mais	m ai1 s
 Maisch	m ai1 sh
-Maischen	m ai1 sh ax0 n
-Maische	m ai1 sh ax0
+Maische	m ai1 s j ax0
 Maischen	m ai1 s j ax0 n
-Maische	m ai1 s
 Maisercher	m ai1 z ch er0
 Maisfal	m ai1 s f aa0 l
 Maisfalen	m ai1 s f aa0 l ax0 n
@@ -36888,8 +36739,8 @@ Makadamm	m a0 k a0 d a1 m
 Make-up	m ei0 g a1 p
 Makeup	m ei0 g a1 p
 Makkaroni	m a0 k a0 r oo1 n ii0
-Makkaronien	m a0 k a0 r oo1 n ie0 n
-Makkaronie	m a0 k a0 r oo1 n ie0
+Makkaronien	m a0 k a0 r oo1 n ii0 ax0 n
+Makkaronie	m a0 k a0 r oo1 n ii0 ax0
 Makréil	m a0 k r ei1 l
 Makréilen	m a0 k r ei1 l ax0 n
 Makréile	m a0 k r ei1 l ax0
@@ -36927,7 +36778,7 @@ maltraitéieren	m a0 l t r aae0 t ei1 ax0 r ax0 n
 maltraitéiere	m a0 l t r aae0 t ei1 ax0 r ax0
 maltraitéier	m a0 l t r aae0 t ei1 er0
 maltraitéiers	m a0 l t r aae0 t ei1 er0 s
-maltraitéiert	m a0 l t r e0 t ei1 er0 t
+maltraitéiert	m a0 l t r aae0 t ei1 er0 t
 Malz	m a1 l ts
 Mam	m aa1 m
 Mamen	m aa1 m ax0 n
@@ -36965,34 +36816,32 @@ Mammesproochlerin	m a1 m ax0 sh p r oo0 xh l ax0 r i0 n
 Mammesproochlerinnen	m a1 m ax0 sh p r oo0 xh l ax0 r i0 n ax0 n
 Mammesproochlerinne	m a1 m ax0 sh p r oo0 xh l ax0 r i0 n ax0
 Mammografie	m a0 m o0 g r a0 f ii1
-Mammografien	m a0 m o0 g r a0 f ii1 n
+Mammografien	m a0 m o0 g r a0 f ii1 ax0 n
 Mammografië	m a0 m o0 g r a0 f ii1 ax1
 Mammographie	m a0 m o0 g r a0 f ii1
-Mammographien	m a0 m o0 g r a0 f ii1 n
+Mammographien	m a0 m o0 g r a0 f ii1 ax0 n
 Mammographië	m a0 m o0 g r a0 f ii1 ax1
 mammreg	m a1 m r ax0 ch
 Management	m ae1 n ae0 d zh m ax0 n t
-Management	m ae1 n ae0 d zh m ax0
 managen	m ae1 n ax0 d zh ax0 n
-managë	m ae1 n a0 d
+managë	m ae1 n ax0 d zh ax0
 gemanaged	g ax0 m ae1 n ax0 d t
 gemanaget	g ax0 m ae1 n ax0 d t
 manage	m ae1 n ax0 d
-managen	m ae1 n ax0 d zh
 manages	m ae1 n ax0 d s
 managet	m ae1 n ax0 d t
 Manager	m ae1 n ax0 d zh er0
 Managerin	m ae1 n ax0 d zh ax0 r i0 n
-Managerinnen	m ae1 n ax0 d zh ax0 r ax0 n
-Managerinne	m ae1 n ax0 d zh ax0 r ax0
+Managerinnen	m ae1 n ax0 d zh ax0 r i0 n ax0 n
+Managerinne	m ae1 n ax0 d zh ax0 r i0 n ax0
 Manchette	m an1 sh ae0 t
 Manchettë	m an1 sh ae0 t
-Manchetten	m an1 sh ae0 t n
+Manchetten	m an1 sh ae0 t ax0 n
 Manchettëknapp	m an1 sh ae0 t ax0 k n a0 p
 Manchettëknäpp	m an1 sh ae0 t ax0 k n ae0 p
 Mandarine	m an1 d aa0 r i0 n
-Mandarinnen	m an1 d aa0 r i0 n n
-Mandarinne	m an1 d aa0 r i0 n
+Mandarinnen	m an1 d aa0 r i0 n ax0 n
+Mandarinne	m an1 d aa0 r i0 n ax0
 Mandarinint	m a0 n d a0 r i1 n i0 n t
 Mandarininten	m a0 n d a0 r i1 n i0 n t ax0 n
 Mandarininte	m a0 n d a0 r i1 n i0 n t ax0
@@ -37031,7 +36880,7 @@ Mängel	m ae1 ng ax0 l
 Mango	m a1 ng g oo0
 maniabel	m a0 n j aa1 b ax0 l
 Manie	m a0 n ii1
-Manien	m a0 n ii1 n
+Manien	m a0 n ii1 ax0 n
 Manië	m a0 n ii1 ax1
 manifest	m a0 n i0 f ae1 s t
 Manifest	m a0 n i0 f ae1 s t
@@ -37058,7 +36907,7 @@ Manipulatioun	m a0 n i0 p u0 l a0 s j o1 w n
 Manipulatiounen	m a0 n i0 p u0 l a0 s j o1 w n ax0 n
 Manipulatioune	m a0 n i0 p u0 l a0 s j o1 w n ax0
 Manipulatrice	m a0 n i0 p y0 l a0 t r i1 s
-Manipulatricen	m a0 n i0 p y0 l a0 t r i1 s n
+Manipulatricen	m a0 n i0 p y0 l a0 t r i1 s ax0 n
 Manipulatricë	m a0 n i0 p y0 l a0 t r i1 s
 manipuléieren	m a0 n i0 p u0 l ei1 ax0 r ax0 n
 manipuléiere	m a0 n i0 p u0 l ei1 ax0 r ax0
@@ -37083,8 +36932,8 @@ Männerkammerchouer	m ae1 n er0 k a0 m er0 k o0 w er0
 Männerkammerchéier	m ae1 n er0 k a0 m er0 k ei0 er0
 mannerwäerteg	m a1 n er0 v aer0 t ax0 ch
 Männi	m ae1 n ii0
-Männien	m ae1 n ie0 n
-Männie	m ae1 n ie0
+Männien	m ae1 n ii0 ax0 n
+Männie	m ae1 n ii0 ax0
 männlech	m ae1 n l ax0 ch
 Männlechkeet	m ae1 n l ax0 ch k ee0 t
 mannst	m a1 n s t
@@ -37101,7 +36950,7 @@ manövréier	m a0 n yy0 v r ei1 er0
 manövréiers	m a0 n yy0 v r ei1 er0 s
 manövréiert	m a0 n yy0 v r ei1 er0 t
 Mansarde	m an1 s a0 r t
-Mansarden	m an1 s a0 r t n
+Mansarden	m an1 s a0 r d ax0 n
 Mansardë	m an1 s a0 r t
 Mansardesfënster	m an0 s aa0 r ts f ax1 n s t er0
 Mansardesfënsteren	m an0 s aa0 r ts f ax1 n s t ax0 r ax0 n
@@ -37118,8 +36967,7 @@ Mantelméiwen	m a1 n t ax0 l m ei0 v ax0 n
 Mantelméiwe	m a1 n t ax0 l m ei0 v ax0
 Manternach	m a1 n t er0 n a0 xh
 manuell	m a0 n u0 ae1 l
-manuell	m a0 n u0 ae1
-manuellen	m a0 n u0 ae1 ax0 n
+manuellen	m a0 n u0 ae1 l ax0 n
 Manung	m aa1 n u0 ng
 Manungen	m aa1 n u0 ng ax0 n
 Manunge	m aa1 n u0 ng ax0
@@ -37134,17 +36982,17 @@ Mäppchen	m ae1 p ch ax0 n
 Mäppche	m ae1 p ch ax0
 Maquette	m a1 k ae0 t
 Maquettë	m a1 k ae0 t
-Maquetten	m a1 k ae0 t n
+Maquetten	m a1 k ae0 t ax0 n
 Maquillage	m a0 k i0 j aa1 sh
 maquilléieren	m a0 k i0 j ei1 ax0 r ax0 n
 maquilléiere	m a0 k i0 j ei1 ax0 r ax0
-maquilléier	m a0 k i0 j ei1 ax0
-maquilléiers	m a0 k i0 j ei1 ax0 s
-maquilléiert	m a0 k i0 j ei1 ax0 t
+maquilléier	m a0 k i0 j ei1 er0
+maquilléiers	m a0 k i0 j ei1 er0 s
+maquilléiert	m a0 k i0 j ei1 er0 t
 mar	m aa1 r
 Marathon	m a1 r a0 t on0
-Marathonen	m a1 r a0 t oo0 ax0 n
-Marathone	m a1 r a0 t oo0 ax0
+Marathonen	m a1 r a0 t on0 ax0 n
+Marathone	m a1 r a0 t on0 ax0
 Marathonleefer	m a1 r a0 t on0 l ee0 f er0
 Marathonleeferin	m a1 r a0 t on0 l ee0 f ax0 r i0 n
 Marathonleeferinnen	m a1 r a0 t on0 l ee0 f ax0 r i0 n ax0 n
@@ -37158,7 +37006,7 @@ marbréiers	m a0 r b r ei1 er0 s
 marbréiert	m a0 r b r ei1 er0 t
 Marcassin	m a1 r k a0 s i0 n
 Marchandise	m a0 r sh an0 d ii1 s
-Marchandisen	m a0 r sh an0 d ii1 s n
+Marchandisen	m a0 r sh an0 d ii1 z ax0 n
 Marchandisë	m a0 r sh an0 d ii1 s
 Marché	m a1 r sh ee0
 Marchéen	m a1 r sh ee0 ax0 n
@@ -37177,7 +37025,7 @@ Märele	m aae1 r ax0 l ax0
 Margarine	m a0 r g a0 r i1 n
 Margarinn	m a0 r g a0 r i1 n
 Marge	m a1 r sh
-Margen	m a1 r sh n
+Margen	m a1 r zh ax0 n
 Margë	m a1 r sh
 marginal	m a0 r zz i0 n aa1 l
 marginale	m a0 r zz i0 n aa1 l ax0
@@ -37188,7 +37036,7 @@ marginaliséiers	m a0 r zz i0 n a0 l i0 z ei1 er0 s
 marginaliséiert	m a0 r zz i0 n a0 l i0 z ei1 er0 t
 Margréitchen	m aa0 g r ei1 t ch ax0 n
 Mariage	m a0 r i0 aa1 sh
-Mariagen	m a0 r i0 aa1 sh n
+Mariagen	m a0 r i0 aa1 zh ax0 n
 Mariagë	m a0 r i0 aa1 sh
 Mariendall	m a0 r ii1 ax0 n d a0 l
 Marihuana	m a0 r i0 j u0 aa1 n aa0
@@ -37261,8 +37109,8 @@ marshallesch	m a0 r sh a1 l ax0 sh
 Marshallinselen	m a1 r sh a0 l i0 n z ax0 l ax0 n
 Marshallinsele	m a1 r sh a0 l i0 n z ax0 l ax0
 Martinni	m a0 r t i1 n ii0
-Martinnien	m a0 r t i1 n ie0 n
-Martinnie	m a0 r t i1 n ie0
+Martinnien	m a0 r t i1 n ii0 ax0 n
+Martinnie	m a0 r t i1 n ii0 ax0
 Märtyrer	m aae1 r t i0 r er0
 Märtyrerin	m aae1 r t i0 r ax0 r i0 n
 Märtyrerinnen	m aae1 r t i0 r ax0 r i0 n ax0 n
@@ -37289,7 +37137,7 @@ Maschen	m a1 sh ax0 n
 Maschendrot	m a1 sh ax0 n d r oo0 t
 maschinell	m a0 sh i0 n ae1 l
 Maschinerie	m a0 sh i0 n ax0 r ii1
-Maschinerien	m a0 sh i0 n ax0 r ii1 n
+Maschinerien	m a0 sh i0 n ax0 r ii1 ax0 n
 Maschinerië	m a0 sh i0 n ax0 r ii1 ax1
 Maschinist	m a0 sh i0 n i1 s t
 Maschinisten	m a0 sh i0 n i1 s t ax0 n
@@ -37339,7 +37187,7 @@ Mass	m a1 s
 Masse	m a1 s ax0
 Massen	m a1 s ax0 n
 Massage	m a0 s aa1 sh
-Massagen	m a0 s aa1 sh n
+Massagen	m a0 s aa1 zh ax0 n
 Massagë	m a0 s aa1 sh
 Massaker	m a0 s a1 k er0
 Massakeren	m a0 s a1 k ax0 r ax0 n
@@ -37366,7 +37214,7 @@ Masseur	m a0 s ooe1 r
 Masseuren	m a0 s ooe1 r ax0 n
 Masseure	m a0 s ooe1 r ax0
 Masseuse	m a1 s yy0 s
-Masseusen	m a1 s yy0 s n
+Masseusen	m a1 s yy0 z ax0 n
 Masseusë	m a1 s yy0 s
 masseweis	m a1 s ax0 v ai0 s
 Massgewand	m a1 s g ax0 v a0 n t
@@ -37378,8 +37226,8 @@ Mast	m a1 s t
 Masten	m a1 s t ax0 n
 Maste	m a1 s t ax0
 Mastite	m a0 s t i1 t
-Mastitten	m a0 s t i1 t n
-Mastitte	m a0 s t i1 t
+Mastitten	m a0 s t i1 t ax0 n
+Mastitte	m a0 s t i1 t ax0
 Mastitt	m a0 s t i1 t
 Masturbatioun	m a0 s t u0 r b a0 s j o1 w n
 masturbéieren	m a0 s t u0 r b ei1 ax0 r ax0 n
@@ -37421,7 +37269,7 @@ Match	m ae1 t sh
 Matcher	m ae1 t sh er0
 matdeelen	m a1 t d ee0 l ax0 n
 matdeele	m a1 t d ee0 l ax0
-matgedeelt	m a1 t zz ax0 d ee0 l t
+matgedeelt	m a1 t g ax0 d ee0 l t
 Matdeelung	m a1 t d ee0 l u0 ng
 Matdeelungen	m a1 t d ee0 l u0 ng ax0 n
 Matdeelunge	m a1 t d ee0 l u0 ng ax0
@@ -37453,13 +37301,13 @@ Maternitéë	m a0 t aae1 r n i0 t ee0 ax1
 matfëmmen	m a1 t f ax0 m ax0 n
 matfëmme	m a1 t f ax0 m ax0
 Matfëmme	m a1 t f ax0 m ax0
-matgefëmmt	m a1 t zz ax0 f ax0 m t
+matgefëmmt	m a1 t g ax0 f ax0 m t
 matfillen	m a1 t f i0 l ax0 n
 matfille	m a1 t f i0 l ax0
-matgefillt	m a1 t zz ax0 f i0 l t
+matgefillt	m a1 t g ax0 f i0 l t
 matfueren	m a1 t f uer0 r ax0 n
 matfuere	m a1 t f uer0 r ax0
-matgefuer	m a1 t zz ax0 f uer0
+matgefuer	m a1 t g ax0 f uer0
 Matgefill	m a1 t g ax0 f i0 l
 Matgeshaff	m a1 t ch ax0 s h a0 f
 matginn	m a1 t g i0 n
@@ -37469,8 +37317,8 @@ matgoe	m a1 t g oo0 ax0
 matgaang	m a1 t g aa0 ng
 mathalen	m a1 t h aa0 l ax0 n
 mathale	m a1 t h aa0 l ax0
-matgehal	m a1 t zz ax0 h a0 l
-matgehalen	m a1 t zz ax0 h aa0 l ax0 n
+matgehal	m a1 t g ax0 h a0 l
+matgehalen	m a1 t g ax0 h aa0 l ax0 n
 Mathé	m a1 t ee0
 mathëllefen	m a1 t h ax0 l ax0 f ax0 n
 mathëllefe	m a1 t h ax0 l ax0 f ax0
@@ -37496,7 +37344,7 @@ mathuelen	m a1 t h ue0 l ax0 n
 mathuele	m a1 t h ue0 l ax0
 matgeholl	m a1 t zz ax0 h o0 l
 Matière	m a1 t j aae0 r
-Matièren	m a1 t j aae0 r n
+Matièren	m a1 t j aae0 r ax0 n
 Matièrë	m a1 t j aae0 r
 matiessen	m a1 d ie0 s ax0 n
 matiesse	m a1 d ie0 s ax0
@@ -37508,23 +37356,23 @@ matkréie	m a1 t k r ei0 ax0
 matkritt	m a1 t k r i0 t
 matlafen	m a1 t l aa0 f ax0 n
 matlafe	m a1 t l aa0 f ax0
-matgelaf	m a1 t zz ax0 l a0 f
+matgelaf	m a1 t g ax0 l a0 f
 Matleed	m a1 t l ee0 t
 matleedeg	m a1 t l ee0 d ax0 ch
 Matleefer	m a1 t l ee0 f er0
 matliwweren	m a1 t l i0 v ax0 r ax0 n
 matliwwere	m a1 t l i0 v ax0 r ax0
-matgeliwwert	m a1 t zz ax0 l i0 v er0 t
+matgeliwwert	m a1 t g ax0 l i0 v er0 t
 matmaachen	m a1 t m aa0 xh ax0 n
 matmaache	m a1 t m aa0 xh ax0
-matgemaach	m a1 t zz ax0 m aa0 xh
-matgemaacht	m a1 t zz ax0 m aa0 xh t
+matgemaach	m a1 t g ax0 m aa0 xh
+matgemaacht	m a1 t g ax0 m aa0 xh t
 Matmënsch	m a1 t m ax0 n sh
 Matmënschen	m a1 t m ax0 n sh ax0 n
 Matmënsche	m a1 t m ax0 n sh ax0
 matmëschen	m a1 t m ax0 sh ax0 n
 matmësche	m a1 t m ax0 sh ax0
-matgemëscht	m a1 t zz ax0 m ax0 sh t
+matgemëscht	m a1 t g ax0 m ax0 sh t
 matrappen	m a1 t r a0 p ax0 n
 matrappe	m a1 t r a0 p ax0
 matgerappt	m a1 t zz ax0 r a0 p t
@@ -37534,11 +37382,11 @@ Matrasse	m a1 t r a0 s ax0
 matrechnen	m a1 t r ae0 ch n ax0 n
 matrechne	m a1 t r ae0 ch n ax0
 Matrice	m a1 t r i0 s
-Matricen	m a1 t r i0 s n
+Matricen	m a1 t r i0 s ax0 n
 Matricë	m a1 t r i0 s
 Matricule	m a0 t r i0 k y1 l
-Matricullen	m a0 t r i0 k u1 l n
-Matriculle	m a0 t r i0 k u1 l
+Matricullen	m a0 t r i0 k y1 l ax0 n
+Matriculle	m a0 t r i0 k y1 l ax0
 Matrous	m a0 t r o1 w s
 Matrousen	m a0 t r o1 w z ax0 n
 Matrouse	m a0 t r o1 w z ax0
@@ -37556,10 +37404,10 @@ matsch	m a1 t sh
 Matsch	m a1 t sh
 matschaffen	m a1 t sh a0 f ax0 n
 matschaffe	m a1 t sh a0 f ax0
-matgeschafft	m a1 t zz ax0 sh a0 f t
+matgeschafft	m a1 t g ax0 sh a0 f t
 matschécken	m a1 t sh e0 k ax0 n
 matschécke	m a1 t sh e0 k ax0
-matgeschéckt	m a1 t zz ax0 sh e0 k t
+matgeschéckt	m a1 t g ax0 sh e0 k t
 mätscheg	m ae1 t sh ax0 ch
 matscheg	m a1 t sh ax0 ch
 matschëlleg	m a1 t sh ax0 l ax0 ch
@@ -37624,7 +37472,7 @@ Maulefen	m aeu1 l ax0 f ax0 n
 Maulefe	m aeu1 l ax0 f ax0
 maulen	m au1 l ax0 n
 maule	m au1 l ax0
-gemault	g ax0 m aeu1 l t
+gemault	g ax0 m au1 l t
 maul	m au1 l
 mauls	m au1 l s
 mault	m au1 l t
@@ -37701,7 +37549,6 @@ Mazoutstanken	m a0 z u1 ts t a0 ng k ax0 n
 Mazoutstanke	m a0 z u1 ts t a0 ng k ax0
 Mecanicien	m e0 k a0 n i1 s j in0
 Mecanicienne	m e0 k a0 n i1 s j ae0 n
-mech	m e1 ch
 mech	m ax1 ch
 mechanesch	m e0 ch aa1 n ax0 sh
 mechanesche	m e0 ch aa1 n ax0 sh ax0
@@ -37737,8 +37584,8 @@ Medail	m ax0 d ai1 l
 Medailen	m ax0 d ai1 l ax0 n
 Medaile	m ax0 d ai1 l ax0
 Medaillon	m ax1 d a0 j on0
-Medaillonen	m ax1 d a0 j oo0 ax0 n
-Medaillone	m ax1 d a0 j oo0 ax0
+Medaillonen	m ax1 d a0 j on0 ax0 n
+Medaillone	m ax1 d a0 j on0 ax0
 Medezin	m ax1 d ax0 ts i0 n
 medezinesch	m ax0 d ax0 ts i1 n ax0 sh
 medezinescht	m ax0 d ax0 ts i1 n ax0 sh t
@@ -37754,7 +37601,7 @@ Mediatioun	m e0 d i0 a0 s j o1 w n
 Mediatiounen	m e0 d i0 a0 s j o1 w n ax0 n
 Mediatioune	m e0 d i0 a0 s j o1 w n ax0
 Mediatrice	m e0 d i0 a0 t r i1 s
-Mediatricen	m e0 d i0 a0 t r i1 s n
+Mediatricen	m e0 d i0 a0 t r i1 s ax0 n
 Mediatricë	m e0 d i0 a0 t r i1 s
 Medikament	m ee0 d i0 k a0 m ae1 n t
 Medikamenter	m ee0 d i0 k a0 m ae1 n t er0
@@ -37777,7 +37624,7 @@ Meederchersnumm	m ee1 d er0 ch er0 s n u0 m
 Meederchersnimm	m ee1 d er0 ch er0 s n i0 m
 Meedercherstoilette	m ee1 d ax0 ch er0 s t w a0 l ae0 t
 Meederchersvestiaire	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r
-Meederchersvestiairen	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r n
+Meederchersvestiairen	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r ax0 n
 Meederchersvestiairë	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r
 Meederchersvestiär	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r
 Meederchersvestiären	m ee1 d ax0 ch er0 s v ae0 s t j aae0 r ax0 n
@@ -37791,7 +37638,7 @@ Meenung	m ee1 n u0 ng
 Meenungen	m ee1 n u0 ng ax0 n
 Meenunge	m ee1 n u0 ng ax0
 Meeréischen	m ee1 r ei0 s j ax0 n
-Meeréische	m ee1 r ei0 s
+Meeréische	m ee1 r ei0 s j ax0
 Meeréisercher	m ee1 r ei0 z ch er0
 Meerzal	m ear1 ts aa0 l
 Mees	m ee1 s
@@ -37987,7 +37834,7 @@ Melodica	m e0 l oo1 d i0 k aa0
 Melodicaen	m e0 l oo1 d i0 k aa0 ax0 n
 Melodicae	m e0 l oo1 d i0 k aa0 ax0
 Melodie	m ax0 l o0 d ii1
-Melodien	m ax0 l o0 d ii1 n
+Melodien	m ax0 l o0 d ii1 ax0 n
 Melodië	m ax0 l o0 d ii1 ax1
 Meloun	m ax0 l o1 w n
 Melounen	m ax0 l o1 w n ax0 n
@@ -38020,7 +37867,6 @@ Membran	m ae0 m b r aa1 n
 Membranen	m ae0 m b r aa1 n ax0 n
 Membrane	m ae0 m b r aa1 n ax0
 Memoire	m ee0 m w aa1 r
-Memoire	m ee1 m w aa0 r
 Memoiren	m ee0 m w aa1 r ax0 n
 memorabel	m e0 m o0 r aa1 b ax0 l
 memorabelen	m e0 m o0 r aa1 b ax0 l ax0 n
@@ -38029,14 +37875,14 @@ Memoriallen	m ee0 m oo0 r j a1 l ax0 n
 Memorialle	m ee0 m oo0 r j a1 l ax0
 Menace	m ax0 n a1 s
 Menacë	m ax0 n a1 s
-Menacen	m ax0 n a1 s n
+Menacen	m ax0 n a1 s ax0 n
 menacéieren	m ax0 n a0 s ei1 ax0 r ax0 n
 menacéiere	m ax0 n a0 s ei1 ax0 r ax0
 menacéier	m ax0 n a0 s ei1 er0
 menacéiers	m ax0 n a0 s ei1 er0 s
 menacéiert	m ax0 n a0 s ei1 er0 t
 Menagerie	m e0 n aa0 zh ax0 r ii1
-Menagerien	m e0 n aa0 zh ax0 r ii1 n
+Menagerien	m e0 n aa0 zh ax0 r ii1 ax0 n
 Menagerië	m e0 n aa0 zh ax0 r ii1 ax1
 Mënch	m ax1 n ch
 Mënche	m ax1 n ch ax0
@@ -38061,8 +37907,8 @@ mengersäits	m e1 ng er0 z aei0 ts
 mengetweegen	m e1 ng ax0 t v ee0 zz ax0 n
 mengetweege	m e1 ng ax0 t v ee0 zz ax0
 Meningite	m e0 n in0 zh i1 t
-Meningitten	m e0 n in0 zh i1 t n
-Meningitte	m e0 n in0 zh i1 t
+Meningitten	m e0 n in0 zh i1 t ax0 n
+Meningitte	m e0 n in0 zh i1 t ax0
 Meniskus	m e0 n i1 s k u0 s
 Meniskussen	m e0 n i1 s k u0 s ax0 n
 Meniskusse	m e0 n i1 s k u0 s ax0
@@ -38071,7 +37917,7 @@ Meniskusentzündungen	m e0 n i1 s k u0 z ae0 n ts y0 n d u0 ng ax0 n
 Meniskusentzündunge	m e0 n i1 s k u0 z ae0 n ts y0 n d u0 ng ax0
 Mënjecker	m ax1 n zz ae0 k er0
 Menopause	m e0 n o0 p oo1 s
-Menopausen	m e0 n o0 p oo1 s n
+Menopausen	m e0 n o0 p oo1 z ax0 n
 Menopausë	m e0 n o0 p oo1 s
 Mënsbech	m ax1 n s b ax0 ch
 Mënsch	m ax1 n sh
@@ -38108,8 +37954,8 @@ Menü	m ax0 n yy1
 Menüen	m ax0 n yy1 ax0 n
 Menüe	m ax0 n yy1 ax0
 Menu	m ax0 n yy1
-Menuen	m ax0 n ue1 n
-Menue	m ax0 n ue1
+Menuen	m ax0 n yy1 ax0 n
+Menue	m ax0 n yy1 ax0
 Menüskaart	m e0 n yy1 s k aa0 r t
 Menüskaarten	m e0 n yy1 s k aa0 r t ax0 n
 Menüskaarte	m e0 n yy1 s k aa0 r t ax0
@@ -38125,8 +37971,8 @@ merci	m aae1 r s ii0
 Merd	m e1 r t
 Meringue	m ax1 r in0 ng k
 Merite	m e0 r i1 t
-Meritten	m e0 r i1 t n
-Meritte	m e0 r i1 t
+Meritten	m e0 r i1 t ax0 n
+Meritte	m e0 r i1 t ax0
 Meritt	m e0 r i1 t
 Merlin	m aae0 r l ii1 n
 Merlinen	m aae0 r l ii1 n ax0 n
@@ -38159,10 +38005,10 @@ Mëspeldréischel	m ax1 s p ax0 l d r ei0 sh ax0 l
 Mëspeldréischelen	m ax1 s p ax0 l d r ei0 sh ax0 l ax0 n
 Mëspeldréischele	m ax1 s p ax0 l d r ei0 sh ax0 l ax0
 Message	m ae0 s aa1 sh
-Messagen	m ae0 s aa1 sh n
+Messagen	m ae0 s aa1 zh ax0 n
 Messagë	m ae0 s aa1 sh
 Messagerie	m ae0 s aa0 zh ax0 r ii1
-Messagerien	m ae0 s aa0 zh ax0 r ii1 n
+Messagerien	m ae0 s aa0 zh ax0 r ii1 ax0 n
 Messagerië	m ae0 s aa0 zh ax0 r ii1 ax1
 Mëssbrauch	m ax1 s b r aeu0 xh
 mëssbrauchen	m ax0 s b r aeu1 xh ax0 n
@@ -38241,8 +38087,7 @@ Metapher	m ee0 t a1 f er0
 Metapheren	m ee0 t a1 f ax0 r ax0 n
 Metaphere	m ee0 t a1 f ax0 r ax0
 Metastas	m e0 t a0 s t aa1 s
-Metastase	m e0 t a0 s t aa1 z ax0
-Metastasen	m e0 t a0 s t aa1 z ax0 n
+Metastasen	m ee0 t a0 s t aa1 z ax0 n
 Metastase	m ee0 t a0 s t aa1 s
 Meteo	m ee1 t e0 oo0
 Meteorit	m ee0 t e0 o0 r i1 t
@@ -38379,8 +38224,8 @@ Mexikanerinne	m ae0 k s i0 k aa1 n ax0 r i0 n ax0
 mexikanesch	m ae0 k s i0 k aa1 n ax0 sh
 Mexiko	m ae1 k s i0 k oo0
 Mi	m ii1
-Mien	m ie1 n
-Mie	m ie1
+Mien	m ii1 ax0 n
+Mie	m ii1 ax0
 miauen	m i0 au1 ax0 n
 miaue	m i0 au1 ax0
 gemiaut	g ax0 m i0 au1 t
@@ -38493,8 +38338,8 @@ Milieu	m i1 l j yy0
 Militär	m i0 l i0 t aer1
 Militärdéngscht	m i0 l i0 t aer1 d e0 ng sh t
 Militärdiktatur	m i0 l i0 t aer1 d i0 k t a0 t uer0
-Militärdiktaturen	m i0 l i0 t aer1 d i0 k t a0 t uu0 ax0 n
-Militärdiktature	m i0 l i0 t aer1 d i0 k t a0 t uu0 ax0
+Militärdiktaturen	m i0 l i0 t aer1 d i0 k t a0 t uu0 r ax0 n
+Militärdiktature	m i0 l i0 t aer1 d i0 k t a0 t uu0 r ax0
 militäresch	m i0 l i0 t aae1 r ax0 sh
 militäreschen	m i0 l i0 t aae1 r ax0 sh ax0 n
 Militärmusek	m i0 l i0 t aer1 m u0 z e0 k
@@ -38516,8 +38361,8 @@ Milliard	m i0 l j aa1 r t
 Milliarden	m i0 l j aa1 r d ax0 n
 Milliarde	m i0 l j aa1 r d ax0
 Milliardär	m i0 l j a0 r d aer1
-Milliardären	m i0 l j a0 r d aer1 ax0 n
-Milliardäre	m i0 l j a0 r d aer1 ax0
+Milliardären	m i0 l j a0 r d aer1 r ax0 n
+Milliardäre	m i0 l j a0 r d aer1 r ax0
 Milliardärin	m i0 l j a0 r d aae1 r i0 n
 Milliardärinnen	m i0 l j a0 r d aae1 r i0 n ax0 n
 Milliardärinne	m i0 l j a0 r d aae1 r i0 n ax0
@@ -38559,7 +38404,6 @@ Minervalle	m i0 n aae0 r v a1 l ax0
 Minestrone	m i0 n ae0 s t r oo1 n ee0
 Minestroneeën	m i0 n ae0 s t r oo1 n ee0 ax1 n
 Minestroneeë	m i0 n ae0 s t r oo1 n ee0 ax1
-Minett	m i0 n ae1 t
 Minett	m i1 n ae0 t
 Mineur	m i1 n ooe0 r
 Mineuren	m i1 n ooe0 r ax0 n
@@ -38568,22 +38412,22 @@ Mineurin	m i1 n ooe0 r i0 n
 Mineurinnen	m i1 n ooe0 r i0 n ax0 n
 Mineurinne	m i1 n ooe0 r i0 n ax0
 Mini	m i1 n ii0
-Minie	m i1 n ie0
-Minien	m i1 n ie0 n
+Minie	m i1 n ii0 ax0
+Minien	m i1 n ii0 ax0 n
 mini	m i1 n ii0
 Miniatur	m i0 n i0 a0 t uer1
 Miniature	m i0 n i0 a0 t uu1 ax0
-Miniaturen	m i0 n i0 a0 t uu1 ax0 n
+Miniaturen	m i0 n i0 a0 t uu1 r ax0 n
 Minibus	m i1 n ii0 b u0 s
 Minibussen	m i1 n ii0 b u0 s ax0 n
 Minibusse	m i1 n ii0 b u0 s ax0
 Minière	m i1 n j aae0 r
-Minièren	m i1 n j aae0 r n
+Minièren	m i1 n j aae0 r ax0 n
 Minièrë	m i1 n j aae0 r
 Minigolf	m i1 n ii0 g o0 l f
 Minijupe	m i1 n i0 zh y0 p
-Minijuppen	m i1 n i0 zh u0 p n
-Minijuppe	m i1 n i0 zh u0 p
+Minijuppen	m i1 n i0 zh y0 p ax0 n
+Minijuppe	m i1 n i0 zh y0 p ax0
 minimal	m i0 n i0 m aa1 l
 miniméieren	m i0 n i0 m ei1 ax0 r ax0 n
 miniméiere	m i0 n i0 m ei1 ax0 r ax0
@@ -38654,7 +38498,7 @@ Misär	m i1 z aae0 r
 Misärshaff	m i0 z aae0 r s h a1 f
 Mise	m ii1 s
 Misë	m ii1 s
-Misen	m ii1 s n
+Misen	m ii1 z ax0 n
 miserabel	m i0 z ax0 r aa1 b ax0 l
 miserabelen	m i0 z ax0 r aa1 b ax0 l ax0 n
 misogyn	m i0 z o0 zh i1 n
@@ -38667,7 +38511,7 @@ missionéier	m i0 s j o0 n ei1 er0
 missionéiers	m i0 s j o0 n ei1 er0 s
 missionéiert	m i0 s j o0 n ei1 er0 t
 Missionnaire	m i0 s j o0 n aae1 r
-Missionnairen	m i0 s j o0 n aae1 r n
+Missionnairen	m i0 s j o0 n aae1 r ax0 n
 Missionnairë	m i0 s j o0 n aae1 r
 Missioun	m i0 s j o1 w n
 Missiounen	m i0 s j o1 w n ax0 n
@@ -38721,7 +38565,7 @@ Mixer	m i1 k s er0
 Mixeren	m i1 k s ax0 r ax0 n
 Mixere	m i1 k s ax0 r ax0
 Mixtur	m i0 k s t uer1
-Mixturen	m i0 k s t uu1 ax0 n
+Mixturen	m i0 k s t uu1 r ax0 n
 Mixture	m i0 k s t uu1 ax0
 Mo	m oo1
 mobben	m o1 b ax0 n
@@ -38743,8 +38587,8 @@ Mobiliséierungen	m o0 b i0 l i0 z ei1 ax0 r u0 ng ax0 n
 Mobiliséierunge	m o0 b i0 l i0 z ei1 ax0 r u0 ng ax0
 Mobilitéit	m o0 b i0 l i0 t ei1 t
 Mocassin	m o1 k a0 s in0
-Mocassinen	m o1 k a0 s ii0 ax0 n
-Mocassine	m o1 k a0 s ii0 ax0
+Mocassinen	m o1 k a0 s in0 ax0 n
+Mocassine	m o1 k a0 s in0 ax0
 mockeleg	m o1 k ax0 l ax0 ch
 Mod	m oo1 t
 Meed	m ee1 t
@@ -38812,8 +38656,8 @@ modifizéier	m o0 d i0 f i0 ts ei1 er0
 modifizéiers	m o0 d i0 f i0 ts ei1 er0 s
 modifizéiert	m o0 d i0 f i0 ts ei1 er0 t
 Module	m o0 d y1 l
-Modullen	m o0 d u1 l n
-Modulle	m o0 d u1 l
+Modullen	m o0 d y1 l ax0 n
+Modulle	m o0 d y1 l ax0
 moduléieren	m o0 d y0 l ei1 ax0 r ax0 n
 moduléiere	m o0 d y0 l ei1 ax0 r ax0
 moduléier	m o0 d y0 l ei1 er0
@@ -38840,7 +38684,6 @@ Moie	m o1 j ax0
 Moienter	m o1 j t er0
 moie	m o1 j ax0
 moies	m o1 j ax0 s
-moies	m o1 j
 Moiesstonnen	m o1 j ax0 s sh t o0 n ax0 n
 Mokrämp	m oo0 k r ae1 m p
 Mokriibs	m oo0 k r ii1 p s
@@ -38853,8 +38696,8 @@ Molbieren	m oo1 l b ie0 r ax0 n
 Molbiersgebeess	m oo1 l b ier0 s g ax0 b ee0 s
 Molbiersgebeesser	m oo1 l b ier0 s g ax0 b ee0 s er0
 Molbiersjelli	m oo0 l b ier0 s zh ae1 l ii0
-Molbiersjellien	m oo0 l b ier0 s zh ae1 l ie0 n
-Molbiersjellie	m oo0 l b ier0 s zh ae1 l ie0
+Molbiersjellien	m oo0 l b ier0 s zh ae1 l ii0 ax0 n
+Molbiersjellie	m oo0 l b ier0 s zh ae1 l ii0 ax0
 Molbuch	m oo1 l b u0 xh
 Molbicher	m oo1 l b i0 ch er0
 Molch	m o1 l ch
@@ -38913,7 +38756,7 @@ Monarchen	m o0 n a1 r ch ax0 n
 Monarche	m o0 n a1 r ch ax0
 monarchesch	m o0 n a1 r ch ax0 sh
 Monarchie	m o0 n a0 r ch ii1
-Monarchien	m o0 n a0 r ch ii1 n
+Monarchien	m o0 n a0 r ch ii1 ax0 n
 Monarchië	m o0 n a0 r ch ii1 ax1
 Monarchin	m o0 n a1 r ch i0 n
 Monarchinnen	m o0 n a1 r ch i0 n ax0 n
@@ -38977,7 +38820,7 @@ Moniteuren	m o1 n i0 t ooe0 r ax0 n
 Moniteure	m o1 n i0 t ooe0 r ax0
 Monitoring	m o1 n i0 t o0 r i0 ng
 Monitrice	m o1 n i0 t r i0 s
-Monitricen	m o1 n i0 t r i0 s n
+Monitricen	m o1 n i0 t r i0 s ax0 n
 Monitricë	m o1 n i0 t r i0 s
 monkelen	m o1 ng k ax0 l ax0 n
 monkele	m o1 ng k ax0 l ax0
@@ -38987,8 +38830,8 @@ monkels	m o1 ng k ax0 l s
 monkelt	m o1 ng k ax0 l t
 Monnerech	m o1 n ax0 r ax0 ch
 Monni	m o1 n ii0
-Monnien	m o1 n ie0 n
-Monnie	m o1 n ie0
+Monnien	m o1 n ii0 ax0 n
+Monnie	m o1 n ii0 ax0
 Monnonk	m o1 n o0 ng k
 Monnonken	m o1 n o0 ng k ax0 n
 Monnonke	m o1 n o0 ng k ax0
@@ -39000,18 +38843,18 @@ monogamer	m o1 n o0 g aa0 m er0
 Monogamie	m o0 n o0 g aa0 m ii1
 Monografie	m o0 n o0 g r a0 f ii1
 Monografië	m o0 n o0 g r a0 f ii1 ax1
-Monografien	m o0 n o0 g r a0 f ii1 n
+Monografien	m o0 n o0 g r a0 f ii1 ax0 n
 Monogramm	m o0 n o0 g r a1 m
 Monogrammen	m o0 n o0 g r a1 m ax0 n
 Monogramme	m o0 n o0 g r a1 m ax0
 Monographie	m o0 n o0 g r a0 f ii1
-Monographien	m o0 n o0 g r a0 f ii1 n
+Monographien	m o0 n o0 g r a0 f ii1 ax0 n
 Monographië	m o0 n o0 g r a0 f ii1 ax1
 Monolog	m o0 n o0 l oo1 k
 Monologen	m o0 n o0 l oo1 g ax0 n
 Monologe	m o0 n o0 l oo1 g ax0
 Mononucleose	m o0 n o0 n y0 k l e0 oo1 s
-Mononucleosen	m o0 n o0 n y0 k l e0 oo1 s n
+Mononucleosen	m o0 n o0 n y0 k l e0 oo1 z ax0 n
 Mononucleosë	m o0 n o0 n y0 k l e0 oo1 s
 Mononukleos	m o0 n o0 n u0 k l e0 oo1 s
 Mononukleosen	m o0 n o0 n u0 k l e0 oo1 z ax0 n
@@ -39027,11 +38870,10 @@ monopoliséier	m o0 n o0 p o0 l i0 z ei1 er0
 monopoliséiers	m o0 n o0 p o0 l i0 z ei1 er0 s
 monopoliséiert	m o0 n o0 p o0 l i0 z ei1 er0 t
 Monotheist	m o0 n o0 t e0 i1 s t
-Monotheist	m o0 n o0 t e0 i1 s
-Monotheisten	m o0 n o0 t e0 i1 s ax0 n
-Monotheiste	m o0 n o0 t e0 i1 s ax0
+Monotheisten	m o0 n o0 t e0 i1 s t ax0 n
+Monotheiste	m o0 n o0 t e0 i1 s t ax0
 monotheistesch	m o0 n o0 t e0 i1 s t ax0 sh
-monotheistesche	m o0 n o0 t e0 i1 s t ax0
+monotheistesche	m o0 n o0 t e0 i1 s t ax0 sh ax0
 Monotheistin	m o0 n o0 t e0 i1 s t i0 n
 monoton	m o0 n o0 t oo1 n
 Monsieur	m ax0 s j yy1
@@ -39046,7 +38888,7 @@ Monstrositéit	m o0 n s t r oo0 z i0 t ei1 t
 Monstrositéiten	m o0 n s t r oo0 z i0 t ei1 t ax0 n
 Monstrositéite	m o0 n s t r oo0 z i0 t ei1 t ax0
 Montage	m on1 t aa0 sh
-Montagen	m on1 t aa0 sh n
+Montagen	m on1 t aa0 zh ax0 n
 Montagë	m on1 t aa0 sh
 Montant	m on1 t an0
 Montanten	m on1 t an0 ax0 n
@@ -39055,7 +38897,7 @@ Montée	m on1 t ee0
 Montéeën	m on1 t ee0 ax1 n
 Montéeë	m on1 t ee0 ax1
 montéieren	m o0 n t ei1 ax0 r ax0 n
-montéiere	m on0 t ei1 ax0 r ax0
+montéiere	m o0 n t ei1 ax0 r ax0
 montéier	m o0 n t ei1 er0
 montéiers	m o0 n t ei1 er0 s
 montéiert	m o0 n t ei1 er0 t
@@ -39068,8 +38910,8 @@ Montenegro	m o0 n t ax0 n ee1 g r oo0
 monter	m o1 n t er0
 montert	m o1 n t er0 t
 Montur	m o0 n t uer1
-Monturen	m o0 n t uu1 ax0 n
-Monture	m o0 n t uu1 ax0
+Monturen	m o0 n t uu1 r ax0 n
+Monture	m o0 n t uu1 r ax0
 Monument	m o0 n u0 m ae1 n t
 Monumenter	m o0 n u0 m ae1 n t er0
 monumental	m o0 n u0 m ae0 n t aa1 l
@@ -39132,7 +38974,7 @@ Morde	m o1 r d ax0
 Mordfall	m o1 r t f a0 l
 Mordfäll	m o1 r t f ae0 l
 Morgue	m o1 r k
-Morguen	m o1 r k n
+Morguen	m o1 r k ax0 n
 Morguë	m o1 r k ax1
 Mornell	m o0 r n ae1 l
 Mornellen	m o0 r n ae1 l ax0 n
@@ -39140,7 +38982,7 @@ Mornelle	m o0 r n ae1 l ax0
 Morphium	m o1 r f j u0 m
 morphologesch	m o0 r f o0 l oo1 g ax0 sh
 Morphologie	m o0 r f o0 l o0 zh ii1
-Morphologien	m o0 r f o0 l o0 zh ii1 n
+Morphologien	m o0 r f o0 l o0 zh ii1 ax0 n
 Morphologië	m o0 r f o0 l o0 zh ii1 ax1
 morsch	m o1 r sh
 Mortalitéit	m o0 r t a0 l i0 t ei1 t
@@ -39149,9 +38991,8 @@ Mosen	m oo1 z ax0 n
 Mose	m oo1 z ax0
 Mosaier	m oo1 z ai0 er0
 Mosaik	m o0 z a0 i1 k
-Mosaicke	m o0 z a0 i1 ax0
-Mosaicken	m o0 z a0 i1 ax0 n
-Mosaik	m o0 z a0 i1
+Mosaicke	m o0 z a0 i1 k ax0
+Mosaicken	m o0 z a0 i1 k ax0 n
 Mosambik	m o0 z a0 m b i1 k
 Mosambikaner	m o0 z a0 m b i0 k aa1 n er0
 Mosambikanerin	m o0 z a0 m b i0 k aa1 n ax0 r i0 n
@@ -39242,9 +39083,8 @@ Motto	m o1 t oo0
 Mottoen	m o1 t oo0 ax0 n
 Mottoe	m o1 t oo0 ax0
 Motzeck	m o1 d z ae0 k
-Motzeck	m o1 d z
-Motzecken	m o1 d z ax0 n
-Motzecke	m o1 d z ax0
+Motzecken	m o1 d z ae0 k ax0 n
+Motzecke	m o1 d z ae0 k ax0
 motzeg	m o1 ts ax0 ch
 motzen	m o1 ts ax0 n
 motze	m o1 ts ax0
@@ -39274,8 +39114,8 @@ mouerze	m o1 w er0 ts ax0
 gemouerzt	g ax0 m o1 w er0 ts t
 mouerzt	m o1 w er0 ts t
 Mouflon	m u1 f l on0
-Mouflonen	m u1 f l oo0 ax0 n
-Mouflone	m u1 f l oo0 ax0
+Mouflonen	m u1 f l on0 ax0 n
+Mouflone	m u1 f l on0 ax0
 Mouk	m o1 w k
 Mouken	m o1 w k ax0 n
 Mouke	m o1 w k ax0
@@ -39283,9 +39123,8 @@ moukeg	m o1 w k ax0 ch
 Moul	m o1 w l
 Moulen	m o1 w l ax0 n
 Moule	m o1 w l ax0
-Moule	m u1 l
-Moullen	m u1 l n
-Moulle	m u1 l
+Moullen	m u1 l ax0 n
+Moulle	m u1 l ax0
 moulen	m o1 w l ax0 n
 moule	m o1 w l ax0
 gemoult	g ax0 m o1 w l t
@@ -39301,10 +39140,10 @@ Méint	m ei1 n t
 Mous	m o1 w s
 Mouschbierg	m o1 w sh b ier0 ch
 Mousse	m u1 s
-Moussen	m u1 s n
+Moussen	m u1 s ax0 n
 Moussë	m u1 s
 Moustique	m u1 s t i0 k
-Moustiquen	m u1 s t i0 k n
+Moustiquen	m u1 s t i0 k ax0 n
 Moustiquë	m u1 s t i0 k ax1
 Moverklengerung	m oo1 f er0 k l ae0 ng ax0 r u0 ng
 Moverklengerungen	m oo1 f er0 k l ae0 ng ax0 r u0 ng ax0 n
@@ -39341,10 +39180,9 @@ muel	m ue1 l
 muels	m ue1 l s
 muelt	m ue1 l t
 muen	m uu1 ax0 n
-mue	m uu1
+mue	m uu1 ax0
 gemut	g ax0 m uu1 t
 mu	m uu1
-muen	m uu1 ax0
 mus	m uu1 s
 mut	m uu1 t
 muench	m ue1 n ch
@@ -39580,13 +39418,13 @@ Muskot	m u0 s k oo1 t
 Muskotnëss	m u1 s k oo0 t n ax0 s
 Muskotnoss	m u1 s k oo0 t n o0 s
 Muskulatur	m u0 s k u0 l a0 t uer1
-Muskulaturen	m u0 s k u0 l a0 t uu1 ax0 n
-Muskulature	m u0 s k u0 l a0 t uu1 ax0
+Muskulaturen	m u0 s k u0 l a0 t uu1 r ax0 n
+Muskulature	m u0 s k u0 l a0 t uu1 r ax0
 muskuléis	m u0 s k u0 l ei1 s
 muskulös	m u0 s k u0 l yy1 s
 Müsli	m yy1 s l ii0
-Müslien	m yy1 s l ie0 n
-Müslie	m yy1 s l ie0
+Müslien	m yy1 s l ii0 ax0 n
+Müslie	m yy1 s l ii0 ax0
 mussen	m u1 s ax0 n
 musse	m u1 s ax0
 misse	m i1 s ax0
@@ -39667,7 +39505,7 @@ Myom	m i1 oo0 m
 Myomen	m i1 oo0 m ax0 n
 Myome	m i1 oo0 m ax0
 Myopathie	m i0 o0 p a0 t ii1
-Myopathien	m i0 o0 p a0 t ii1 n
+Myopathien	m i0 o0 p a0 t ii1 ax0 n
 Myopathië	m i0 o0 p a0 t ii1 ax1
 mysteriéis	m i0 s t ee0 r j ei1 s
 mysteriös	m i0 s t e0 r j yy1 s
@@ -39683,10 +39521,10 @@ Mystikerin	m i1 s t i0 k ax0 r i0 n
 Mystikerinnen	m i1 s t i0 k ax0 r i0 n ax0 n
 Mystikerinne	m i1 s t i0 k ax0 r i0 n ax0
 Mythe	m i1 t
-Mythen	m i1 t n
+Mythen	m i1 t ax0 n
 mythologesch	m i0 t o0 l oo1 g ax0 sh
 Mythologie	m i0 t o0 l o0 zh ii1
-Mythologien	m i0 t o0 l o0 zh ii1 n
+Mythologien	m i0 t o0 l o0 zh ii1 ax0 n
 Mythologië	m i0 t o0 l o0 zh ii1 ax1
 Mythos	m i1 t o0 s
 Mythossen	m i1 t o0 s ax0 n
@@ -39734,7 +39572,6 @@ Näischtert	n aei1 sh t er0 t
 Näischterten	n aei1 sh t er0 t ax0 n
 Näischterte	n aei1 sh t er0 t ax0
 naiv	n a0 ii1 f
-naiv	n a0 ii1
 Naivitéit	n a0 i0 v i0 t ei1 t
 Namensdag	n aa1 m ax0 n s d aa0 xh
 namibesch	n a0 m ii1 b ax0 sh
@@ -39837,7 +39674,7 @@ Nationalkommitee	n a0 ts j o0 n aa1 l k o0 m i0 t ee0
 Nationalkommiteeën	n a0 ts j o0 n aa1 l k o0 m i0 t ee0 ax1 n
 Nationalkommiteeë	n a0 ts j o0 n aa1 l k o0 m i0 t ee0 ax1
 Nationallotterie	n a0 ts j o0 n aa1 l o0 t ax0 r ii0
-Nationallotterien	n a0 ts j o0 n aa1 l o0 t ax0 r ii0 n
+Nationallotterien	n a0 ts j o0 n aa1 l o0 t ax0 r ii0 ax0 n
 Nationallotterië	n a0 ts j o0 n aa1 l o0 t ax0 r ii0 ax1
 Nationalpark	n a0 ts j o0 n aa1 l p a0 r k
 Nationalparken	n a0 ts j o0 n aa1 l p a0 r k ax0 n
@@ -39868,8 +39705,7 @@ naturaliséiers	n a0 t u0 r a0 l i0 z ei1 er0 s
 naturaliséiert	n a0 t uu0 r a0 l i0 z ei1 er0 t
 Naturell	n a0 t u0 r ae1 l
 Naturereegnes	n a0 t uu1 ax0 r ax0 r ee0 ch n ax0 s
-Naturereegnes	n a0 t uu1 ax0 r ax0 r ee0 ch
-Naturereegnesser	n a0 t uu1 ax0 r ax0 r ee0 ch er0
+Naturereegnesser	n a0 t uu1 ax0 r ax0 r ee0 ch n ax0 s er0
 Naturereegnis	n a0 t uu1 ax0 r er0 r ee0 ch n i0 s
 Naturfoto	n a0 t uer1 f o0 t oo0
 Naturfrënd	n a0 t uer1 f r ax0 n t
@@ -39906,7 +39742,6 @@ Nauru	n au0 r uu1
 Nauruer	n au0 r uer1
 Nauruerin	n au0 r uu1 ax0 r i0 n
 nauruesch	n au0 r uu1 ax0 sh
-nauruesch	n au0 r uu1 ax0
 Navett	n a1 v ae0 t
 Navetten	n a1 v ae0 t ax0 n
 Navette	n a1 v ae0 t ax0
@@ -39918,7 +39753,7 @@ navigéiers	n aa0 v i0 g ei1 er0 s
 navigéiert	n aa0 v i0 g ei1 er0 t
 nawell	n a0 v ae1 l
 Necessaire	n ee1 s ae0 s aae0 r
-Necessairen	n ee1 s ae0 s aae0 r n
+Necessairen	n ee1 s ae0 s aae0 r ax0 n
 Necessairë	n ee1 s ae0 s aae0 r
 Néckel	n e1 k ax0 l
 nediert	n ax0 d ier1 t
@@ -40062,14 +39897,13 @@ neigebuer	n ai0 g ax0 b uer1
 neigebuerent	n ai0 g ax0 b ue1 r ax0 n t
 neigen	n ai1 zz ax0 n
 neige	n ai1 zz ax0
-geneigt	g ax0 n ai1 zz t
+geneigt	g ax0 n ai1 ch t
 neig	n ai1 ch
-neigs	n ai1 zz s
-neigt	n ai1 zz t
+neigs	n ai1 ch s
+neigt	n ai1 ch t
 Neihaff	n ai1 h a0 f
 Neihaischen	n ai1 h ai0 s j ax0 n
-Neihaische	n ai1 h ai0 s
-Neihaischen	n ai1 h ai0 s j
+Neihaische	n ai1 h ai0 s j ax0
 Neiinfektioun	n ai1 i0 n f ae0 k s j o0 w n
 Neiinfektiounen	n ai1 i0 n f ae0 k s j o0 w n ax0 n
 Neiinfektioune	n ai1 i0 n f ae0 k s j o0 w n ax0
@@ -40097,8 +39931,8 @@ Neiliicht	n ai0 l ii1 ch t
 Neiluerenzscheierhaff	n ai0 l uer0 r ax0 n ts sh ai0 er0 h a1 f
 neimaachen	n ai1 m aa0 xh ax0 n
 neimaache	n ai1 m aa0 xh ax0
-neigemaach	n ai1 zz ax0 m aa0 xh
-neigemaacht	n ai1 zz ax0 m aa0 xh t
+neigemaach	n ai1 g ax0 m aa0 xh
+neigemaacht	n ai1 g ax0 m aa0 xh t
 Neimillen	n ai1 m i0 l ax0 n
 Neimille	n ai1 m i0 l ax0
 Neimille(n)	n ai1 m i0 l ax0 n
@@ -40221,9 +40055,9 @@ nerveg	n aae1 r v ax0 ch
 nerven	n aae1 r v ax0 n
 nerve	n aae1 r v ax0
 genervt	g ax0 n aae1 r f t
-nerv	n ae1 r r f
-nervs	n ae1 r r v s
-nervt	n ae1 r r v t
+nerv	n ae1 r f
+nervs	n ae1 r v s
+nervt	n ae1 r v t
 Nervenzesummebroch	n aae1 r v ax0 n ts ax0 z u0 m ax0 b r o0 xh
 Nervenzesummebréch	n aae1 r v ax0 n ts ax0 z u0 m ax0 b r e0 ch
 Nervesee	n aae1 r v ax0 z ee0
@@ -40312,7 +40146,7 @@ neutraliséiers	n oi0 t r a0 l i0 z ei1 er0 s
 neutraliséiert	n oi0 t r a0 l i0 z ei1 er0 t
 Neutralitéit	n oi0 t r a0 l i0 t ei1 t
 Neuvième	n ooe1 v j ae0 m
-Neuvièmen	n ooe1 v j ae0 m n
+Neuvièmen	n ooe1 v j ae0 m ax0 n
 Neuvièmë	n ooe1 v j ae0 m
 Neveu	n ax1 v yy0
 Neveuen	n ax1 v yy0 ax0 n
@@ -40320,10 +40154,10 @@ Neveue	n ax1 v yy0 ax0
 News	n j uu1 s
 Newsletter	n j uu1 s l ae0 t er0
 Newsletteren	n j uu1 s l ae0 t ax0 r ax0 n
-Newslettere	n j uu1 s l ae0 r ax0 r ax0
+Newslettere	n j uu1 s l ae0 t ax0 r ax0
 Nëwwi	n ax1 v ii0
-Nëwwien	n ax1 v ie0 n
-Nëwwie	n ax1 v ie0
+Nëwwien	n ax1 v ii0 ax0 n
+Nëwwie	n ax1 v ii0 ax0
 ni	n ii1
 Nicaragua	n i0 k a0 r aa1 g u0 aa0
 Nicaraguaner	n i0 k a0 r a0 g w aa1 n er0
@@ -40389,7 +40223,6 @@ Nidderwolz	n i1 d er0 v o0 l ts
 Nidderwooltz	n i1 d er0 v oo0 l ts
 niddreg	n i1 d r ax0 ch
 nieft	n ie1 f t
-nieftenaner	n ie1 v d ax0 n aa0 n er0
 nieftenaner	n ie0 v d ax0 n aa1 n er0
 niefteneen	n ie0 v d ax0 n ee1 n
 nieftenee	n ie0 v d ax0 n ee1
@@ -40423,7 +40256,7 @@ Nieresteng	n ier1 r ax0 sh t ax0 ng
 Niereversoen	n ier1 r ax0 f er0 z oo0 ax0 n
 Niereversoe	n ier1 r ax0 f er0 z oo0 ax0
 Nieschen	n ie1 s j ax0 n
-Niesche	n ie1 s
+Niesche	n ie1 s j ax0
 Niesercher	n ie1 z ch er0
 Niess	n ie1 s
 Niessen	n ie1 s ax0 n
@@ -40594,8 +40427,8 @@ nodroe	n oo1 d r oo0 ax0
 noenaner	n oo0 ax0 n aa1 n er0
 noeneemaachen	n oo0 ax0 n ee1 m aa0 xh ax0 n
 noeneemaache	n oo0 ax0 n ee1 m aa0 xh ax0
-noeneegemaach	n oo0 ax0 n ee1 zz ax0 m aa0 xh
-noeneegemaacht	n oo0 ax0 n ee1 zz ax0 m aa0 xh t
+noeneegemaach	n oo0 ax0 n ee1 g ax0 m aa0 xh
+noeneegemaacht	n oo0 ax0 n ee1 g ax0 m aa0 xh t
 noeneen	n oo0 ax0 n ee1 n
 noenee	n oo0 ax0 n ee1
 noerzielen	n oo1 er0 ts ie0 l ax0 n
@@ -40759,8 +40592,8 @@ Nonchalance	n on0 sh a1 l an0 s
 nondikass	n o0 n d i0 k a1 s
 noneemaachen	n oo0 n ee1 m aa0 xh ax0 n
 noneemaache	n oo0 n ee1 m aa0 xh ax0
-noneegemaach	n oo0 n ee1 zz ax0 m aa0 xh
-noneegemaacht	n oo0 n ee1 zz ax0 m aa0 xh t
+noneegemaach	n oo0 n ee1 g ax0 m aa0 xh
+noneegemaacht	n oo0 n ee1 g ax0 m aa0 xh t
 noneen	n oo0 n ee1 n
 nonee	n oo0 n ee1
 Nonn	n o1 n
@@ -40947,9 +40780,8 @@ notabel	n o0 t aa1 b ax0 l
 Notabilitéiten	n o0 t a0 b i0 l i0 t ei1 t ax0 n
 Notabilitéite	n o0 t a0 b i0 l i0 t ei1 t ax0
 Notaire	n o1 t aae0 r
-Notairen	n o1 t aae0 r n
+Notairen	n o1 t aae0 r ax0 n
 Notairë	n o1 t aae0 r
-Notaire	n o0 t aae1 r
 notéieren	n o0 t ei1 ax0 r ax0 n
 notéiere	n o0 t ei1 ax0 r ax0
 notéier	n o0 t ei1 er0
@@ -41037,7 +40869,7 @@ Noutwennegkeeten	n o1 w t v ae0 n ax0 ch k ee0 t ax0 n
 Noutwennegkeete	n o1 w t v ae0 n ax0 ch k ee0 t ax0
 Noutwier	n o1 w t v ier0
 Nouvelle	n u1 v ae0 l
-Nouvellen	n u1 v ae0 l n
+Nouvellen	n u1 v ae0 l ax0 n
 Nouvellë	n u1 v ae0 l
 Novell	n o0 v ae1 l
 Novellen	n o0 v ae1 l ax0 n
@@ -41090,13 +40922,12 @@ noziele	n oo1 ts ie0 l ax0
 nogezielt	n oo1 g ax0 ts ie0 l t
 Nr.	n u1 m er0
 n-Reegel	ae1 n r ee0 zz ax0 l
-Nu	n yy1
-Nue	n ue1
-Nuen	n ue1 n
+Nue	n yy1 ax0
+Nuen	n yy1 ax0 n
 Nu	n u1
 Nuance	n y0 an1 s
 Nuancë	n y0 an1 s
-Nuancen	n y0 an1 s n
+Nuancen	n y0 an1 s ax0 n
 nuancéieren	n y0 an0 s ei1 ax0 r ax0 n
 nuancéiere	n y0 an0 s ei1 ax0 r ax0
 nuancéier	n y0 an0 s ei1 er0
@@ -41217,7 +41048,7 @@ Nuntius	n u1 n ts j u0 s
 Nuntiussen	n u1 n ts j u0 s ax0 n
 Nuntiusse	n u1 n ts j u0 s ax0
 Nuque	n y1 k
-Nuquen	n y1 k n
+Nuquen	n y1 k ax0 n
 Nuquë	n u1 k ax1
 Nutria	n uu1 t r j aa0
 Nutriaen	n uu1 t r j aa0 ax0 n
@@ -41301,8 +41132,8 @@ obstinéier	o0 p s t i0 n ei1 er0
 obstinéiers	o0 p s t i0 n ei1 er0 s
 obstinéiert	o0 p s t i0 n ei1 er0 t
 Obstruent	o0 p s t r u0 ae1 n t
-Obstruenten	o0 p s t r u0 ae1 n ax0 n
-Obstruente	o0 p s t r u0 ae1 n ax0
+Obstruenten	o0 p s t r u0 ae1 n t ax0 n
+Obstruente	o0 p s t r u0 ae1 n t ax0
 obszön	o0 p s ts yy1 n
 obszöne	o0 p s ts yy1 n ax0
 obszönen	o0 p s ts yy1 n ax0 n
@@ -41317,8 +41148,8 @@ Occasiounsauto	o0 k a0 z j o1 w n z au0 t oo0
 Occasiounsautoen	o0 k a0 z j o1 w n z au0 t oo0 ax0 n
 Occasiounsautoe	o0 k a0 z j o1 w n z au0 t oo0 ax0
 Occupant	o1 k y0 p an0
-Occupanten	o1 k u0 p an0 ax0 n
-Occupante	o1 k u0 p an0 ax0
+Occupanten	o1 k y0 p an0 ax0 n
+Occupante	o1 k y0 p an0 ax0
 Occupatioun	o0 k u0 p a0 s j o1 w n
 Occupatiounen	o0 k u0 p a0 s j o1 w n ax0 n
 Occupatioune	o0 k u0 p a0 s j o1 w n ax0
@@ -41343,7 +41174,7 @@ Odinshéngchen	oo1 d i0 n s h e0 ng ch ax0 n
 Odinshéngche	oo1 d i0 n s h e0 ng ch ax0
 Oeillet	ooe1 j ee0
 Oesophage	yy0 z o0 f aa1 sh
-Oesophagen	yy0 z o0 f aa1 sh n
+Oesophagen	yy0 z o0 f aa1 zh ax0 n
 Oesophagë	yy0 z o0 f aa1 sh
 ofbäissen	oo1 f b aei0 s ax0 n
 ofbäisse	oo1 f b aei0 s ax0
@@ -41373,7 +41204,7 @@ ofblosen	oo1 f b l oo0 z ax0 n
 ofblose	oo1 f b l oo0 z ax0
 ofbotzen	oo1 f b o0 ts ax0 n
 ofbotze	oo1 f b o0 ts ax0
-ofgebotzt	oo1 f zz ax0 b o0 ts t
+ofgebotzt	oo1 f g ax0 b o0 ts t
 ofzebotzen	oo1 f ts ax0 b o0 ts ax0 n
 ofbréckelen	oo1 f b r e0 k ax0 l ax0 n
 ofbréckele	oo1 f b r e0 k ax0 l ax0
@@ -41388,7 +41219,7 @@ ofbriechen	oo1 f b r ie0 ch ax0 n
 ofbrieche	oo1 f b r ie0 ch ax0
 ofbuchen	oo1 f b u0 xh ax0 n
 ofbuche	oo1 f b u0 xh ax0
-ofgebucht	oo1 f zz ax0 b u0 xh t
+ofgebucht	oo1 f g ax0 b u0 xh t
 ofdanken	oo1 f d a0 ng k ax0 n
 ofdanke	oo1 f d a0 ng k ax0
 Ofdankung	oo1 f d a0 ng k u0 ng
@@ -41399,12 +41230,12 @@ ofdecke	oo1 f d ae0 k ax0
 ofgedeckt	oo1 f g ax0 d ae0 k t
 ofdeelen	oo1 f d ee0 l ax0 n
 ofdeele	oo1 f d ee0 l ax0
-ofgedeelt	oo1 f zz ax0 d ee0 l t
+ofgedeelt	oo1 f g ax0 d ee0 l t
 ofdichten	oo1 f d i0 ch t ax0 n
 ofdichte	oo1 f d i0 ch t ax0
 ofdinn	oo1 f d i0 n
 ofdi	oo1 f d i0
-ofgedoen	oo1 f zz ax0 d o1 ax0 n
+ofgedoen	oo1 f g ax0 d o1 ax0 n
 ofdoen	oo1 f d oo0 ax0 n
 ofdoe	oo1 f d oo0 ax0
 ofdréchnen	oo1 f d r e0 ch n ax0 n
@@ -41428,7 +41259,7 @@ ofdroen	oo1 f d r oo0 ax0 n
 ofdroe	oo1 f d r oo0 ax0
 ofduschen	oo1 f d u0 sh ax0 n
 ofdusche	oo1 f d u0 sh ax0
-ofgeduscht	oo1 f zz ax0 d u0 sh t
+ofgeduscht	oo1 f g ax0 d u0 sh t
 oferkennen	oo1 v er0 k ae0 n ax0 n
 oferkenne	oo1 v er0 k ae0 n ax0
 oferkannt	oo1 v er0 k a0 n t
@@ -41512,15 +41343,15 @@ ofgehaakt	oo1 f zz ax0 h aa0 k t
 ofzehaken	oo1 f ts ax0 h aa0 k ax0 n
 ofhalen	oo1 f h aa0 l ax0 n
 ofhale	oo1 f h aa0 l ax0
-ofgehal	oo1 f zz ax0 h a0 l
-ofgehalen	oo1 f zz ax0 h aa0 l ax0 n
+ofgehal	oo1 f g ax0 h a0 l
+ofgehalen	oo1 f g ax0 h aa0 l ax0 n
 ofhängeg	oo1 f h ae0 ng ax0 ch
 Ofhängegkeet	oo1 f h ae0 ng ax0 ch k ee0 t
 ofhänken	oo1 f h ae0 ng k ax0 n
 ofhänke	oo1 f h ae0 ng k ax0
 ofhetzen	oo1 f h ae0 ts ax0 n
 ofhetze	oo1 f h ae0 ts ax0
-ofgehetzt	oo1 f zz ae0 h ax0 ts t
+ofgehetzt	oo1 f g ax0 h ae0 ts t
 ofholzen	oo1 f h o0 l ts ax0 n
 ofholze	oo1 f h o0 l ts ax0
 Ofholze	oo1 f h o0 l ts ax0
@@ -41533,10 +41364,10 @@ ofhu	oo1 f h u0
 ofgehat	oo1 f zz ax0 h a0 t
 ofhuwwelen	oo1 f h u0 v ax0 l ax0 n
 ofhuwwele	oo1 f h u0 v ax0 l ax0
-ofgehuwwelt	oo1 f zz ax0 h u0 v ax0 l t
+ofgehuwwelt	oo1 f g ax0 h u0 v ax0 l t
 ofkachen	oo1 f k a0 xh ax0 n
 ofkache	oo1 f k a0 xh ax0
-ofgekacht	oo1 f zz ax0 k a0 xh t
+ofgekacht	oo1 f g ax0 k a0 xh t
 ofkafen	oo1 f k aa0 f ax0 n
 ofkafe	oo1 f k aa0 f ax0
 ofkaaft	oo1 f k aa0 f t
@@ -41545,13 +41376,13 @@ ofkapselen	oo1 f k a0 p s ax0 l ax0 n
 ofkapsele	oo1 f k a0 p s ax0 l ax0
 ofkierzen	oo1 f k ier0 ts ax0 n
 ofkierze	oo1 f k ier0 ts ax0
-ofgekierzt	oo1 f zz ax0 k ier0 ts t
+ofgekierzt	oo1 f g ax0 k ier0 ts t
 Ofkierzung	oo1 f k ier0 ts u0 ng
 Ofkierzungen	oo1 f k ier0 ts u0 ng ax0 n
 Ofkierzunge	oo1 f k ier0 ts u0 ng ax0
 ofkillen	oo1 f k i0 l ax0 n
 ofkille	oo1 f k i0 l ax0
-ofgekillt	oo1 f zz ax0 k i0 l t
+ofgekillt	oo1 f g ax0 k i0 l t
 ofklappen	oo1 f k l a0 p ax0 n
 ofklappe	oo1 f k l a0 p ax0
 ofklapperen	oo1 f k l a0 p ax0 r ax0 n
@@ -41570,7 +41401,7 @@ Ofkommessen	oo1 f k o0 m ax0 s ax0 n
 Ofkommesse	oo1 f k o0 m ax0 s ax0
 ofkoppelen	oo1 f k o0 p ax0 l ax0 n
 ofkoppele	oo1 f k o0 p ax0 l ax0
-ofgekoppelt	oo1 f zz ax0 k o0 p ax0 l t
+ofgekoppelt	oo1 f g ax0 k o0 p ax0 l t
 ofkrämpen	oo1 f k r ae0 m p ax0 n
 ofkrämpe	oo1 f k r ae0 m p ax0
 ofkrazen	oo1 f k r aa0 ts ax0 n
@@ -41580,16 +41411,16 @@ ofkréie	oo1 f k r ei0 ax0
 ofkritt	oo1 f k r i0 t
 ofkucken	oo1 f k u0 k ax0 n
 ofkucke	oo1 f k u0 k ax0
-ofgekuckt	oo1 f zz ax0 k u0 k t
+ofgekuckt	oo1 f g ax0 k u0 k t
 Oflaf	oo1 f l aa0 f
 Ofleef	oo1 f l ee0 f
 oflafen	oo1 f l aa0 f ax0 n
 oflafe	oo1 f l aa0 f ax0
-ofgelaf	oo1 f zz ax0 l a0 f
+ofgelaf	oo1 f g ax0 l a0 f
 ofleeft	oo1 f l ee0 f t
 oflageren	oo1 f l aa0 rh ax0 r ax0 n
 oflagere	oo1 f l aa0 rh ax0 r ax0
-ofgelagert	oo1 f zz ax0 l aa0 rh er0 t
+ofgelagert	oo1 f g ax0 l aa0 rh er0 t
 oflauden	oo1 f l au0 d ax0 n
 oflaude	oo1 f l au0 d ax0
 ofgelaut	oo1 f zz ax0 l au0 t
@@ -41598,7 +41429,7 @@ oflauschtere	oo1 f l aeu0 sh t ax0 r ax0
 Oflauschtere	oo1 f l aeu0 sh t ax0 r ax0
 oflecken	oo1 f l ae0 k ax0 n
 oflecke	oo1 f l ae0 k ax0
-ofgeleckt	oo1 f zz ae0 l ax0 k t
+ofgeleckt	oo1 f g ax0 l ae0 k t
 ofleeden	oo1 f l ee0 d ax0 n
 ofleede	oo1 f l ee0 d ax0
 ofgeleet	oo1 f zz ax0 l ee0 t
@@ -41612,7 +41443,7 @@ ofleene	oo1 f l ee0 n ax0
 ofgeleent	oo1 f zz ax0 l ee0 n t
 ofléisen	oo1 f l ei0 z ax0 n
 ofléise	oo1 f l ei0 z ax0
-ofgeléist	oo1 f zz ax0 l ei0 s t
+ofgeléist	oo1 f g ax0 l ei0 s t
 Ofléisung	oo1 f l ei0 z u0 ng
 Ofléisungen	oo1 f l ei0 z u0 ng ax0 n
 Ofléisunge	oo1 f l ei0 z u0 ng ax0
@@ -41623,23 +41454,23 @@ Oflenkungen	oo1 f l ae0 ng k u0 ng ax0 n
 Oflenkunge	oo1 f l ae0 ng k u0 ng ax0
 ofliesen	oo1 f l ie0 z ax0 n
 ofliese	oo1 f l ie0 z ax0
-ofgelies	oo1 f zz ax0 l ie0 s
+ofgelies	oo1 f g ax0 l ie0 s
 ofliwweren	oo1 f l i0 v ax0 r ax0 n
 ofliwwere	oo1 f l i0 v ax0 r ax0
-ofgeliwwert	oo1 f zz ax0 l i0 v er0 t
+ofgeliwwert	oo1 f g ax0 l i0 v er0 t
 ofloossen	oo1 f l oo0 s ax0 n
 ofloosse	oo1 f l oo0 s ax0
-ofgelooss	oo1 f zz ax0 l oo0 s
+ofgelooss	oo1 f g ax0 l oo0 s
 oflueden	oo1 f l ue0 d ax0 n
 ofluede	oo1 f l ue0 d ax0
-ofgelueden	oo1 f zz ax0 l ue0 d ax0 n
+ofgelueden	oo1 f g ax0 l ue0 d ax0 n
 ofzelueden	oo1 f ts ax0 l ue0 d ax0 n
 oflutschen	oo1 f l u0 t sh ax0 n
 oflutsche	oo1 f l u0 t sh ax0
 ofmaachen	oo1 f m aa0 xh ax0 n
 ofmaache	oo1 f m aa0 xh ax0
-ofgemaach	oo1 f zz ax0 m aa0 xh
-ofgemaacht	oo1 f zz ax0 m aa0 xh t
+ofgemaach	oo1 f g ax0 m aa0 xh
+ofgemaacht	oo1 f g ax0 m aa0 xh t
 ofzemaachen	oo1 f ts ax0 m aa0 xh ax0 n
 Ofmaachung	oo1 f m aa0 xh u0 ng
 Ofmaachungen	oo1 f m aa0 xh u0 ng ax0 n
@@ -41649,10 +41480,10 @@ Ofmeldunge	oo1 f m ae0 l d u0 ng ax0
 Ofmeldungen	oo1 f m ae0 l d u0 ng ax0 n
 ofmellen	oo1 f m ae0 l ax0 n
 ofmelle	oo1 f m ae0 l ax0
-ofgemellt	oo1 f zz ae0 m ax0 l t
+ofgemellt	oo1 f g ax0 m ae0 l t
 ofmolen	oo1 f m oo0 l ax0 n
 ofmole	oo1 f m oo0 l ax0
-ofgemoolt	oo1 f zz ax0 m oo0 l t
+ofgemoolt	oo1 f g ax0 m oo0 l t
 ofmontéieren	oo1 f m o0 n t ei0 ax0 r ax0 n
 ofmontéiere	oo1 f m o0 n t ei0 ax0 r ax0
 ofmontéiert	oo1 f m o0 n t ei0 er0 t
@@ -41661,29 +41492,29 @@ Ofneigungen	oo1 f n ai0 zz u0 ng ax0 n
 Ofneigunge	oo1 f n ai0 zz u0 ng ax0
 ofnotzen	oo1 f n o0 ts ax0 n
 ofnotze	oo1 f n o0 ts ax0
-ofgenotzt	oo1 f zz ax0 n o0 ts t
+ofgenotzt	oo1 f g ax0 n o0 ts t
 ofgenotzten	oo1 f zz ax0 n o0 ts t ax0 n
 ofpäifen	oo1 f p aei0 f ax0 n
 ofpäife	oo1 f p aei0 f ax0
 ofgepaff	oo1 f zz ax0 p a0 f
 ofpëtzen	oo1 f p ax0 ts ax0 n
 ofpëtze	oo1 f p ax0 ts ax0
-ofgepëtzt	oo1 f zz ax0 p ax0 ts t
+ofgepëtzt	oo1 f g ax0 p ax0 ts t
 ofpompelen	oo1 f p o0 m p ax0 l ax0 n
 ofpompele	oo1 f p o0 m p ax0 l ax0
 ofrackeren	oo1 f r a0 k ax0 r ax0 n
 ofrackere	oo1 f r a0 k ax0 r ax0
-ofgerackert	oo1 f zz ax0 r a0 k er0 t
+ofgerackert	oo1 f g ax0 r a0 k er0 t
 ofräissen	oo1 f r aei0 s ax0 n
 ofräisse	oo1 f r aei0 s ax0
 ofgerass	oo1 f zz ax0 r a0 s
 ofrappen	oo1 f r a0 p ax0 n
 ofrappe	oo1 f r a0 p ax0
-ofgerappt	oo1 f zz ax0 r a0 p t
+ofgerappt	oo1 f g ax0 r a0 p t
 ofzerappen	oo1 f ts ax0 r a0 p ax0 n
 ofraumen	oo1 f r au0 m ax0 n
 ofraume	oo1 f r au0 m ax0
-ofgeraumt	oo1 f zz ax0 r au0 m t
+ofgeraumt	oo1 f g ax0 r au0 m t
 ofreagéieren	oo1 f r e0 a0 zh ei0 ax0 r ax0 n
 ofreagéiere	oo1 f r e0 a0 zh ei0 ax0 r ax0
 ofreagéiert	oo1 f r e0 a0 zh ei0 er0 t
@@ -41708,26 +41539,26 @@ ofriichten	oo1 f r ii0 ch t ax0 n
 ofriichte	oo1 f r ii0 ch t ax0
 ofroden	oo1 f r oo0 d ax0 n
 ofrode	oo1 f r oo0 d ax0
-ofgeroden	oo1 f zz ax0 r oo0 d ax0 n
+ofgeroden	oo1 f g ax0 r oo0 d ax0 n
 ofronnen	oo1 f r o0 n ax0 n
 ofronne	oo1 f r o0 n ax0
 ofgeronnt	oo1 f zz ax0 r o0 n t
 ofruffen	oo1 f r u0 f ax0 n
 ofruffe	oo1 f r u0 f ax0
-ofgeruff	oo1 f zz ax0 r u0 f
+ofgeruff	oo1 f g ax0 r u0 f
 ofsaven	oo1 f s ei0 v ax0 n
-ofsavë	oo1 f s a0 v ax0
+ofsavë	oo1 f s ei0 v ax0
 ofgesaved	oo1 f zz ax0 z aa0 v ax0 t
 ofgesavet	oo1 f zz ax0 z aa0 v ax0 t
 ofsaves	oo1 f s ei0 v ax0 s
 ofschafen	oo1 f sh aa0 f ax0 n
 ofschafe	oo1 f sh aa0 f ax0
-ofgeschaaft	oo1 f zz ax0 sh aa0 f t
+ofgeschaaft	oo1 f g ax0 sh aa0 f t
 Ofschafe	oo1 f sh aa0 f ax0
 ofzeschafen	oo1 f ts ax0 sh aa0 f ax0 n
 ofschäffen	oo1 f sh ae0 f ax0 n
 ofschäffe	oo1 f sh ae0 f ax0
-ofgeschäfft	oo1 f zz ae0 sh ae0 f t
+ofgeschäfft	oo1 f g ax0 sh ae0 f t
 ofschalten	oo1 f sh a0 l t ax0 n
 ofschalte	oo1 f sh a0 l t ax0
 ofschëdden	oo1 f sh ax0 d ax0 n
@@ -41786,7 +41617,7 @@ ofschwenken	oo1 f sh w ae0 ng k ax0 n
 ofschwenke	oo1 f sh w ae0 ng k ax0
 ofsécheren	oo1 f z e0 ch ax0 r ax0 n
 ofséchere	oo1 f z e0 ch ax0 r ax0
-ofgeséchert	oo1 f zz ax0 z e0 ch er0 t
+ofgeséchert	oo1 f g ax0 z e0 ch er0 t
 ofzesécheren	oo1 f ts ax0 z e0 ch ax0 r ax0 n
 Ofsécherung	oo1 f z e0 ch ax0 r u0 ng
 Ofsécherungen	oo1 f z e0 ch ax0 r u0 ng ax0 n
@@ -41798,7 +41629,7 @@ ofseele	oo1 f z ee0 l ax0
 ofgeseelt	oo1 f zz ax0 z ee0 l t
 ofseenen	oo1 f z ee0 n ax0 n
 ofseene	oo1 f z ee0 n ax0
-ofgeseent	oo1 f zz ax0 z ee0 n t
+ofgeseent	oo1 f g ax0 z ee0 n t
 ofsetzen	oo1 f z ae0 ts ax0 n
 ofsetze	oo1 f z ae0 ts ax0
 ofgesat	oo1 f zz ae0 z a0 t
@@ -41869,7 +41700,7 @@ oftaaschten	oo1 f t aa0 sh t ax0 n
 oftaaschte	oo1 f t aa0 sh t ax0
 oftippen	oo1 f t i0 p ax0 n
 oftippe	oo1 f t i0 p ax0
-ofgetippt	oo1 f zz ax0 t i0 p t
+ofgetippt	oo1 f g ax0 t i0 p t
 oftrennen	oo1 f t r ae0 n ax0 n
 oftrenne	oo1 f t r ae0 n ax0
 oftrieden	oo1 f t r ie0 d ax0 n
@@ -41886,13 +41717,13 @@ Ofwäertung	oo1 f v aer0 t u0 ng
 ofwäichen	oo1 f v aei0 ch ax0 n
 ofwäiche	oo1 f v aei0 ch ax0
 ofgewach	oo1 f zz ax0 v a0 xh
-ofgewäicht	oo1 f zz ax0 v aei0 ch t
+ofgewäicht	oo1 f g ax0 v aei0 ch t
 ofwäschen	oo1 f v ae0 sh ax0 n
 ofwäsche	oo1 f v ae0 sh ax0
-ofgewäsch	oo1 f zz ae0 v ae0 sh
+ofgewäsch	oo1 f g ax0 v ae0 sh
 ofwéckelen	oo1 f v e0 k ax0 l ax0 n
 ofwéckele	oo1 f v e0 k ax0 l ax0
-ofgewéckelt	oo1 f zz ax0 v e0 k ax0 l t
+ofgewéckelt	oo1 f g ax0 v e0 k ax0 l t
 ofzewéckelen	oo1 f ts ax0 v e0 k ax0 l ax0 n
 ofweien	oo1 f v ai0 ax0 n
 ofweie	oo1 f v ai0 ax0
@@ -41904,25 +41735,24 @@ ofwerfe	oo1 f v aae0 r f ax0
 ofgeworf	oo1 f zz ax0 r v o0 r f
 ofwëschen	oo1 f v ax0 sh ax0 n
 ofwësche	oo1 f v ax0 sh ax0
-ofgewëscht	oo1 f zz ax0 v ax0 sh t
+ofgewëscht	oo1 f g ax0 v ax0 sh t
 ofwielen	oo1 f v ie0 l ax0 n
 ofwiele	oo1 f v ie0 l ax0
-ofgewielt	oo1 f zz ax0 v ie0 l t
+ofgewielt	oo1 f g ax0 v ie0 l t
 ofwieren	oo1 f v ier0 r ax0 n
 ofwiere	oo1 f v ier0 r ax0
-ofgewiert	oo1 f zz ax0 v ier0 t
+ofgewiert	oo1 f g ax0 v ier0 t
 ofwiesselen	oo1 f v ie0 s ax0 l ax0 n
 ofwiessele	oo1 f v ie0 s ax0 l ax0
-ofgewiesselt	oo1 f zz ax0 v ie0 s ax0 l t
+ofgewiesselt	oo1 f g ax0 v ie0 s ax0 l t
 Ofwiesslung	oo1 f v ie0 s l u0 ng
 Ofwiesslungen	oo1 f v ie0 s l u0 ng ax0 n
 Ofwiesslunge	oo1 f v ie0 s l u0 ng ax0
 ofwimmelen	oo1 f v i0 m ax0 l ax0 n
 ofwimmele	oo1 f v i0 m ax0 l ax0
-ofgewimmelt	oo1 f zz ax0 v i0 m ax0 l t
+ofgewimmelt	oo1 f g ax0 v i0 m ax0 l t
 ofwinnen	oo1 f v i0 n ax0 n
 ofwinne	oo1 f v i0 n ax0
-ofgewinnt	oo1 f zz ax0 v i0 n t
 ofzewinnen	oo1 f ts ax0 v i0 n ax0 n
 Ofzeechen	oo1 f ts ee0 ch ax0 n
 Ofzeeche	oo1 f ts ee0 ch ax0
@@ -41932,7 +41762,7 @@ ofzéien	oo1 f ts ei0 ax0 n
 ofzéie	oo1 f ts ei0 ax0
 ofzielen	oo1 f ts ie0 l ax0 n
 ofziele	oo1 f ts ie0 l ax0
-ofgezielt	oo1 f zz ax0 ts ie0 l t
+ofgezielt	oo1 f g ax0 ts ie0 l t
 ofzweigen	oo1 f ts w ai0 zz ax0 n
 ofzweige	oo1 f ts w ai0 zz ax0
 Oganesson	o0 g a0 n ae1 s o0 n
@@ -41957,7 +41787,7 @@ Okkupatioune	o0 k u0 p a0 s j o1 w n ax0
 Ökologinnen	y0 k o0 l oo1 g i0 n ax0 n
 Ökologinne	y0 k o0 l oo1 g i0 n ax0
 Ökonomie	y0 k o0 n o0 m ii1
-Ökonomien	y0 k o0 n o0 m ii1 n
+Ökonomien	y0 k o0 n o0 m ii1 ax0 n
 Ökonomië	y0 k o0 n o0 m ii1 ax1
 Oktav	o0 k t aa1 f
 Oktaven	o0 k t aa1 v ax0 n
@@ -41985,8 +41815,8 @@ Olympiad	o0 l i0 m p j aa1 t
 Olympiaden	o0 l i0 m p j aa1 d ax0 n
 Olympiade	o0 l i0 m p j aa1 d ax0
 Olympiastadion	o0 l i1 m p j aa0 sh t aa0 d j on0
-Olympiastadionen	o0 l i1 m p j aa0 sh t aa0 d j oo0 ax0 n
-Olympiastadione	o0 l i1 m p j aa0 sh t aa0 d j oo0 ax0
+Olympiastadionen	o0 l i1 m p j aa0 sh t aa0 d j on0 ax0 n
+Olympiastadione	o0 l i1 m p j aa0 sh t aa0 d j on0 ax0
 Oman	o0 m aa1 n
 Omaner	o0 m aa1 n er0
 Omanerin	o0 m aa1 n ax0 r i0 n
@@ -42012,9 +41842,8 @@ Onanéieren	o0 n a0 n ei1 ax0 r ax0 n
 onanéiers	o0 n a0 n ei1 er0 s
 onanéiert	o0 n a0 n ei1 er0 t
 onangeneem	o1 n a0 n g ax0 n ee0 m
-onangeneem	o1 n a0 n g ax0 n
-onangeneeme	o1 n a0 n g ax0 n ax0
-onangeneemen	o1 n a0 n g ax0 n ax0 n
+onangeneeme	o1 n a0 n g ax0 n ee0 m ax0
+onangeneemen	o1 n a0 n g ax0 n ee0 m ax0 n
 Onanie	o0 n a0 n ii1
 onanstänneg	o1 n a0 n sh t ae0 n ax0 ch
 onappetitlech	o1 n a0 p ax0 t i0 t l ax0 ch
@@ -42069,9 +41898,9 @@ onduerchsiichtege	o1 n d uer0 ch z ii0 ch t ax0 zz ax0
 ondugen	o1 n d u0 rh ax0 n
 onduge	o1 n d u0 rh ax0
 ondugene	o1 n d u0 rh ax0 n ax0
-Ondugend	o1 n d u0 rh ax0 n t
-Ondugenden	o1 n d u0 rh ax0 n d ax0 n
-Ondugende	o1 n d u0 rh ax0 n d ax0
+Ondugend	o1 n d uu0 rh ax0 n t
+Ondugenden	o1 n d uu0 rh ax0 n d ax0 n
+Ondugende	o1 n d uu0 rh ax0 n d ax0
 oneeneg	o1 n ee0 n ax0 ch
 oneens	o1 n ee0 n s
 onéierlech	o1 n ei0 er0 l ax0 ch
@@ -42115,55 +41944,43 @@ ongebilt	o1 n g ax0 b i0 l t
 ongebilt	o1 n g ax0 b i0
 ongebraucht	o1 n g ax0 b r aeu1 xh t
 ongebremst	o1 n g ax0 b r ae0 m s t
-ongebremst	o1 n g ax0 b r ae0
-ongebremst	o0 n g ax0 b r ae1 m s t
-ongebremstem	o0 n g ax0 b r ae1 ax0 m
+ongebremstem	o0 n g ax0 b r ae1 m s t ax0 m
 Ongedanken	o1 n g ax0 d a0 ng k ax0 n
-Ongedanke	o1 n g ax0 d a0
-Ongedanken	o1 n g ax0 d a0 ng
+Ongedanke	o1 n g ax0 d a0 ng k ax0
 ongedeckt	o1 n g ax0 d ae0 k t
-ongedeckte	o1 n g ax0 d ae0 ax0
+ongedeckte	o1 n g ax0 d ae0 k t ax0
 ongedëlleg	o1 n g ax0 d ax0 l ax0 ch
-ongedëlleg	o1 n g ax0 d ax0 l
 Ongedold	o1 n g ax0 d o0 l t
 Ongedold	o1 n g ax0 d o0
 ongeféier	o0 n g ax1 f ei0 er0
 ongeféierlech	o0 n g ax0 f ei1 er0 l ax0 ch
 ongefrot	o0 n g ax0 f r oo1 t
 ongehalen	o1 n g ax0 h aa0 l ax0 n
-ongehale	o1 n g ax0 h aa0
-ongehalen	o1 n g ax0 h aa0 l
+ongehale	o1 n g ax0 h aa0 l ax0
 Ongeheier	o1 n g ax0 h ai0 er0
 ongeheier	o1 n g ax0 h ai0 er0
 ongeheierlech	o0 n g ax0 h ai1 er0 l ax0 ch
 ongehuwwelt	o1 n g ax0 h u0 v ax0 l t
-ongehuwwelte	o1 n g ax0 h u0 v ax0 ax0
+ongehuwwelte	o1 n g ax0 h u0 v ax0 l t ax0
 ongekämmt	o1 n g ax0 k ae0 m t
 ongekämmt	o1 n g ax0 k ae0
 ongekierzt	o1 n g ax0 k ier0 ts t
 ongekierzt	o1 n g ax0 k ier0
 ongeleeën	o1 n g ax0 l ee0 ax0 n
-ongeleeë	o1 n g ax0
-ongeleeën	o1 n g ax0 l
-ongeleeëner	o1 n g ax0 l er0
+ongeleeë	o1 n g ax0 l ee0 ax0
+ongeleeëner	o1 n g ax0 l ee0 ax0 n er0
 ongëlteg	o1 n g ax0 l t ax0 ch
 ongemälleg	o1 n g ax0 m ae0 l ax0 ch
-ongemälleg	o1 n g ax0 m ae0 l
 ongemitterlech	o0 n g ax0 m i1 t er0 l ax0 ch
 ongemittlech	o1 n g ax0 m i0 t l ax0 ch
-ongemittlech	o1 n g ax0 m i0 t
 ongenee	o1 n g ax0 n ee0
 ongenee	o1 n g ax0
 ongenéiert	o0 n zh ax0 n ei1 er0 t
 ongënschteg	o1 n g ax0 n sh t ax0 ch
-ongënschteg	o1 n g ax0 n sh
 ongenügend	o0 n g ax0 n yy1 zz ax0 n t
-ongenügend	o0 n g ax0 n yy1 zz ax0
 ongeplangt	o1 n g ax0 p l a0 ng t
 ongerecht	o1 n g ax0 r ae0 ch t
-ongerecht	o1 n g ax0 r ae0
 Ongerechtegkeet	o1 n g ax0 r ae0 ch t ax0 ch k ee0 t
-Ongerechtegkeet	o1 n g ax0 r ae0 ch t ax0 ch
 Ongerechtegkeeten	o1 n g ax0 r ae0 ch t ax0 ch ax0 n
 Ongereimtheet	o1 n g ax0 r ai0 m t h ee0 t
 ongerued	o1 n g ax0 r ue0 t
@@ -42179,36 +41996,32 @@ Ongeschécktheet	o1 n g ax0 sh e0 k t h ee0 t
 ongeschminkt	o1 n g ax0 sh m i0 ng k t
 ongeschriwwen	o1 n g ax0 sh r i0 v ax0 n
 ongeschützt	o1 n g ax0 sh y0 ts t
-ongeschützte	o1 n g ax0 sh y0 ax0
+ongeschützte	o1 n g ax0 sh y0 ts t ax0
 ongeseent	o1 n g ax0 z ee0 n t
-ongeseente	o1 n g ax0 z ee0 ax0
-ongeseenten	o1 n g ax0 z ee0 ax0 n
+ongeseente	o1 n g ax0 z ee0 n t ax0
+ongeseenten	o1 n g ax0 z ee0 n t ax0 n
 ongesond	o1 n g ax0 z o0 n t
 ongesond	o1 n g ax0 z o0
 ongespëtzt	o1 n g ax0 sh p ax0 ts t
-ongespëtzt	o1 n g ax0 sh p
 ongestéiert	o1 n g ax0 sh t ei0 er0 t
 ongestrooft	o0 n g ax0 sh t r oo1 f t
 ongewäsch	o1 n g ax0 v ae0 sh
 ongewäsch	o1 n g ax0 v
-ongewäsche	o1 n g ax0 v ax0
-ongewäschen	o1 n g ax0 v ax0 n
+ongewäsche	o1 n g ax0 v ae0 sh ax0
+ongewäschen	o1 n g ax0 v ae0 sh ax0 n
 ongewéinlech	o1 n g ax0 v ei1 n l ax0 ch
-ongewéinlech	o1 n g ax0 v ei1 n
 ongewëss	o1 n g ax0 v ax0 s
-ongewëss	o1 n g ax0 v
 Ongewëssen	o1 n g ax0 v ax0 s ax0 n
-Ongewësse	o1 n g ax0 v ax0
+Ongewësse	o1 n g ax0 v ax0 s ax0
 Ongewëssheet	o1 n g ax0 v ax0 s h ee0 t
-Ongewëssheet	o1 n g ax0 v ax0 s
 ongewinnt	o1 n g ax0 v i0 n t
 ongewinnt	o1 n g ax0 v i0
 ongewollt	o1 n g ax0 v o0 l t
 ongewollt	o1 n g ax0 v o0
-ongewollter	o1 n g ax0 v o0 er0
+ongewollter	o1 n g ax0 v o0 l t er0
 ongezillt	o0 n g ax0 ts i1 l t
-ongezillte	o0 n g ax0 ts i1 ax0
-Ongezilltes	o0 n g ax0 ts i1 ax0 s
+ongezillte	o0 n g ax0 ts i1 l t ax0
+Ongezilltes	o0 n g ax0 ts i1 l t ax0 s
 ongezwongen	o1 n g ax0 ts w o0 ng ax0 n
 ongläich	o1 n g l aei0 ch
 Ongléck	o1 n g l e0 k
@@ -42262,7 +42075,7 @@ onléisbare	o0 n l ei1 s b aa0 r ax0
 onlieserlech	o1 n l ie0 z er0 l ax0 ch
 online	o1 n l ai0 n
 Online-Formulaire	o1 n l ai0 n f o0 r m y0 l aae0 r
-Online-Formulairen	o1 n l ai0 n f o0 r m y0 l aae0 r n
+Online-Formulairen	o1 n l ai0 n f o0 r m y0 l aae0 r ax0 n
 Online-Formulairë	o1 n l ai0 n f o0 r m y0 l aae0 r
 Onlineshop	o1 n l ai0 n sh o0 p
 Onlineshoppen	o1 n l ai0 n sh o0 p ax0 n
@@ -42417,7 +42230,7 @@ onzefriddene	o1 n ts ax0 f r i0 d ax0 n ax0
 Onzefriddenheet	o1 n ts ax0 f r i0 d ax0 n h ee0 t
 onzertrennlech	o0 n ts er0 t r ae1 n l ax0 ch
 Onzième	on1 z j ae0 m
-Onzièmen	on1 z j ae0 m n
+Onzièmen	on1 z j ae0 m ax0 n
 Onzièmë	on1 z j ae0 m
 onziviliséiert	o1 n ts i0 v i0 l i0 z ei0 er0 t
 onzouverlässeg	o1 n ts o0 w f er0 l ae0 s ax0 ch
@@ -42440,7 +42253,7 @@ opbehal	o1 p b ax0 h aa0 l
 opbehäls	o1 p b ax0 h ae0 l s
 opbesseren	o1 p b ae0 s ax0 r ax0 n
 opbessere	o1 p b ae0 s ax0 r ax0
-opgebessert	o1 p zz ae0 b ax0 s er0 t
+opgebessert	o1 p g ax0 b ae0 s er0 t
 opbléien	o1 p b l ei0 ax0 n
 opbléie	o1 p b l ei0 ax0
 opbleiwen	o1 p b l ai0 v ax0 n
@@ -42453,7 +42266,7 @@ opbore	o1 p b oo0 r ax0
 opgeboort	o1 p zz ax0 b oo0 r t
 opbotzen	o1 p b o0 ts ax0 n
 opbotze	o1 p b o0 ts ax0
-opgebotzt	o1 p zz ax0 b o0 ts t
+opgebotzt	o1 p g ax0 b o0 ts t
 opbrauchen	o1 p b r aeu0 xh ax0 n
 opbrauche	o1 p b r aeu0 xh ax0
 opbréngen	o1 p b r e0 ng ax0 n
@@ -42467,13 +42280,13 @@ opbrummen	o1 p b r u0 m ax0 n
 opbrumme	o1 p b r u0 m ax0
 opbueren	o1 p b uer0 r ax0 n
 opbuere	o1 p b uer0 r ax0
-opgebuert	o1 p zz ax0 b uer0 t
+opgebuert	o1 p g ax0 b uer0 t
 opdauchen	o1 p d aeu0 xh ax0 n
 opdauche	o1 p d aeu0 xh ax0
-opgedaucht	o1 p zz ax0 d au0 xh t
+opgedaucht	o1 p g ax0 d aeu0 xh t
 opdecken	o1 p d ae0 k ax0 n
 opdecke	o1 p d ae0 k ax0
-opgedeckt	o1 p zz ae0 d ax0 k t
+opgedeckt	o1 p g ax0 d ae0 k t
 opdeelen	o1 p d ee0 l ax0 n
 opdeele	o1 p d ee0 l ax0
 opgedeelt	o1 p g ax0 d ee0 l t
@@ -42485,7 +42298,7 @@ opdësche	o1 p d ax0 sh ax0
 opgedëscht	o1 p zz ax0 d ax0 sh t
 opdinn	o1 p d i0 n
 opdi	o1 p d i0
-opgedoen	o1 p zz ax0 d o1 ax0 n
+opgedoen	o1 p g ax0 d o1 ax0 n
 opdoen	o1 p d oo0 ax0 n
 opdoe	o1 p d oo0 ax0
 Opdrag	o1 p d r aa0 xh
@@ -42521,7 +42334,6 @@ openee	o0 b ax0 n ee1
 openeentreffen	o0 b ax0 n ee1 n t r ae0 f ax0 n
 openeentreffe	o0 b ax0 n ee1 n t r ae0 f ax0
 Openthalt	o1 b ax0 n t h a0 l t
-Openthalt	o1 b ae0 n t h a0 l t
 Oper	oo1 p er0
 Opere	oo1 p ax0 r ax0
 Operen	oo1 p ax0 r ax0 n
@@ -42556,13 +42368,13 @@ Opfaarten	o1 p f aa0 r t ax0 n
 Opfaarte	o1 p f aa0 r t ax0
 opfaassen	o1 p f aa0 s ax0 n
 opfaasse	o1 p f aa0 s ax0
-opgefaasst	o1 p zz ax0 f aa0 s t
+opgefaasst	o1 p g ax0 f aa0 s t
 Opfaassung	o1 p f aa0 s u0 ng
 Opfaassungen	o1 p f aa0 s u0 ng ax0 n
 Opfaassunge	o1 p f aa0 s u0 ng ax0
 opfalen	o1 p f aa0 l ax0 n
 opfale	o1 p f aa0 l ax0
-opgefall	o1 p zz ax0 f a0 l
+opgefall	o1 p g ax0 f a0 l
 opfälleg	o1 p f ae0 l ax0 ch
 opfälleger	o1 p f ae0 l ax0 zz er0
 opfänken	o1 p f ae0 ng k ax0 n
@@ -42574,7 +42386,7 @@ Opféierungen	o1 p f ei0 ax0 r u0 ng ax0 n
 Opféierunge	o1 p f ei0 ax0 r u0 ng ax0
 opfëllen	o1 p f ax0 l ax0 n
 opfëlle	o1 p f ax0 l ax0
-opgefëllt	o1 p zz ax0 f ax0 l t
+opgefëllt	o1 p g ax0 f ax0 l t
 Opfer	o1 p f er0
 opferen	o1 p f ax0 r ax0 n
 opfere	o1 p f ax0 r ax0
@@ -42592,7 +42404,7 @@ opfroen	o1 p f r oo0 ax0 n
 opfroe	o1 p f r oo0 ax0
 opfuerderen	o1 p f uer0 d ax0 r ax0 n
 opfuerdere	o1 p f uer0 d ax0 r ax0
-opgefuerdert	o1 p zz ax0 f uer0 d er0 t
+opgefuerdert	o1 p g ax0 f uer0 d er0 t
 Opfuerderung	o1 p f uer1 d ax0 r u0 ng
 Opfuerderungen	o1 p f uer1 d ax0 r u0 ng ax0 n
 Opfuerderunge	o1 p f uer1 d ax0 r u0 ng ax0
@@ -42618,8 +42430,8 @@ opgräifen	o1 p g r aei0 f ax0 n
 opgräife	o1 p g r aei0 f ax0
 ophalen	o1 p h aa0 l ax0 n
 ophale	o1 p h aa0 l ax0
-opgehal	o1 p zz ax0 h a0 l
-opgehalen	o1 p zz ax0 h aa0 l ax0 n
+opgehal	o1 p g ax0 h a0 l
+opgehalen	o1 p g ax0 h aa0 l ax0 n
 ophält	o1 p h ae0 l t
 opzehalen	o1 p ts ax0 h aa0 l ax0 n
 ophänken	o1 p h ae0 ng k ax0 n
@@ -42632,13 +42444,12 @@ ophëllefe	o1 p h ax0 l ax0 f ax0
 opgehollef	o1 p zz ax0 h o0 l ax0 f
 ophetzen	o1 p h ae0 ts ax0 n
 ophetze	o1 p h ae0 ts ax0
-opgehetzt	o1 p zz ae0 h ax0 ts t
+opgehetzt	o1 p g ax0 h ae0 ts t
 ophëtzen	o1 p h ax0 ts ax0 n
 ophëtze	o1 p h ax0 ts ax0
-opgehëtzt	o1 p zz ax0 h ax0 ts t
+opgehëtzt	o1 p g ax0 h ax0 ts t
 ophiewen	o1 p h ie0 v ax0 n
 ophiewe	o1 p h ie0 v ax0
-opgehuewen	o1 p zz ax0 h ue0 v ax0 n
 ophuelen	o1 p h ue0 l ax0 n
 ophuele	o1 p h ue0 l ax0
 opgeholl	o1 p zz ax0 h o0 l
@@ -42653,24 +42464,24 @@ opjoen	o1 p j oo0 ax0 n
 opjoe	o1 p j oo0 ax0
 opkachen	o1 p k a0 xh ax0 n
 opkache	o1 p k a0 xh ax0
-opgekacht	o1 p zz ax0 k a0 xh t
+opgekacht	o1 p g ax0 k a0 xh t
 opkafen	o1 p k aa0 f ax0 n
 opkafe	o1 p k aa0 f ax0
 opkaaft	o1 p k aa0 f t
 opkaf	o1 p k aa0 f
 opkämmen	o1 p k ae0 m ax0 n
 opkämme	o1 p k ae0 m ax0
-opgekämmt	o1 p zz ae0 k ae0 m t
+opgekämmt	o1 p g ax0 k ae0 m t
 opzekämmen	o1 p ts ae0 k ae0 m ax0 n
 opkappen	o1 p k a0 p ax0 n
 opkappe	o1 p k a0 p ax0
-opgekappt	o1 p zz ax0 k a0 p t
+opgekappt	o1 p g ax0 k a0 p t
 opkéipen	o1 p k ei0 p ax0 n
 opkéipe	o1 p k ei0 p ax0
 opgekéipt	o1 p zz ax0 k ei0 p t
 opkieren	o1 p k ier0 r ax0 n
 opkiere	o1 p k ier0 r ax0
-opgekiert	o1 p zz ax0 k ier0 t
+opgekiert	o1 p g ax0 k ier0 t
 opklappen	o1 p k l a0 p ax0 n
 opklappe	o1 p k l a0 p ax0
 opklären	o1 p k l aae0 r ax0 n
@@ -42694,24 +42505,24 @@ opkréie	o1 p k r ei0 ax0
 opkritt	o1 p k r i0 t
 opkucken	o1 p k u0 k ax0 n
 opkucke	o1 p k u0 k ax0
-opgekuckt	o1 p zz ax0 k u0 k t
+opgekuckt	o1 p g ax0 k u0 k t
 oplackeren	o1 p l a0 k ax0 r ax0 n
 oplackere	o1 p l a0 k ax0 r ax0
-opgelackert	o1 p zz ax0 l a0 k er0 t
+opgelackert	o1 p g ax0 l a0 k er0 t
 oplafen	o1 p l aa0 f ax0 n
 oplafe	o1 p l aa0 f ax0
-opgelaf	o1 p zz ax0 l a0 f
+opgelaf	o1 p g ax0 l a0 f
 Oplag	o1 p l aa0 xh
 Oplagen	o1 p l aa0 rh ax0 n
 Oplage	o1 p l aa0 rh ax0
 oplammelen	o1 p l a0 m ax0 l ax0 n
 oplammele	o1 p l a0 m ax0 l ax0
-opgelammelt	o1 p zz ax0 l a0 m ax0 l t
+opgelammelt	o1 p g ax0 l a0 m ax0 l t
 oplaueren	o1 p l au0 ax0 r ax0 n
 oplauere	o1 p l au0 ax0 r ax0
 oplecken	o1 p l ae0 k ax0 n
 oplecke	o1 p l ae0 k ax0
-opgeleckt	o1 p zz ae0 l ax0 k t
+opgeleckt	o1 p g ax0 l ae0 k t
 opleeën	o1 p l ee0 ax0 n
 opleeë	o1 p l ee0 ax0
 opleien	o1 p l ai0 ax0 n
@@ -42719,7 +42530,7 @@ opleie	o1 p l ai0 ax0
 opläit	o1 p l aei0 t
 opléisen	o1 p l ei0 z ax0 n
 opléise	o1 p l ei0 z ax0
-opgeléist	o1 p zz ax0 l ei0 s t
+opgeléist	o1 p g ax0 l ei0 s t
 opzeléisen	o1 p ts ax0 l ei0 z ax0 n
 Opléisung	o1 p l ei0 z u0 ng
 Opléisungen	o1 p l ei0 z u0 ng ax0 n
@@ -42734,15 +42545,15 @@ Oploen	o1 p l oo0 ax0 n
 Oploe	o1 p l oo0 ax0
 oploossen	o1 p l oo0 s ax0 n
 oploosse	o1 p l oo0 s ax0
-opgelooss	o1 p zz ax0 l oo0 s
+opgelooss	o1 p g ax0 l oo0 s
 opzeloossen	o1 p ts ax0 l oo0 s ax0 n
 oplueden	o1 p l ue0 d ax0 n
 opluede	o1 p l ue0 d ax0
-opgelueden	o1 p zz ax0 l ue0 d ax0 n
+opgelueden	o1 p g ax0 l ue0 d ax0 n
 opmaachen	o1 p m aa0 xh ax0 n
 opmaache	o1 p m aa0 xh ax0
-opgemaach	o1 p zz ax0 m aa0 xh
-opgemaacht	o1 p zz ax0 m aa0 xh t
+opgemaach	o1 p g ax0 m aa0 xh
+opgemaacht	o1 p g ax0 m aa0 xh t
 opmécht	o1 p m e0 ch t
 opzemaachen	o1 p ts ax0 m aa0 xh ax0 n
 Opmaachung	o1 p m aa0 xh u0 ng
@@ -42753,7 +42564,7 @@ Opmierksamkeet	o1 p m ier0 k s aa0 m k ee0 t
 Opmierksamkeeten	o1 p m ier0 k s aa0 m k ee0 t ax0 n
 opmiessen	o1 p m ie0 s ax0 n
 opmiesse	o1 p m ie0 s ax0
-opgemiess	o1 p zz ax0 m ie0 s
+opgemiess	o1 p g ax0 m ie0 s
 opmonteren	o1 p m o0 n t ax0 r ax0 n
 opmontere	o1 p m o0 n t ax0 r ax0
 Opmonterung	o1 p m o0 n t ax0 r u0 ng
@@ -42761,7 +42572,7 @@ Opmonterungen	o1 p m o0 n t ax0 r u0 ng ax0 n
 Opmonterunge	o1 p m o0 n t ax0 r u0 ng ax0
 opmoossen	o1 p m oo0 s ax0 n
 opmoosse	o1 p m oo0 s ax0
-opgemooss	o1 p zz ax0 m oo0 s
+opgemooss	o1 p g ax0 m oo0 s
 Opnam	o1 p n aa0 m
 Opname	o1 p n aa0 m ax0
 Opnamen	o1 p n aa0 m ax0 n
@@ -42772,7 +42583,7 @@ opootme	o1 p oo0 t m ax0
 oppäppelen	o1 p ae0 p ax0 l ax0 n
 oppäppele	o1 p ae0 p ax0 l ax0
 oppassen	o1 p a0 s ax0 n
-oppasse	o1 p p a0 s ax0
+oppasse	o1 p a0 s ax0
 oppass	o1 p a0 s
 oppasst	o1 p a0 s t
 oppechen	o1 p ae0 ch ax0 n
@@ -42820,17 +42631,17 @@ Opputschmëttelen	o1 p u0 t sh m ax0 t ax0 l ax0 n
 Opputschmëttele	o1 p u0 t sh m ax0 t ax0 l ax0
 oprafen	o1 p r aa0 f ax0 n
 oprafe	o1 p r aa0 f ax0
-opgeraaft	o1 p zz ax0 r aa0 f t
-opgeraf	o1 p zz ax0 r a0 f
+opgeraaft	o1 p g ax0 r aa0 f t
+opgeraf	o1 p g ax0 r a0 f
 opräissen	o1 p r aei0 s ax0 n
 opräisse	o1 p r aei0 s ax0
 opgerass	o1 p zz ax0 r a0 s
 oprappen	o1 p r a0 p ax0 n
 oprappe	o1 p r a0 p ax0
-opgerappt	o1 p zz ax0 r a0 p t
+opgerappt	o1 p g ax0 r a0 p t
 opraumen	o1 p r au0 m ax0 n
 opraume	o1 p r au0 m ax0
-opgeraumt	o1 p zz ax0 r au0 m t
+opgeraumt	o1 p g ax0 r au0 m t
 oprechterhalen	o1 p r ae0 ch t er0 h aa0 l ax0 n
 oprechterhale	o1 p r ae0 ch t er0 h aa0 l ax0
 oprechterhal	o1 p r ae0 ch t er0 h aa0 l
@@ -42843,11 +42654,11 @@ opréieren	o1 p r ei0 ax0 r ax0 n
 opréiere	o1 p r ei0 ax0 r ax0
 oprënnen	o1 p r ax0 n ax0 n
 oprënne	o1 p r ax0 n ax0
-opgerënnt	o1 p zz ax0 r ax0 n t
+opgerënnt	o1 p g ax0 r ax0 n t
 opzerënnen	o1 p ts ax0 r ax0 n ax0 n
 oprëselen	o1 p r ax0 z ax0 l ax0 n
 oprësele	o1 p r ax0 z ax0 l ax0
-opgerëselt	o1 p zz ax0 r ax0 z ax0 l t
+opgerëselt	o1 p g ax0 r ax0 z ax0 l t
 opriichten	o1 p r ii0 ch t ax0 n
 opriichte	o1 p r ii0 ch t ax0
 opronnen	o1 p r o0 n ax0 n
@@ -42858,16 +42669,16 @@ Opruff	o1 p r u0 f
 Opruffer	o1 p r u0 f er0
 opruffen	o1 p r u0 f ax0 n
 opruffe	o1 p r u0 f ax0
-opgeruff	o1 p zz ax0 r u0 f
+opgeruff	o1 p g ax0 r u0 f
 oprifft	o1 p r i0 f t
 oprullen	o1 p r u0 l ax0 n
 oprulle	o1 p r u0 l ax0
-opgerullt	o1 p zz ax0 r u0 l t
+opgerullt	o1 p g ax0 r u0 l t
 Opsaz	o1 p z aa0 ts
 Opsätz	o1 p z ae0 ts
 opschaffen	o1 p sh a0 f ax0 n
 opschaffe	o1 p sh a0 f ax0
-opgeschafft	o1 p zz ax0 sh a0 f t
+opgeschafft	o1 p g ax0 sh a0 f t
 opzeschaffen	o1 p ts ax0 sh a0 f ax0 n
 opschëdden	o1 p sh ax0 d ax0 n
 opschëdde	o1 p sh ax0 d ax0
@@ -42937,7 +42748,7 @@ opstrecke	o1 p sh t r ae0 k ax0
 Optakt	o1 p t a0 k t
 optauchen	o0 p t aeu0 xh ax0 n
 optauche	o1 p t aeu0 xh ax0
-opgetaucht	o1 p zz ax0 t au0 xh t
+opgetaucht	o1 p g ax0 t aeu0 xh t
 optéieren	o0 p t ei1 ax0 r ax0 n
 optéiere	o0 p t ei1 ax0 r ax0
 optéier	o0 p t ei1 er0
@@ -42946,7 +42757,7 @@ optéiert	o0 p t ei1 er0 t
 optesch	o1 p t ax0 sh
 optiermen	o1 p t ier0 m ax0 n
 optierme	o1 p t ier0 m ax0
-opgetiermt	o1 p zz ax0 t ier0 m t
+opgetiermt	o1 p g ax0 t ier0 m t
 Optik	o1 p t i0 k
 Optiker	o1 p t i0 k er0
 Optikerin	o1 p t i0 k ax0 r i0 n
@@ -42999,10 +42810,10 @@ opwändeg	o1 p v ae0 n d ax0 ch
 opwänneg	o1 p v ae0 n ax0 ch
 opwéckelen	o1 p v e0 k ax0 l ax0 n
 opwéckele	o1 p v e0 k ax0 l ax0
-opgewéckelt	o1 p zz ax0 v e0 k ax0 l t
+opgewéckelt	o1 p g ax0 v e0 k ax0 l t
 opweechen	o1 p v ee0 ch ax0 n
 opweeche	o1 p v ee0 ch ax0
-opgeweecht	o1 p zz ax0 v ee0 ch t
+opgeweecht	o1 p g ax0 v ee0 ch t
 opweecht	o1 p v ee0 ch t
 opweisen	o1 p v ai0 z ax0 n
 opweise	o1 p v ai0 z ax0
@@ -43015,28 +42826,28 @@ opwerfe	o1 p v aae0 r f ax0
 opgeworf	o1 p zz ax0 r v o0 r f
 opwëschen	o1 p v ax0 sh ax0 n
 opwësche	o1 p v ax0 sh ax0
-opgewëscht	o1 p zz ax0 v ax0 sh t
+opgewëscht	o1 p g ax0 v ax0 sh t
 opwiermen	o1 p v ier0 m ax0 n
 opwierme	o1 p v ier0 m ax0
 opgewiermt	o1 p g ax0 v ier0 m t
 opwuessen	o1 p v ue0 s ax0 n
 opwuesse	o1 p v ue0 s ax0
-opgewuess	o1 p zz ax0 v ue0 s
+opgewuess	o1 p g ax0 v ue0 s
 opzewuessen	o1 p ts ax0 v ue0 s ax0 n
 opwullen	o1 p v u0 l ax0 n
 opwulle	o1 p v u0 l ax0
-opgewullt	o1 p zz ax0 v u0 l t
+opgewullt	o1 p g ax0 v u0 l t
 opzéien	o1 p ts ei0 ax0 n
 opzéie	o1 p ts ei0 ax0
 opzielen	o1 p ts ie0 l ax0 n
 opziele	o1 p ts ie0 l ax0
-opgezielt	o1 p zz ax0 ts ie0 l t
+opgezielt	o1 p g ax0 ts ie0 l t
 Opzielung	o1 p ts ie0 l u0 ng
 Opzielungen	o1 p ts ie0 l u0 ng ax0 n
 Opzielunge	o1 p ts ie0 l u0 ng ax0
 opzillen	o1 p ts i0 l ax0 n
 opzille	o1 p ts i0 l ax0
-opgezillt	o1 p zz ax0 ts i0 l t
+opgezillt	o1 p g ax0 ts i0 l t
 opzräissen	o1 p ts r aei0 s ax0 n
 opzräisse	o1 p ts r aei0 s ax0
 opzrass	o1 p ts r a0 s
@@ -43048,7 +42859,7 @@ Oralle	oo0 r a1 l ax0
 oral	o0 r aa1 l
 oralem	o0 r aa1 l ax0 m
 Orange	o1 r an0 sh
-Orangen	o1 r an0 sh n
+Orangen	o1 r an0 zh ax0 n
 Orangë	o1 r an0 sh
 orange	o1 r an0 sh
 oranget	o1 r an0 sh t
@@ -43079,14 +42890,14 @@ Ordinalzuelen	o0 r d i0 n aa1 l ts ue0 l ax0 n
 Ordinalzuele	o0 r d i0 n aa1 l ts ue0 l ax0
 ordinär	o0 r d i0 n aer1
 ordinäert	o0 r d i0 n aer1 t
-ordinäre	o0 r d i0 n aer1 ax0
+ordinäre	o0 r d i0 n aer1 r ax0
 ordonéieren	o0 r d o0 n ei1 ax0 r ax0 n
 ordonéiere	o0 r d o0 n ei1 ax0 r ax0
 ordonéier	o0 r d o0 n ei1 er0
 ordonéiers	o0 r d o0 n ei1 er0 s
 ordonéiert	o0 r d o0 n ei1 er0 t
 Ordonnance	o0 r d o0 n an1 s
-Ordonnancen	o0 r d o0 n an1 s n
+Ordonnancen	o0 r d o0 n an1 s ax0 n
 Ordonnancë	o0 r d o0 n an1 s
 Organ	o0 r g aa1 n
 Organer	o0 r g aa1 n er0
@@ -43102,7 +42913,7 @@ Organisatioun	o0 r g a0 n i0 z a0 s j o1 w n
 organisatoresch	o0 r g a0 n i0 z a0 t oo1 r ax0 sh
 organisatoresche	o0 r g a0 n i0 z a0 t oo1 r ax0 sh ax0
 Organisatrice	o0 r g a0 n i0 z a0 t r i1 s
-Organisatricen	o0 r g a0 n i0 z a0 t r i1 s n
+Organisatricen	o0 r g a0 n i0 z a0 t r i1 s ax0 n
 Organisatricë	o0 r g a0 n i0 z a0 t r i1 s
 organiséieren	o0 r g aa0 n i0 z ei1 ax0 r ax0 n
 organiséiere	o0 r g aa0 n i0 z ei1 ax0 r ax0
@@ -43137,8 +42948,8 @@ Originalschreifweise	o0 r i0 zh i0 n aa0 l sh r ai1 f v ai0 z ax0
 Originaltext	o0 r i0 zh i0 n aa1 l t ae0 k s t
 Originaltexter	o0 r i0 zh i0 n aa1 l t ae0 k s t er0
 Origine	o0 r i0 zh i1 n
-Originnen	o0 r i0 zh i1 n n
-Originne	o0 r i0 zh i1 n
+Originnen	o0 r i0 zh i1 n ax0 n
+Originne	o0 r i0 zh i1 n ax0
 originell	o0 r i0 zh i0 n ae1 l
 Originn	o0 r i0 g i1 n
 Orkan	o0 r k aa1 n
@@ -43166,14 +42977,14 @@ Orthofonistinnen	o0 r t o0 f o0 n i1 s t i0 n ax0 n
 Orthofonistinne	o0 r t o0 f o0 n i1 s t i0 n ax0
 orthografesch	o0 r t o0 g r aa1 f ax0 sh
 Orthografie	o0 r t o0 g r a0 f ii1
-Orthografien	o0 r t o0 g r a0 f ii1 n
+Orthografien	o0 r t o0 g r a0 f ii1 ax0 n
 Orthografië	o0 r t o0 g r a0 f ii1 ax1
 Orthografiesreegel	o0 r t o0 g r a0 f ii1 s r ee0 zz ax0 l
 Orthografiesreegelen	o0 r t o0 g r a0 f ii1 s r ee0 zz ax0 l ax0 n
 Orthografiesreegele	o0 r t o0 g r a0 f ii1 s r ee0 zz ax0 l ax0
 orthographesch	o0 r t o0 g r aa1 f ax0 sh
 Orthographie	o0 r t o0 g r a0 f ii1
-Orthographien	o0 r t o0 g r a0 f ii1 n
+Orthographien	o0 r t o0 g r a0 f ii1 ax0 n
 Orthographië	o0 r t o0 g r a0 f ii1 ax1
 Orthographiesreegel	o0 r t o0 g r a0 f ii1 s r ee0 zz ax0 l
 Orthographiesreegelen	o0 r t o0 g r a0 f ii1 s r ee0 zz ax0 l ax0 n
@@ -43224,8 +43035,8 @@ Otemstëllstand	oo1 t ax0 m sh t ax0 l sh t a0 n t
 Otemstëllstänn	oo1 t ax0 m sh t ax0 l sh t ae0 n
 Otemweeër	oo1 t ax0 m v ee0 er0
 Otite	o0 t i1 t
-Otitten	o0 t i1 t n
-Otitte	o0 t i1 t
+Otitten	o0 t i1 t ax0 n
+Otitte	o0 t i1 t ax0
 Otitt	o0 t i1 t
 Ouer	o1 w er0
 Ouer(en)	o1 w er0 ae1 n
@@ -43293,9 +43104,9 @@ Outil	u0 t ii1
 Outilen	u0 t ii1 ax0 n
 Outile	u0 t ii1 ax0
 Outsider	au1 ts ai0 d er0
-Outsidere	au1 ts i0 d ax0 r ax0
+Outsidere	au1 ts ai0 d ax0 r ax0
 Ouverture	u0 v aae0 r t yy1 r
-Ouverturen	u0 v aae0 r t yy1 r n
+Ouverturen	u0 v aae0 r t yy1 r ax0 n
 Ouverturë	u0 v aae0 r t u1 r
 Ouvertureszäiten	u0 v aae0 r t yy1 r s ts aei0 t ax0 n
 Ouvertureszäite	u0 v aae0 r t yy1 r s ts aei0 t ax0
@@ -43550,10 +43361,10 @@ Paltongszéierin	p a1 l t o0 ng s ts ei0 ax0 r i0 n
 Paltongszéierinnen	p a1 l t o0 ng s ts ei0 ax0 r i0 n ax0 n
 Paltongszéierinne	p a1 l t o0 ng s ts ei0 ax0 r i0 n ax0
 Pampelmousse	p an0 m p ax0 l m u1 s
-Pampelmoussen	p an0 m p ax0 l m u1 s n
+Pampelmoussen	p an0 m p ax0 l m u1 s ax0 n
 Pampelmoussë	p an0 m p ax0 l m u1 s
 Pamplemousse	p an0 m p l ax0 m u1 s
-Pamplemoussen	p an0 m p l ax0 m u1 s n
+Pamplemoussen	p an0 m p l ax0 m u1 s ax0 n
 Pamplemoussë	p an0 m p l ax0 m u1 s
 Pan	p aa1 n
 Panen	p aa1 n ax0 n
@@ -43571,11 +43382,10 @@ panaschéier	p a1 n a0 sh ei0 er0
 panaschéiers	p a1 n a0 sh ei0 er0 s
 panaschéiert	p a1 n a0 sh ei0 er0 t
 Pancetta	p a0 n t sh ae1 t aa0
-Pancetta	p a0 n t sh ae1
-Pancettaen	p a0 n t sh ae1 ax0 n
-Pancettae	p a0 n t sh ae1 ax0
+Pancettaen	p a0 n t sh ae1 t aa0 ax0 n
+Pancettae	p a0 n t sh ae1 t aa0 ax0
 Pandemie	p a0 n d e0 m ii1
-Pandemien	p a0 n d e0 m ii1 n
+Pandemien	p a0 n d e0 m ii1 ax0 n
 Pandemië	p a0 n d e0 m ii1 ax1
 Pandemieplang	p a0 n d e0 m ii1 p l a0 ng
 Pandemieplangen	p a0 n d e0 m ii1 p l a0 ng ax0 n
@@ -43633,7 +43443,7 @@ Panther	p a1 n t er0
 Pantheren	p a1 n t ax0 r ax0 n
 Panthere	p a1 n t ax0 r ax0
 Pantomime	p a0 n t o0 m i1 m
-Pantomimen	p a0 n t o0 m i1 m n
+Pantomimen	p a0 n t o0 m i1 m ax0 n
 Pantomimë	p a0 n t o0 m i1 m
 Panz	p a1 n ts
 Pänz	p ae1 n ts
@@ -43678,7 +43488,7 @@ pap	p aa1 p
 Paperassen	p a0 p ax0 r a1 s ax0 n
 Paperasse	p a0 p ax0 r a1 s ax0
 Papeterie	p a0 p ax0 t ax0 r i1
-Papeterien	p a0 p ax0 t ax0 r i1 n
+Papeterien	p a0 p ax0 t ax0 r i1 ax0 n
 Papeterië	p a0 p ax0 t ax0 r i1 ax1
 Papiermâché	p a0 p j ee0 m aa1 sh ee0
 Papp	p a1 p
@@ -43701,8 +43511,8 @@ Par	p aa1 r
 Paren	p aa1 r ax0 n
 Pare	p aa1 r ax0
 Parachutist	p a0 r a0 sh y0 t i1 s t
-Parachutiste	p a0 r a0 sh u0 t i1 s t ax0
-Parachutisten	p a0 r a0 sh u0 t i1 s t ax0 n
+Parachutiste	p a0 r a0 sh y0 t i1 s t ax0
+Parachutisten	p a0 r a0 sh y0 t i1 s t ax0 n
 Parachutistin	p a0 r a0 sh y0 t i1 s t i0 n
 Parachutistinnen	p a0 r a0 sh y0 t i1 s t i0 n ax0 n
 Parachutistinne	p a0 r a0 sh y0 t i1 s t i0 n ax0
@@ -43754,14 +43564,12 @@ Parametere	p a0 r a0 m ee1 t ax0 r ax0
 Parameteren	p a0 r a0 m ee1 t ax0 r ax0 n
 Paranoia	p a0 r aa0 n o1 j aa0
 paranoid	p a0 r aa0 n o0 ii1 t
-paranoid	p a0 r aa0 n o0 ii1
 Paranoiker	p a0 r aa0 n oi1 i0 k er0
 Paranoikerin	p a0 r aa0 n oi1 i0 k ax0 r i0 n
-Paranoikerin	p a0 r aa0 n oi1 i0 k ax0 r
-Paranoikerinnen	p a0 r aa0 n oi1 i0 k ax0 r ax0 n
-Paranoikerinne	p a0 r aa0 n oi1 i0 k ax0 r ax0
+Paranoikerinnen	p a0 r aa0 n oi1 i0 k ax0 r i0 n ax0 n
+Paranoikerinne	p a0 r aa0 n oi1 i0 k ax0 r i0 n ax0
 Paraphe	p a0 r a1 f
-Paraphen	p a0 r a1 f n
+Paraphen	p a0 r a1 f ax0 n
 Paraphë	p a0 r a1 f
 paraphéieren	p a0 r a0 f ei1 ax0 r ax0 n
 paraphéiere	p a0 r a0 f ei1 ax0 r ax0
@@ -43818,7 +43626,7 @@ Pärelsketten	p aae1 r ax0 l s k ae0 t ax0 n
 Pärelskette	p aae1 r ax0 l s k ae0 t ax0
 Parfum	p a1 r f in0
 Parfumen	p a1 r f in0 ax0 n
-Parfume	p a1 r f uu0 ax0
+Parfume	p a1 r f in0 ax0
 parfüméieren	p a0 r f y0 m ei1 ax0 r ax0 n
 parfüméiere	p a0 r f y0 m ei1 ax0 r ax0
 parfüméier	p a0 r f y0 m ei1 er0
@@ -43830,10 +43638,10 @@ parfuméier	p a0 r f y0 m ei1 er0
 parfuméiers	p a0 r f y0 m ei1 er0 s
 parfuméiert	p a0 r f y0 m ei1 er0 t
 Parfümerie	p a0 r f y0 m ax0 r ii1
-Parfümerien	p a0 r f y0 m ax0 r ii1 n
+Parfümerien	p a0 r f y0 m ax0 r ii1 ax0 n
 Parfümerië	p a0 r f y0 m ax0 r ii1 ax1
 Parfumerie	p a0 r f y0 m ax0 r ii1
-Parfumerien	p a0 r f y0 m ax0 r ii1 n
+Parfumerien	p a0 r f y0 m ax0 r ii1 ax0 n
 Parfumerië	p a0 r f y0 m ax0 r ii1 ax1
 Paritéit	p a0 r i0 t ei1 t
 Park	p a1 r k
@@ -43875,7 +43683,7 @@ parodéier	p a0 r o0 d ei1 er0
 parodéiers	p a0 r o0 d ei1 er0 s
 parodéiert	p a0 r o0 d ei1 er0 t
 Parodie	p a0 r o0 d ii1
-Parodien	p a0 r o0 d ii1 n
+Parodien	p a0 r o0 d ii1 ax0 n
 Parodië	p a0 r o0 d ii1 ax1
 Parodontos	p a0 r o0 d o0 n t oo1 s
 Parol	p a0 r oo1 l
@@ -43910,7 +43718,7 @@ Parteispëtzt	p a0 r t ai1 sh p ax0 ts t
 Parteispëtzten	p a0 r t ai1 sh p ax0 ts t ax0 n
 Parteispëtzte	p a0 r t ai1 sh p ax0 ts t ax0
 Parterre	p a0 r t aae1 r
-Parterren	p a0 r t aae1 r n
+Parterren	p a0 r t aae1 r ax0 n
 Parterrë	p a0 r t aae1 r
 Participant	p a0 r t i1 s i0 p an0
 Participantë	p a0 r t i1 s i0 p an0 ax1
@@ -43927,7 +43735,7 @@ participéier	p a0 r t i0 s i0 p ei1 er0
 participéiers	p a0 r t i0 s i0 p ei1 er0 s
 participéiert	p a0 r t i0 s i0 p ei1 er0 t
 Partie	p a1 r t ii0
-Partien	p a1 r t ii0 n
+Partien	p a1 r t ii0 ax0 n
 Partië	p a1 r t ii0 ax1
 partiell	p a0 r ts j ae1 l
 Partikel	p a0 r t i1 k ax0 l
@@ -43943,8 +43751,8 @@ Partitioun	p a0 r t i0 s j o1 w n
 Partitiounen	p a0 r t i0 s j o1 w n ax0 n
 Partitioune	p a0 r t i0 s j o1 w n ax0
 Partitur	p a0 r t i0 t uer1
-Partituren	p a0 r t i0 t uu1 ax0 n
-Partiture	p a0 r t i0 t uu1 ax0
+Partituren	p a0 r t i0 t uu1 r ax0 n
+Partiture	p a0 r t i0 t uu1 r ax0
 Partizip	p a1 r t i0 ts i0 p
 Partizipen	p a1 r t i0 ts i0 p ax0 n
 Partizipe	p a1 r t i0 ts i0 p ax0
@@ -44039,11 +43847,11 @@ Passeur	p a1 s ooe0 r
 Passeure	p a1 s ooe0 r ax0
 Passeuren	p a1 s ooe0 r ax0 n
 Passeuse	p a1 s yy0 s
-Passeusen	p a1 s yy0 s n
+Passeusen	p a1 s yy0 z ax0 n
 Passeusë	p a1 s yy0 s
 Passe-vite	p a0 s v i1 t
-Passe-vitten	p a0 s v i1 t n
-Passe-vitte	p a0 s v i1 t
+Passe-vitten	p a0 s v i1 t ax0 n
+Passe-vitte	p a0 s v i1 t ax0
 Passfoto	p a1 s f o0 t oo0
 Passfotoen	p a1 s f o0 t oo0 ax0 n
 Passfotoe	p a1 s f o0 t oo0 ax0
@@ -44141,8 +43949,8 @@ Patriotinnen	p a0 t r i0 oo1 t i0 n ax0 n
 Patriotinne	p a0 t r i0 oo1 t i0 n ax0
 Patriotismus	p a0 t r i0 o0 t i1 s m u0 s
 Patron	p a1 t r on0
-Patronen	p a1 t r oo0 ax0 n
-Patrone	p a1 t r oo0 ax0
+Patronen	p a1 t r on0 ax0 n
+Patrone	p a1 t r on0 ax0
 Patronage	p a0 t r o0 n aa1 sh
 Patronat	p a0 t r o0 n aa1 t
 patronéieren	p a0 t r o0 n ei1 ax0 r ax0 n
@@ -44151,7 +43959,7 @@ patronéier	p a0 t r o0 n ei1 er0
 patronéiers	p a0 t r o0 n ei1 er0 s
 patronéiert	p a0 t r o0 n ei1 er0 t
 Patronne	p a1 t r o0 n
-Patronnen	p a1 t r o0 n n
+Patronnen	p a1 t r o0 n ax0 n
 Patronnë	p a1 t r o0 n
 Patroun	p a0 t r o1 w n
 Patrounen	p a0 t r o1 w n ax0 n
@@ -44300,8 +44108,8 @@ pëffere	p ax1 f ax0 r ax0
 gepëffert	g ax0 p ax1 f er0 t
 pëffert	p ax1 f er0 t
 Pefferkär	p ae1 f er0 k aer0
-Pefferkären	p ae1 f er0 k aer0 ax0 n
-Pefferkäre	p ae1 f er0 k aer0 ax0
+Pefferkären	p ae1 f er0 k aer0 r ax0 n
+Pefferkäre	p ae1 f er0 k aer0 r ax0
 Peffermënz	p ae1 f er0 m ax0 n ts
 Peffermillen	p ae1 f er0 m i0 l ax0 n
 Peffermille	p ae1 f er0 m i0 l ax0
@@ -44347,8 +44155,8 @@ Pellerin	p ae1 l ax0 r i0 n
 Pellerinnen	p ae1 l ax0 r i0 n ax0 n
 Pellerinne	p ae1 l ax0 r i0 n ax0
 Peloton	p l o1 t on0
-Pelotonen	p l o1 t oo0 ax0 n
-Pelotone	p l o1 t oo0 ax0
+Pelotonen	p l o1 t on0 ax0 n
+Pelotone	p l o1 t on0 ax0
 Pelz	p ae1 l ts
 Pelzer	p ae1 l ts er0
 pelzeg	p ae1 l ts ax0 ch
@@ -44421,7 +44229,7 @@ pënsel	p ax1 n z ax0 l
 pënsels	p ax1 n z ax0 l s
 pënselt	p ax1 n z ax0 l t
 Pensionaire	p an0 s j o0 n aae1 r
-Pensionairen	p an0 s j o0 n aae1 r n
+Pensionairen	p an0 s j o0 n aae1 r ax0 n
 Pensionairë	p an0 s j o0 n aae1 r
 Pensionairin	p an0 s j o0 n aae1 r i0 n
 Pensionairinnen	p an0 s j o0 n aae1 r i0 n ax0 n
@@ -44447,8 +44255,8 @@ Pente	p an1 t
 Penthaus	p ae1 n t h au0 s
 Penthaiser	p ae1 n t h ai0 z er0
 Peperoni	p ae0 p ax0 r oo1 n ii0
-Peperonie	p ae0 p ax0 r oo1 n ie0
-Peperonien	p ae0 p ax0 r oo1 n ie0 n
+Peperonie	p ae0 p ax0 r oo1 n ii0 ax0
+Peperonien	p ae0 p ax0 r oo1 n ii0 ax0 n
 Pëppchen	p ax1 p ch ax0 n
 Pëppche	p ax1 p ch ax0
 Pëppel	p ax1 p ax0 l
@@ -44483,7 +44291,7 @@ perforéier	p aae0 r f o0 r ei1 er0
 perforéiers	p aae0 r f o0 r ei1 er0 s
 perforéiert	p aae0 r f o0 r ei1 er0 t
 Performance	p aae0 r f o0 r m an1 s
-Performancen	p aae0 r f o0 r m an1 s n
+Performancen	p aae0 r f o0 r m an1 s ax0 n
 Performancë	p aae0 r f o0 r m an1 s
 performant	p aae0 r f o0 r m a1 n t
 Perfusioun	p aae0 r f y0 z j o1 w n
@@ -44495,14 +44303,14 @@ Pergola	p aae0 r g o1 l aa0
 Pergolaen	p aae0 r g o1 l aa0 ax0 n
 Pergolae	p aae0 r g o1 l aa0 ax0
 Pericardite	p e0 r i0 k a0 r d i1 t
-Pericarditten	p e0 r i0 k a0 r d i1 t n
-Pericarditte	p e0 r i0 k a0 r d i1 t
+Pericarditten	p e0 r i0 k a0 r d i1 t ax0 n
+Pericarditte	p e0 r i0 k a0 r d i1 t ax0
 Periduralanästhesie	p e1 r i0 d uu0 r aa0 l a0 n ae0 s t e0 z ii0
-Periduralanästhesien	p e1 r i0 d uu0 r aa0 l a0 n ae0 s t e0 z ii0 n
+Periduralanästhesien	p e1 r i0 d uu0 r aa0 l a0 n ae0 s t e0 z ii0 ax0 n
 Periduralanästhesië	p e0 r i0 d uu0 r aa0 l a0 n ae0 s t e0 z ii0 ax1
 Peridurale	p e0 r i0 d y0 r a1 l
-Peridurallen	p e0 r i0 d y0 r a1 l n
-Periduralle	p e0 r i0 d y0 r a1 l
+Peridurallen	p e0 r i0 d y0 r a1 l ax0 n
+Periduralle	p e0 r i0 d y0 r a1 l ax0
 Perikarditt	p e0 r i0 k a0 r d i1 t
 Perikarditten	p e0 r i0 k a0 r d i1 t ax0 n
 Perikarditte	p e0 r i0 k a0 r d i1 t ax0
@@ -44519,11 +44327,11 @@ periodesch	p aae0 r i0 oo1 d ax0 sh
 Periodesystem	p aae0 r i0 oo1 d ax0 s i0 s t ee0 m
 Periodesystemer	p aae0 r i0 oo1 d ax0 s i0 s t ee0 m er0
 Periostite	p e0 r i0 o0 s t i1 t
-Periostitten	p e0 r i0 o0 s t i1 t n
-Periostitte	p e0 r i0 o0 s t i1 t
+Periostitten	p e0 r i0 o0 s t i1 t ax0 n
+Periostitte	p e0 r i0 o0 s t i1 t ax0
 Periostitt	p aae0 r i0 o0 s t i1 t
 Peripherie	p e0 r i0 f e0 r ii1
-Peripherien	p e0 r i0 f e0 r ii1 n
+Peripherien	p e0 r i0 f e0 r ii1 ax0 n
 Peripherië	p e0 r i0 f e0 r ii1 ax1
 Perkussionist	p aae0 r k u0 s j o0 n i1 s t
 Perkussionisten	p aae0 r k u0 s j o0 n i1 s t ax0 n
@@ -44538,7 +44346,7 @@ perkutéier	p aae0 r k u0 t ei1 er0
 perkutéiers	p aae0 r k u0 t ei1 er0 s
 perkutéiert	p aae0 r k u0 t ei1 er0 t
 Permanence	p aae0 r m a0 n an1 s
-Permanencen	p aae0 r m a0 n an1 s n
+Permanencen	p aae0 r m a0 n an1 s ax0 n
 Permanencë	p aae0 r m a0 n an1 s
 permanent	p aae0 r m a0 n ae1 n t
 permanenten	p aae0 r m a0 n ae1 n t ax0 n
@@ -44556,7 +44364,7 @@ Perréck	p aae0 r e1 k
 Perrécken	p aae0 r e1 k ax0 n
 Perrécke	p aae0 r e1 k ax0
 Perruche	p aae0 r y1 sh
-Perruchen	p aae0 r y1 sh n
+Perruchen	p aae0 r y1 sh ax0 n
 Perruchë	p aae0 r y1 sh
 Perséinchen	p aae0 r z ei1 n ch ax0 n
 Perséinche	p aae0 r z ei1 n ch ax0
@@ -44566,7 +44374,7 @@ Perséinlechkeet	p aae0 r z ei1 n l ax0 ch k ee0 t
 Perséinlechkeete	p aae0 r z ei1 n l ax0 ch k ee0 t ax0
 Perséinlechkeeten	p aae0 r z ei1 n l ax0 ch k ee0 t ax0 n
 Persiflage	p aae0 r s i0 f l aa1 sh
-Persiflagen	p aae0 r s i0 f l aa1 sh n
+Persiflagen	p aae0 r s i0 f l aa1 zh ax0 n
 Persiflagë	p aae0 r s i0 f l aa1 sh
 Personal	p aae0 r s o0 n aa1 l
 Personalchef	p aae0 r s o0 n aa1 l sh ae0 f
@@ -44592,7 +44400,7 @@ personifizéiers	p aae0 r z o0 n i0 f i0 ts ei1 er0 s
 personifizéiert	p aae0 r z o0 n i0 f i0 ts ei1 er0 t
 Personnage	p aae0 r s o0 n aa1 sh
 Personnagë	p aae0 r s o0 n aa1 sh
-Personnagen	p aae0 r s o0 n aa1 sh n
+Personnagen	p aae0 r s o0 n aa1 zh ax0 n
 Persoun	p aae0 r s o1 w n
 Persounen	p aae0 r s o1 w n ax0 n
 Persoune	p aae0 r s o1 w n ax0
@@ -44600,7 +44408,7 @@ Perspektiv	p aae0 r s p ae0 k t ii1 f
 Perspektive	p aae0 r s p ae0 k t ii1 v ax0
 Perspektiven	p aae0 r s p ae0 k t ii1 v ax0 n
 Perte	p aae1 r t
-Perten	p aae1 r t n
+Perten	p aae1 r t ax0 n
 Pertë	p aae1 r t
 pertinent	p aae0 r t i0 n ae1 n t
 pertinenten	p aae0 r t i0 n ae1 n t ax0 n
@@ -44685,8 +44493,8 @@ gepëtzt	g ax0 p ax1 ts t
 pëtz	p ax1 ts
 pëtzt	p ax1 ts t
 Petzi	p ae1 ts ii0
-Petzien	p ae1 ts ie0 n
-Petzie	p ae1 ts ie0
+Petzien	p ae1 ts ii0 ax0 n
+Petzie	p ae1 ts ii0 ax0
 Pëtzzaang	p ax1 ts ts aa0 ng
 Pëtzzaangen	p ax1 ts ts aa0 ng ax0 n
 Pëtzzaange	p ax1 ts ts aa0 ng ax0
@@ -44720,7 +44528,7 @@ Phänomen	f e0 n o0 m ee1 n
 Phänomener	f e0 n o0 m ee1 n er0
 phänomenal	f aae0 n o0 m e0 n aa1 l
 Phar	f aa1 r
-Phare	f aa1 r
+Phare	f aa1 r ax0
 Pharen	f aa1 r ax0 n
 Pharisäer	f a0 r i0 z aer1
 Pharmaindustrie	f a0 r m aa0 i0 n d u0 s t r ii1
@@ -44728,8 +44536,8 @@ pharmakologesch	f a0 r m aa0 k o0 l oo1 g ax0 sh
 pharmakologeschen	f a0 r m aa0 k o0 l oo1 g ax0 sh ax0 n
 pharmazeutesch	f a0 r m a0 ts oi1 t ax0 sh
 Pharyngite	f a0 r in0 zh i1 t
-Pharyngitten	f a0 r in0 zh i1 t n
-Pharyngitte	f a0 r in0 zh i1 t
+Pharyngitten	f a0 r in0 zh i1 t ax0 n
+Pharyngitte	f a0 r in0 zh i1 t ax0
 Phas	f aa1 s
 Phase	f aa1 z ax0
 Phasen	f aa1 z ax0 n
@@ -44762,12 +44570,12 @@ Philosophin	f i0 l o0 z oo1 f i0 n
 Philosophinnen	f i0 l o0 z oo1 f i0 n ax0 n
 Philosophinne	f i0 l o0 z oo1 f i0 n ax0
 Phlebite	f l e0 b i1 t
-Phlebitten	f l e0 b i1 t n
-Phlebitte	f l e0 b i1 t
+Phlebitten	f l e0 b i1 t ax0 n
+Phlebitte	f l e0 b i1 t ax0
 Phlebitt	f l ee0 b i1 t
 phlegmatesch	f l ae0 g m aa1 t ax0 sh
 Phobie	f o0 b ii1
-Phobien	f o0 b ii1 n
+Phobien	f o0 b ii1 ax0 n
 Phobië	f o0 b ii1 ax1
 Phoneem	f o0 n ee1 m
 Phoneemen	f o0 n ee1 m ax0 n
@@ -44778,7 +44586,7 @@ phonetesch	f o0 n ee1 t ax0 sh
 Phonetik	f o0 n ee1 t i0 k
 Phoque	f o1 k
 Phoquë	f o1 k ax1
-Phoquen	f o1 k n
+Phoquen	f o1 k ax0 n
 Phosphat	f o0 s f aa1 t
 Phosphaten	f o0 s f aa1 t ax0 n
 Phosphate	f o0 s f aa1 t ax0
@@ -44896,7 +44704,7 @@ Piisseng	p ii1 s e0 ng
 Pijegebeess	p ii1 zz ax0 g ax0 b ee0 s
 Pijegebeesser	p ii1 zz ax0 g ax0 b ee0 s er0
 Pijejus	p ii1 zh ax0 zh yy0
-Pijejuse	p ii1 zh ax0 zh uu0 ax0
+Pijejuse	p ii1 zh ax0 zh yy0 ax0
 pikant	p i0 k a1 n t
 pikéiert	p i0 k ei1 er0 t
 Pilger	p i1 l zz er0
@@ -44951,13 +44759,12 @@ Pin	p i1 n
 Pinnen	p i1 n ax0 n
 Pinne	p i1 n ax0
 Pince	p in1 s
-Pincen	p in1 s n
+Pincen	p in1 s ax0 n
 Pincë	p in1 s
 Pincette	p in1 s ae0 t
-Pincetten	p in1 s ae0 t n
+Pincetten	p in1 s ae0 t ax0 n
 Pincettë	p in1 s ae0 t
 pingeleg	p i1 ng g ax0 l ax0 ch
-pingeleg	p i1 ng g ax0 l
 Pingpong	p i1 ng g p o0 ng
 Pinguin	p i1 ng g w ii0 n
 pink	p i1 ng k
@@ -44981,7 +44788,7 @@ Pinselcher	p i1 n z ax0 l ch er0
 pinsele	p i1 n z ax0 l ax0
 gepinselt	g ax0 p i1 n z ax0 l t
 Pioche	p ii1 o0 sh
-Piochen	p ii1 o0 sh n
+Piochen	p ii1 o0 sh ax0 n
 Piochë	p ii1 o0 sh
 Pionéier	p i0 o0 n ei1 er0
 Piosch	p ii1 o0 sh
@@ -44989,14 +44796,14 @@ Pioschen	p ii1 o0 sh ax0 n
 Piosche	p ii1 o0 sh ax0
 pipeg	p ii1 p ax0 ch
 Pipeline	p ai1 p l ai0 n
-Pipelinen	p ai1 p l ai0 n n
+Pipelinen	p ai1 p l ai0 n ax0 n
 Pipelinë	p ai1 p l i0 n
 Pippi	p i1 p ii0
 Piquet	p i1 k ee0
 Piqueten	p i1 k ee0 ax0 n
 Piquete	p i1 k ee0 ax0
 Piqûre	p i1 k yy0 r
-Piqûren	p i1 k yy0 r n
+Piqûren	p i1 k yy0 r ax0 n
 Piqûrë	p i1 k yy0 r
 Pirat	p i0 r aa1 t
 Piraten	p i0 r aa1 t ax0 n
@@ -45035,14 +44842,14 @@ Pist	p i1 s t
 Piste	p i1 s t ax0
 Pisten	p i1 s t ax0 n
 Pistache	p i1 s t a0 sh
-Pistachen	p i1 s t a0 sh n
+Pistachen	p i1 s t a0 sh ax0 n
 Pistachë	p i1 s t a0 sh
 Pistasch	p i1 s t a0 sh
 Pistaschen	p i1 s t a0 sh ax0 n
 Pistasche	p i1 s t a0 sh ax0
 Piston	p i1 s t on0
-Pistonen	p i1 s t oo0 ax0 n
-Pistone	p i1 s t oo0 ax0
+Pistonen	p i1 s t on0 ax0 n
+Pistone	p i1 s t on0 ax0
 Pistoul	p i1 s t o0 w l
 Pistoulen	p i1 s t o0 w l ax0 n
 Pistoule	p i1 s t o0 w l ax0
@@ -45072,7 +44879,6 @@ placéiers	p l a0 s ei1 er0 s
 placéiert	p l a0 s ei1 er0 t
 Placement	p l a0 s ax0 m ae1 n t
 Placementer	p l a0 s ax0 m ae1 n t er0
-Placement	p l a1 s ax0 m an0
 Placementen	p l a1 s ax0 m an0 ax0 n
 Placemente	p l a1 s ax0 m an0 ax0
 Plach	p l a1 xh
@@ -45180,7 +44986,7 @@ Plasma	p l a1 s m aa0
 Plasmaen	p l a1 s m aa0 ax0 n
 Plasmae	p l a1 s m aa0 ax0
 Plasmatherapie	p l a1 s m aa0 t e0 r a0 p ii0
-Plasmatherapien	p l a1 s m aa0 t e0 r a0 p ii0 n
+Plasmatherapien	p l a1 s m aa0 t e0 r a0 p ii0 ax0 n
 Plasmatherapië	p l a1 s m aa0 t e0 r a0 p ii0 ax1
 plastesch	p l a1 s t ax0 sh
 plastifizéieren	p l a0 s t i0 f i0 ts ei1 ax0 r ax0 n
@@ -45196,7 +45002,6 @@ Plastikseemeren	p l a0 s t i0 g z ee1 m ax0 r ax0 n
 Plastikseemere	p l a0 s t i0 g z ee1 m ax0 r ax0
 Plastilinn	p l a0 s t i0 l i1 n
 Plat	p l aa1
-Plate	p l aa1 ax0
 Platen	p l aa1 ax0 n
 Platan	p l a1 t aa0 n
 Platanen	p l a1 t aa0 n ax0 n
@@ -45206,7 +45011,7 @@ Plateauen	p l a1 t oo0 ax0 n
 Plateaue	p l a1 t oo0 ax0
 Platebande	p l a0 t b a1 t
 Platebandë	p l a0 t b a1 t
-Platebanden	p l a0 t b a1 t n
+Platebanden	p l a0 t b a1 d ax0 n
 Platen	p l aa1 t ax0 n
 Plate	p l aa1 t ax0
 Platin	p l aa1 t i0 n
@@ -45270,9 +45075,9 @@ Plaum	p l au1 m
 Plaumen	p l au1 m ax0 n
 Plaume	p l au1 m ax0
 plausibel	p l au0 z ii1 b ax0 l
-Playoff	p l aae1 i0 o0 f
-Playoffen	p l aae1 i0 o0 f ax0 n
-Playoffs	p l aae1 i0 o0 f s
+Playoff	p l ei1 o0 f
+Playoffen	p l ei1 o0 f ax0 n
+Playoffs	p l ei1 o0 f s
 Plaz	p l aa1 ts
 Plaze	p l aa1 ts ax0
 Plazen	p l aa1 ts ax0 n
@@ -45301,7 +45106,7 @@ plemmplemm	p l ae0 m p l ae1 m
 Plenarsall	p l e0 n aa1 r z a0 l
 Plenarsäll	p l e0 n aa1 r z ae0 l
 Plenière	p l ee1 n j aae0 r
-Plenièren	p l ee1 n j aae0 r n
+Plenièren	p l ee1 n j aae0 r ax0 n
 Plenièrë	p l ee1 n j aae0 r
 Plënner	p l ax1 n er0
 Plënneren	p l ax1 n ax0 r ax0 n
@@ -45321,8 +45126,8 @@ Plenume	p l ee1 n u0 m ax0
 Pleséier	p l ax0 z ei1 er0
 Pletschette	p l ae1 t sh ae0 t
 Pli	p l ii1
-Plien	p l ie1 n
-Plie	p l ie1
+Plien	p l ii1 ax0 n
+Plie	p l ii1 ax0
 Plissé	p l i1 s ee0
 plisséieren	p l i0 s ei1 ax0 r ax0 n
 plisséiere	p l i0 s ei1 ax0 r ax0
@@ -45393,9 +45198,8 @@ pluriannuel	p l y0 r i0 a0 n jw aae1 l
 pluriannuelle	p l y0 r i0 a0 n jw aae1 l l ax0
 pluriannuellen	p l y0 r i0 a0 n jw aae1 l l ax0 n
 Pluriel	p l y1 r i0 ae0 l
-Pluriel	p l y1 r i0 ae0
-Pluriellen	p l u1 r i0 ae0 ax0 n
-Plurielle	p l u1 r i0 ae0 ax0
+Pluriellen	p l y1 r i0 ae0 l ax0 n
+Plurielle	p l y1 r i0 ae0 l ax0
 Plurielsendung	p l y1 r i0 ae0 l s ae0 n d u0 ng
 Pluriels-s	p l yy1 r i0 ae0 l ae0 s
 Pluriels-sen	p l yy1 r i0 ae0 l z ae1 n
@@ -45432,7 +45236,7 @@ poch	p o1 xh
 pochs	p o1 xh s
 pocht	p o1 xh t
 Pochette	p o1 sh ae0 t
-Pochetten	p o1 sh ae0 t n
+Pochetten	p o1 sh ae0 t ax0 n
 Pochettë	p o1 sh ae0 t
 Podest	p o0 d ae1 s t
 Podester	p o0 d ae1 s t er0
@@ -45535,8 +45339,8 @@ politiséier	p o0 l i0 t i0 z ei1 er0
 politiséiers	p o0 l i0 t i0 z ei1 er0 s
 politiséiert	p o0 l i0 t i0 z ei1 er0 t
 Politur	p o0 l i0 t uer1
-Polituren	p o0 l i0 t uu1 ax0 n
-Politure	p o0 l i0 t uu1 ax0
+Polituren	p o0 l i0 t uu1 r ax0 n
+Politure	p o0 l i0 t uu1 r ax0
 Polizist	p o0 l i0 ts i1 s t
 Polizisten	p o0 l i0 ts i1 s t ax0 n
 Poliziste	p o0 l i0 ts i1 s t ax0
@@ -45674,10 +45478,10 @@ Porte-clé	p o0 r t k l ee1
 Porte-cléen	p o0 r t k l ee1 ax0 n
 Porte-cléë	p o0 r t k l ee1 ax1
 Portefeuille	p o1 r t ax0 f ooe0 j
-Portefeuillen	p o1 r t ax0 f ooe0 j n
+Portefeuillen	p o1 r t ax0 f ooe0 j ax0 n
 Portefeuillë	p o1 r t ax0 f ooe0 j
-Porte-parollen	p o1 r t p a0 r o1 l n
-Porte-parolle	p o1 r t p a0 r o1 l
+Porte-parollen	p o1 r t p a0 r o1 l ax0 n
+Porte-parolle	p o1 r t p a0 r o1 l ax0
 Porte-parole	p o0 r t p a0 r o1 l
 Portier	p o1 r t j ee0
 Portière	p o1 r t j aae0 r
@@ -45690,8 +45494,8 @@ Portioun	p o0 r s j o1 w n
 Portiounen	p o0 r s j o1 w n ax0 n
 Portioune	p o0 r s j o1 w n ax0
 Portmonni	p o0 r t m o1 n ii0
-Portmonnien	p o0 r t m o1 n ie0 n
-Portmonnie	p o0 r t m o1 n ie0
+Portmonnien	p o0 r t m o1 n ii0 ax0 n
+Portmonnie	p o0 r t m o1 n ii0 ax0
 Porto	p o1 r t oo0
 Portrait	p o1 r t r aae0
 Portraiten	p o1 r t r aae0 ax0 n
@@ -45749,9 +45553,6 @@ Posselt	p o1 s ax0 l t
 Possessivpronomen	p o0 s ae0 s ii1 f p r o0 n oo0 m ax0 n
 Possessivpronome	p o0 s ae0 s ii1 f p r o0 n oo0 m ax0
 Post	p o1 s t
-Post	p o1 w s t
-Posten	p o1 w s t ax0 n
-Poste	p o1 w s t ax0
 post-alveolar	p o1 s t a0 l v e0 o0 l aa0 r
 postéieren	p o0 s t ei1 ax0 r ax0 n
 postéiere	p o0 s t ei1 ax0 r ax0
@@ -45772,7 +45573,7 @@ Postgebai	p o1 s t g ax0 b ai0
 Postgebaier	p o1 s t g ax0 b ai0 er0
 posthum	p o0 s t uu1 m
 Postiche	p o1 s t i0 ch
-Postichen	p o1 s t i0 ch n
+Postichen	p o1 s t i0 ch ax0 n
 Postichë	p o1 s t i0 ch
 Postkaart	p o1 s t k aa0 r t
 Postkaarten	p o1 s t k aa0 r t ax0 n
@@ -45817,8 +45618,8 @@ poters	p oo1 t er0 s
 potert	p oo1 t er0 t
 Poterie	p o0 t ax0 r ii1
 Potti	p o1 t ii0
-Pottien	p o1 t ie0 n
-Pottie	p o1 t ie0
+Pottien	p o1 t ii0 ax0 n
+Pottie	p o1 t ii0 ax0
 Potto	p o1 t oo0
 Pottoe	p o1 t oo0 ax0
 Pottoen	p o1 t oo0 ax0 n
@@ -45826,7 +45627,7 @@ Pottschamb	p o1 t sh a0 m p
 Pottschampen	p o1 t sh a0 m p ax0 n
 Pottschampe	p o1 t sh a0 m p ax0
 Poubelle	p u1 b ae0 l
-Poubellen	p u1 b ae0 l n
+Poubellen	p u1 b ae0 l ax0 n
 Poubellë	p u1 b ae0 l
 Poufank	p o1 w f a0 ng k
 Poufanken	p o1 w f a0 ng k ax0 n
@@ -45848,11 +45649,11 @@ poulriicht	p o0 w l r ii1 ch t
 Poursuite	p u0 r s jw i1 t
 poursuivéieren	p u0 r s jw i0 v ei1 ax0 r ax0 n
 Poussette	p u1 s ae0 t
-Poussetten	p u1 s ae0 t n
+Poussetten	p u1 s ae0 t ax0 n
 Poussettë	p u1 s ae0 t
 Poussin	p u1 s in0
-Poussinen	p u1 s ii0 ax0 n
-Poussine	p u1 s ii0 ax0
+Poussinen	p u1 s in0 ax0 n
+Poussine	p u1 s in0 ax0
 Pout	p o1 w t
 Poute	p o1 w t ax0
 Pouten	p o1 w t ax0 n
@@ -45866,11 +45667,11 @@ gepouzt	g ax0 p o1 w ts t
 pouz	p o1 w ts
 pouzt	p o1 w ts t
 Prabbeli	p r a1 b ax0 l ii0
-Prabbelien	p r a1 b ax0 l ie0 n
-Prabbelie	p r a1 b ax0 l ie0
+Prabbelien	p r a1 b ax0 l ii0 ax0 n
+Prabbelie	p r a1 b ax0 l ii0 ax0
 Präbbeli	p r ae1 b ax0 l ii0
-Präbbelien	p r ae1 b ax0 l ie0 n
-Präbbelie	p r ae1 b ax0 l ie0
+Präbbelien	p r ae1 b ax0 l ii0 ax0 n
+Präbbelie	p r ae1 b ax0 l ii0 ax0
 Pracht	p r a1 xh t
 prächteg	p r ae1 ch t ax0 ch
 prächtege	p r ae1 ch t ax0 zz ax0
@@ -46030,7 +45831,7 @@ prävenéiers	p r aae0 v ax0 n ei1 er0 s
 prävenéiert	p r aae0 v ax0 n ei1 er0 t
 Präventioun	p r e0 v ae0 n s j o1 w n
 Präventiounscampagne	p r aae0 v ae0 n s j o1 w n s k an0 m p a0 nh
-Präventiounscampagnen	p r aae0 v ae0 n s j o1 w n s k an0 m p a0 nh n
+Präventiounscampagnen	p r aae0 v ae0 n s j o1 w n s k an0 m p a0 nh ax0 n
 Präventiounscampagnë	p r aae0 v ae0 n s j o1 w n s k an0 m p a0 nh
 präventiv	p r ee0 v ae0 n t ii1 f
 Präventivmoossnam	p r e0 v ae0 n t ii1 f m oo0 s n aa0 m
@@ -46052,7 +45853,7 @@ Precautioun	p r e0 k oo0 s j o1 w n
 Precautioune	p r e0 k oo0 s j o1 w n ax0
 Precautiounen	p r e0 k oo0 s j o1 w n ax0 n
 Precautiounsmesure	p r e0 k o0 s j o1 w n s m ax0 z yer0
-Precautiounsmesuren	p r e0 k o0 s j o1 w n s m ax0 z yer0 n
+Precautiounsmesuren	p r e0 k o0 s j o1 w n s m ax0 z yy0 er0 ax0 n
 Precautiounsmesurë	p r e0 k o0 s j o1 w n s m ax0 z u0
 Precoce	p r e0 k o1 s
 preconiséieren	p r e0 k o0 n i0 z ei1 ax0 r ax0 n
@@ -46095,8 +45896,8 @@ Prejugé	p r e0 zh y1 zh ee0
 Prejugéen	p r e0 zh y1 zh ee0 ax0 n
 Prejugéë	p r e0 zh y1 zh ee0 ax1
 prekär	p r e0 k aer1
-prekären	p r e0 k aer1 ax0 n
-prekärer	p r e0 k aer1 er0
+prekären	p r e0 k aer1 r ax0 n
+prekärer	p r e0 k aer1 r er0
 prekoniséieren	p r e0 k o0 n i0 z ei1 ax0 r ax0 n
 prekoniséiere	p r e0 k o0 n i0 z ei1 ax0 r ax0
 prekoniséier	p r e0 k o0 n i0 z ei1 er0
@@ -46152,7 +45953,7 @@ Prepositioun	p r e0 p o0 z i0 s j o1 w n
 Prepositiounen	p r e0 p o0 z i0 s j o1 w n ax0 n
 Prepositioune	p r e0 p o0 z i0 s j o1 w n ax0
 Presence	p r e0 z an1 s
-Presencen	p r e0 z an1 s n
+Presencen	p r e0 z an1 s ax0 n
 Presencë	p r e0 z an1 s
 Present	p r ee1 z an0
 present	p r e0 z ae1 n t
@@ -46178,7 +45979,7 @@ presidéier	p r e0 z i0 d ei1 er0
 presidéiers	p r e0 z i0 d ei1 er0 s
 presidéiert	p r e0 z i0 d ei1 er0 t
 Presidence	p r e0 z i0 d an1 s
-Presidencen	p r e0 z i0 d an1 s n
+Presidencen	p r e0 z i0 d an1 s ax0 n
 Presidencë	p r e0 z i0 d an1 s
 President	p r ax0 z i0 d ae1 n t
 Presidenten	p r ax0 z i0 d ae1 n t ax0 n
@@ -46221,7 +46022,7 @@ Presswéi	p r ae1 s v ei0
 Presswéie	p r ae1 s v ei0 ax0
 Presswéien	p r ae1 s v ei0 ax0 n
 Prestataire	p r ae1 s t aa0 t aae0 r
-Prestatairen	p r ae1 s t aa0 t aae0 r n
+Prestatairen	p r ae1 s t aa0 t aae0 r ax0 n
 Prestatairë	p r ae1 s t aa0 t aae0 r
 Prestatioun	p r ae0 s t a0 s j o1 w n
 Prestatiounen	p r ae0 s t a0 s j o1 w n ax0 n
@@ -46231,7 +46032,6 @@ presuméieren	p r ee0 z y0 m ei1 ax0 r ax0 n
 presuméiere	p r ee0 z y0 m ei1 ax0 r ax0
 presuméier	p r ee0 z y0 m ei1 er0
 presuméiers	p r ee0 z y0 m ei1 er0 s
-presuméiert	p r ee0 z y0 m ei1 er0 t
 presuméiert	p r e0 z y0 m ei1 er0 t
 presuméierte	p r e0 z y0 m ei1 er0 t ax0
 Prêt	p r aae1
@@ -46260,7 +46060,7 @@ prevenéiers	p r e0 v ax0 n ei1 er0 s
 prevenéiert	p r e0 v ax0 n ei1 er0 t
 Preventioun	p r e0 v ae0 n s j o1 w n
 Preventiounscampagne	p r e0 v an0 s j o1 w n s k an0 m p a0 nh
-Preventiounscampagnen	p r e0 v an0 s j o1 w n s k an0 m p a0 nh n
+Preventiounscampagnen	p r e0 v an0 s j o1 w n s k an0 m p a0 nh ax0 n
 Preventiounscampagnë	p r e0 v an0 s j o1 w n s k an0 m p a0 nh
 preventiv	p r e0 v ae0 n t ii1 f
 Preventivmoossnam	p r e0 v ae0 n t ii1 f m oo0 s n aa0 m
@@ -46341,8 +46141,8 @@ Prioritéit	p r i0 oo0 r i0 t ei1 t
 Prioritéite	p r i0 oo0 r i0 t ei1 t ax0
 Prioritéiten	p r i0 oo0 r i0 t ei1 t ax0 n
 Prison	p r i1 z on0
-Prisonen	p r i1 z oo0 ax0 n
-Prisone	p r i1 z oo0 ax0
+Prisonen	p r i1 z on0 ax0 n
+Prisone	p r i1 z on0 ax0
 Prisonéier	p r i0 z o0 n ei1 er0
 Prisonéiesch	p r i0 z o0 n ei1 ax0 sh
 Prisonéieschen	p r i0 z o0 n ei1 ax0 sh ax0 n
@@ -46444,7 +46244,7 @@ Procuratioun	p r o0 k y0 r a0 s j o1 w n
 Procuratiounen	p r o0 k y0 r a0 s j o1 w n ax0 n
 Procuratioune	p r o0 k y0 r a0 s j o1 w n ax0
 Procureur	p r o0 k y0 r ooe1 r
-Procureuren	p r o0 k u0 r ooe1 r ax0 n
+Procureuren	p r o0 k y0 r ooe1 r ax0 n
 Procureurë	p r o0 k u0 r ooe1 r ax1
 Produit	p r o1 d jw i0
 Produiten	p r o1 d jw i0 ax0 n
@@ -46494,11 +46294,11 @@ Proff	p r o1 f
 Proffen	p r o1 f ax0 n
 Proffe	p r o1 f ax0
 Proffi	p r o1 f ii0
-Proffie	p r o1 f ie0
-Proffien	p r o1 f ie0 n
+Proffie	p r o1 f ii0 ax0
+Proffien	p r o1 f ii0 ax0 n
 Profi	p r oo1 f ii0
-Profien	p r oo1 f ie0 n
-Profie	p r oo1 f ie0
+Profien	p r oo1 f ii0 ax0 n
+Profie	p r oo1 f ii0 ax0
 Profil	p r o0 f i1 l
 Profiller	p r o0 f i1 l er0
 Profille	p r o0 f i1 l ax0
@@ -46618,7 +46418,7 @@ Promoteure	p r o1 m o0 t ooe0 r ax0
 Promotioun	p r o0 m o0 s j o1 w n
 Promotiounen	p r o0 m o0 s j o1 w n ax0 n
 Promotrice	p r o0 m o0 t r i1 s
-Promotricen	p r o0 m o0 t r i1 s n
+Promotricen	p r o0 m o0 t r i1 s ax0 n
 Promotricë	p r o0 m o0 t r i1 s
 promouvéieren	p r o0 m u0 v ei1 ax0 r ax0 n
 promouvéiere	p r o0 m u0 v ei1 ax0 r ax0
@@ -46633,10 +46433,8 @@ promovéiert	p r o0 m o0 v ei1 er0 t
 prompt	p r o1 m p t
 prompter	p r o1 m p t er0
 Pronom	p r o1 n on0
-Pronomen	p r o1 n oo0 ax0 n
-Pronome	p r o1 n oo0 ax0
-Pronomen	p r o0 n oo1 m ax0 n
-Pronome	p r o0 n oo1 m ax0
+Pronomen	p r o1 n on0 ax0 n
+Pronome	p r o1 n on0 ax0
 Pronominaladverb	p r o0 n o0 m i0 n aa0 l a1 t v aae0 r p
 Pronominaladverben	p r o0 n o0 m i0 n aa0 l a1 t v aae0 r b ax0 n
 Pronominaladverbe	p r o0 n o0 m i0 n aa0 l a1 t v aae0 r b ax0
@@ -46738,8 +46536,8 @@ prosperéiers	p r o0 s p e0 r ei1 er0 s
 prosperéiert	p r o0 s p e0 r ei1 er0 t
 Prosperitéit	p r o0 s p e0 r i0 t ei1 t
 Prostate	p r o0 s t a1 t
-Prostatten	p r o0 s t a1 t n
-Prostatte	p r o0 s t a1 t
+Prostatten	p r o0 s t a1 t ax0 n
+Prostatte	p r o0 s t a1 t ax0
 Prostate-Kriibs	p r o0 s t a1 t k r ii0 p s
 Prostate-Operatioun	p r o0 s t a1 t o0 p ax0 r a0 s j o0 w n
 Prostate-Vergréisserung	p r o0 s t a1 t f er0 g r ei1 s ax0 r u0 ng
@@ -46771,8 +46569,8 @@ protegéier	p r o0 t e0 zh ei1 er0
 protegéiers	p r o0 t e0 zh ei1 er0 s
 protegéiert	p r o0 t e0 zh ei1 er0 t
 Protein	p r o0 t e0 i1 n
-Proteinnen	p r o0 t e0 i1 ax0 n
-Proteinne	p r o0 t e0 i1 ax0
+Proteinnen	p r o0 t e0 i1 n ax0 n
+Proteinne	p r o0 t e0 i1 n ax0
 Protekoll	p r o0 t ax0 k o1 l
 Protekollen	p r o0 t ax0 k o1 l ax0 n
 Protekolle	p r o0 t ax0 k o1 l ax0
@@ -46832,8 +46630,8 @@ Provënzen	p r o0 v ax1 n ts ax0 n
 Provënze	p r o0 v ax1 n ts ax0
 Proviant	p r o1 v j a0 n t
 Provider	p r o0 v ai1 d er0
-Provideren	p r o0 v i1 d ax0 r ax0 n
-Providere	p r o0 v i1 d ax0 r ax0
+Provideren	p r o0 v ai1 d ax0 r ax0 n
+Providere	p r o0 v ai1 d ax0 r ax0
 Provisioun	p r o0 v i0 z j o1 w n
 Provisiounen	p r o0 v i0 z j o1 w n ax0 n
 Provisioune	p r o0 v i0 z j o1 w n ax0
@@ -46857,7 +46655,7 @@ Proximitéite	p r o0 k s i0 m i0 t ei1 t ax0
 Proz	p r oo1 ts
 Prozedur	p r o0 ts e0 d uer1
 Prozeduren	p r o0 ts e0 d uu1 r ax0 n
-Prozedure	p r o0 ts e0 d uu1 ax0
+Prozedure	p r o0 ts e0 d uu1 r ax0
 Prozent	p r o0 ts ae1 n t
 Prozenter	p r o0 ts ae1 n t er0
 Prozentsaz	p r o0 ts ae1 n t z aa0 ts
@@ -46933,7 +46731,7 @@ Psychotherapeutin	p s i1 k oo0 t e0 r a0 p oi0 t i0 n
 Psychotherapeutinnen	p s i1 k oo0 t e0 r a0 p oi0 t i0 n ax0 n
 Psychotherapeutinne	p s i1 k oo0 t e0 r a0 p oi0 t i0 n ax0
 Psychotherapie	p s i0 k oo0 t e0 r a0 p ii1
-Psychotherapien	p s i0 k oo0 t e0 r a0 p ii1 n
+Psychotherapien	p s i0 k oo0 t e0 r a0 p ii1 ax0 n
 Psychotherapië	p s i0 k oo0 t e0 r a0 p ii1 ax1
 pubertär	p u0 b aae0 r t aae1 r
 Pubertéit	p u0 b aae0 r t ei1 t
@@ -47017,7 +46815,7 @@ Pult	p u1 l t
 Pulter	p u1 l t er0
 Punaise	p y1 n aae0 s
 Punaissen	p y1 n aae0 s ax0 n
-Punaisse	p y1 n aae0 s
+Punaisse	p y1 n aae0 s ax0
 Punk	p a1 ng k
 Punker	p a1 ng k er0
 Punkeren	p a1 ng k ax0 r ax0 n
@@ -47211,7 +47009,7 @@ Quellesteier	k w ae1 l ax0 sh t ai0 er0
 quengelen	k w ae1 ng ax0 l ax0 n
 Querflütt	k w ear1 f l y0 t
 Questionnaire	k ae0 s t j o0 n aae1 r
-Questionnairen	k ae0 s t j o0 n aae1 r n
+Questionnairen	k ae0 s t j o0 n aae1 r ax0 n
 Questionnairë	k ae0 s t j o0 n aae1 r
 Questioun	k ae0 s t j o1 w n
 Questiounen	k ae0 s t j o1 w n ax0 n
@@ -47230,8 +47028,8 @@ Quiche	k i1 sh
 Quiddegebeess	k w i1 d ax0 g ax0 b ee0 s
 Quiddegebeesser	k w i1 d ax0 g ax0 b ee0 s er0
 Quiddejelli	k w i0 d ax0 zh ae1 l ii0
-Quiddejellien	k w i0 d ax0 zh ae1 l ie0 n
-Quiddejellie	k w i0 d ax0 zh ae1 l ie0
+Quiddejellien	k w i0 d ax0 zh ae1 l ii0 ax0 n
+Quiddejellie	k w i0 d ax0 zh ae1 l ii0 ax0
 quiiksen	k w ii1 k s ax0 n
 quiikse	k w ii1 k s ax0
 gequiikst	g e0 k w ii1 k s t
@@ -47266,8 +47064,8 @@ Quittung	k w i1 t u0 ng
 Quittungen	k w i1 t u0 ng ax0 n
 Quittunge	k w i1 t u0 ng ax0
 Quiz	k w i1 ts
-Quizzen	k w i1 ts ts ax0 n
-Quizze	k w i1 ts ts ax0
+Quizzen	k w i1 ts ax0 n
+Quizze	k w i1 ts ax0
 quokeleg	k w oo1 k ax0 l ax0 ch
 quokelegt	k w oo1 k ax0 l ax0 zz t
 Quonk	k w o1 ng k
@@ -47334,7 +47132,7 @@ rächen	r aae1 ch ax0 n
 räche	r aae1 ch ax0
 gerächt	g ax0 r aae1 ch t
 räch	r aae1 ch
-rächs	r aae1 k s
+rächs	r aae1 ch s
 rächt	r aae1 ch t
 Rachitis	r a0 xh i1 t i0 s
 Rack	r a1 k
@@ -47352,7 +47150,7 @@ Rackett	r a1 k ae0 t
 Racketten	r a1 k ae0 t ax0 n
 Rackette	r a1 k ae0 t ax0
 Raclette	r a1 k l ae0 t
-Racletten	r a1 k l ae0 t n
+Racletten	r a1 k l ae0 t ax0 n
 Raclettë	r a1 k l ae0 t
 Raclettespännchen	r a1 k l ae0 ts p ae0 n ch ax0 n
 Rad	r aa1 t
@@ -47412,7 +47210,7 @@ raffinéiert	r a0 f i0 n ei1 er0 t
 raffinéierten	r a0 f i0 n ei1 er0 t ax0 n
 raffinéierte	r a0 f i0 n ei1 er0 t ax0
 Raffinerie	r a0 f i0 n ax0 r ii1
-Raffinerien	r a0 f i0 n ax0 r ii1 n
+Raffinerien	r a0 f i0 n ax0 r ii1 ax0 n
 Raffinerië	r a0 f i0 n ax0 r ii1 ax1
 Raffiness	r a0 f i0 n ae1 s
 Raffinesse	r a0 f i0 n ae1 s ax0
@@ -47468,7 +47266,7 @@ Rakéit	r a0 k ei1 t
 Rakéite	r a0 k ei1 t ax0
 Rakéiten	r a0 k ei1 t ax0 n
 Ralenti	r a0 l an0 t ii1
-Ralentie	r a0 l an0 t ie1
+Ralentie	r a0 l an0 t ii1 ax0
 Rallereeër	r a1 l ax0 r ee0 er0
 Rallereeëre	r a1 l ax0 r ee0 ax0 r ax0
 ralliéieren	r a0 l j ei1 ax0 r ax0 n
@@ -47481,7 +47279,7 @@ Rallongen	r a0 l on1 zh ax0 n
 Rallongë	r a0 l on1 sh
 Rallye	r a1 l ii0
 Rallyë	r a1 l ii0
-Rallyen	r a1 l ii0 n
+Rallyen	r a1 l ii0 ax0 n
 Ram	r aa1 m
 Ramadan	r a1 m a0 d aa0 n
 Ramm	r a1 m
@@ -47530,8 +47328,8 @@ rampel	r a1 m p ax0 l
 rampels	r a1 m p ax0 l s
 rampelt	r a1 m p ax0 l t
 Rampli	r a1 m p l ii0
-Ramplien	r a1 m p l ie0 n
-Ramplie	r a1 m p l ie0
+Ramplien	r a1 m p l ii0 ax0 n
+Ramplie	r a1 m p l ii0 ax0
 ramponéieren	r a0 m p o0 n ei1 ax0 r ax0 n
 ramponéiere	r a0 m p o0 n ei1 ax0 r ax0
 ramponéier	r a0 m p o0 n ei1 er0
@@ -47691,7 +47489,7 @@ Rat	r aa1 t
 Raten	r aa1 t ax0 n
 Rate	r aa1 t ax0
 Ratatouille	r a0 t a0 t u1 j
-Ratatouillen	r a0 t a0 t u1 j n
+Ratatouillen	r a0 t a0 t u1 j ax0 n
 Ratatouillë	r a0 t a0 t u1 j
 Ratefal	r aa1 t ax0 f aa0 l
 Ratefalen	r aa1 t ax0 f aa0 l ax0 n
@@ -47768,7 +47566,7 @@ rattachéier	r a0 t a0 sh ei1 er0
 rattachéiers	r a0 t a0 sh ei1 er0 s
 rattachéiert	r a0 t a0 sh ei1 er0 t
 Rattrapage	r a0 t r a0 p aa1 sh
-Rattrapagen	r a0 t r a0 p aa1 sh n
+Rattrapagen	r a0 t r a0 p aa1 zh ax0 n
 Rattrapagë	r a0 t r a0 p aa1 sh
 rattrapéieren	r a0 t r a0 p ei1 ax0 r ax0 n
 rattrapéiere	r a0 t r a0 p ei1 ax0 r ax0
@@ -47786,8 +47584,8 @@ Rauchmeldere	r au1 xh m ae0 l d ax0 r ax0
 raudeg	r aeu1 d ax0 ch
 raudegt	r aeu1 d ax0 zz t
 Raudi	r au1 d ii0
-Raudien	r au1 d ie0 n
-Raudie	r au1 d ie0
+Raudien	r au1 d ii0 ax0 n
+Raudie	r au1 d ii0 ax0
 Rauhautfliedermaus	r aeu1 h aeu0 t f l ie0 d er0 m aeu0 s
 Rauhautfliedermais	r aeu1 h aeu0 t f l ie0 d er0 m ai0 s
 Rauliicht	r aeu1 l ii0 ch t
@@ -47813,8 +47611,8 @@ Rauten-Äss	r aeu0 t ax0 n ae1 s
 Rauten-Ässen	r aeu0 t ax0 n ae1 s ax0 n
 Rauten-Ässe	r aeu0 t ax0 n ae1 s ax0
 Ravioli	r a0 v j oo1 l ii0
-Raviolie	r a0 v j oo1 l ie0
-Raviolien	r a0 v j oo1 l ie0 n
+Raviolie	r a0 v j oo1 l ii0 ax0
+Raviolien	r a0 v j oo1 l ii0 ax0 n
 ravitailléieren	r a0 v i0 t a0 j ei1 ax0 r ax0 n
 ravitailléiere	r a0 v i0 t a0 j ei1 ax0 r ax0
 ravitailléier	r a0 v i0 t a0 j ei1 er0
@@ -47822,8 +47620,8 @@ ravitailléiers	r a0 v i0 t a0 j ei1 er0 s
 ravitailléiert	r a0 v i0 t a0 j ei1 er0 t
 Ravitaillement	r a0 v i0 t a1 j ax0 m an0
 Rayon	r aae1 j on0
-Rayone	r aae1 j oo0 ax0
-Rayonen	r aae1 j oo0 ax0 n
+Rayone	r aae1 j on0 ax0
+Rayonen	r aae1 j on0 ax0 n
 razeg	r aa1 ts ax0 ch
 razege	r aa1 ts ax0 zz ax0
 Razegt	r aa1 ts ax0 zz t
@@ -48034,7 +47832,7 @@ Réckweeër	r e1 k v ee0 er1
 Réckwéi	r e1 k v ei0
 réckwierkend	r e1 k v ier0 k ax0 n t
 Recolte	r e0 k o1 l t
-Recolten	r e0 k o1 l t n
+Recolten	r e0 k o1 l t ax0 n
 Recoltë	r e0 k o1 l t
 Recommandatioun	r e0 k o0 m an0 d a0 s j o1 w n
 Recommandatiounen	r e0 k o0 m an0 d a0 s j o1 w n ax0 n
@@ -48062,8 +47860,8 @@ Recto	r ae1 k t oo0
 Rectoen	r ae1 k t oo0 ax0 n
 Rectoe	r ae1 k t oo0 ax0
 Reçu	r ax0 s yy1
-Reçuen	r ax0 s ue1 n
-Reçue	r ax0 s ue1
+Reçuen	r ax0 s yy1 ax0 n
+Reçue	r ax0 s yy1 ax0
 recuperéieren	r e0 k y0 p e0 r ei1 ax0 r ax0 n
 recuperéiere	r e0 k y0 p e0 r ei1 ax0 r ax0
 recuperéier	r e0 k y0 p e0 r ei1 er0
@@ -48084,7 +47882,7 @@ Recyclingzenter	r i0 s ai1 k l i0 ng ts ae0 n t er0
 Recyclingzenteren	r i0 s ai1 k l i0 ng ts ae0 n t ax0 r ax0 n
 Recyclingzentere	r i0 s ai1 k l i0 ng ts ae0 n t ax0 r ax0
 Redactrice	r ax0 d a0 k t r i1 s
-Redactricen	r ax0 d a0 k t r i1 s n
+Redactricen	r ax0 d a0 k t r i1 s ax0 n
 Redactricë	r ax0 d a0 k t r i1 s
 Redakter	r e0 d a1 k t er0
 Redakteren	r e0 d a1 k t ax0 r ax0 n
@@ -48104,8 +47902,8 @@ redigéier	r e0 d i0 zh ei1 er0
 redigéiers	r e0 d i0 zh ei1 er0 s
 redigéiert	r e0 d i0 zh ei1 er0 t
 Redon	r ax1 d on0
-Redonen	r ax1 d oo0 ax0 n
-Redone	r ax1 d oo0 ax0
+Redonen	r ax1 d on0 ax0 n
+Redone	r ax1 d on0 ax0
 redresséieren	r e0 d r ae0 s ei1 ax0 r ax0 n
 redresséiere	r e0 d r ae0 s ei1 ax0 r ax0
 redresséier	r e0 d r ae0 s ei1 er0
@@ -48171,8 +47969,7 @@ Reejackett	r ee1 zh a0 k ae0 t
 Reejacketten	r ee1 zh a0 k ae0 t ax0 n
 Reejackette	r ee1 zh a0 k ae0 t ax0
 reell	r ee0 ae1 l
-reell	r ee0 ae1
-reelle	r ee0 ae1 ax0
+reelle	r ee0 ae1 l ax0
 Reemantel	r ee0 m a1 n t ax0 l
 Reemäntel	r ee0 m ae1 n t ax0 l
 Reen	r ee1 n
@@ -48192,7 +47989,7 @@ Rees	r ee1 s
 Reesen	r ee1 z ax0 n
 Reese	r ee1 z ax0
 Reesagence	r ee1 z a0 zh an0 s
-Reesagencen	r ee1 z a0 zh an0 s n
+Reesagencen	r ee1 z a0 zh an0 s ax0 n
 Reesagencë	r ee1 z a0 zh an0 s
 Reesäit	r ee1 z aei0 t
 Reesapdikt	r ee1 z a0 p d i0 k t
@@ -48230,8 +48027,7 @@ gereezt	g ax0 r ee1 ts t
 reez	r ee1 ts
 reezt	r ee1 ts t
 Reezhaischen	r ee1 ts h ai0 s j ax0 n
-Reezhaische	r ee1 ts h ai0 s
-Reezhaischen	r ee1 ts h ai0 s j
+Reezhaische	r ee1 ts h ai0 s j ax0
 Reezhaisercher	r ee1 ts h ai0 z ch er0
 Refectoire	r ax0 f ae1 k t w aa0 r
 Referat	r ax0 f e0 r aa1 t
@@ -48286,8 +48082,8 @@ Refrain	r ax0 f r in1
 Refrainen	r ax0 f r in1 ax0 n
 Refraine	r ax0 f r in1 ax0
 Refus	r ax0 f yy1
-Refusen	r ax0 f uu1 ax0 n
-Refuse	r ax0 f uu1 ax0
+Refusen	r ax0 f yy1 ax0 n
+Refuse	r ax0 f yy1 ax0
 refuséieren	r ax0 f y0 z ei1 ax0 r ax0 n
 refuséiere	r ax0 f y0 z ei1 ax0 r ax0
 refuséier	r ax0 f y0 z ei1 er0
@@ -48306,7 +48102,6 @@ regeneréiert	r e0 zh e0 n e0 r ei1 er0 t
 Regent	r ee1 zh an0
 Regenten	r ee1 zh an0 ax0 n
 Regentë	r ee1 zh an0 ax1
-Regent	r e0 zh ae1 n t
 Regente	r ee1 zh an0 t
 Regenteën	r ee1 zh an0 t ax1 n
 Regenteë	r ee1 zh an0 t ax1
@@ -48337,8 +48132,8 @@ Regierungswiessel	r e0 zz ii1 r u0 ng s v ie0 s ax0 l
 Regierungswiesselen	r e0 zz ii1 r u0 ng s v ie0 s ax0 l ax0 n
 Regierungswiessele	r e0 zz ii1 r u0 ng s v ie0 s ax0 l ax0
 Regime	r e0 zh i1 m
-Regimmen	r e0 zh i1 m n
-Regimme	r e0 zh i1 m
+Regimmen	r e0 zh i1 m ax0 n
+Regimme	r e0 zh i1 m ax0
 Regiment	r e0 zh i0 m ae1 n t
 Regimenter	r e0 zh i0 m ae1 n t er0
 Regimm	r ee0 zh i1 m
@@ -48399,8 +48194,8 @@ regruppéier	r ax0 g r u0 p ei1 er0
 regruppéiers	r ax0 g r u0 p ei1 er0 s
 regruppéiert	r ax0 g r u0 p ei1 er0 t
 regulär	r e0 g u0 l aer1
-reguläre	r e0 g u0 l aer1 ax0
-regulären	r e0 g u0 l aer1 ax0 n
+reguläre	r e0 g u0 l aer1 r ax0
+regulären	r e0 g u0 l aer1 r ax0 n
 Regularisatioun	r e0 g u0 l a0 r i0 z a0 s j o1 w n
 Regularisatiounen	r e0 g u0 l a0 r i0 z a0 s j o1 w n ax0 n
 Regularisatioune	r e0 g u0 l a0 r i0 z a0 s j o1 w n ax0
@@ -48482,7 +48277,7 @@ Reinkarnatioun	r e0 i0 ng k a0 r n a0 s j o1 w n
 reinkarnéieren	r e0 i0 ng k a0 r n ei1 ax0 r ax0 n
 reintegréieren	r e0 i0 n t e0 g r ei1 ax0 r ax0 n
 Réischen	r ei1 s j ax0 n
-Réische	r ei1 s
+Réische	r ei1 s j ax0
 Réisercher	r ei1 z ch er0
 réischt	r ei1 sh t
 réischteren	r ei1 sh t ax0 r ax0 n
@@ -48610,7 +48405,7 @@ relaxéiert	r ax0 l a0 k s ei1 er0 t
 relaxen	r ax0 l a1 k s ax0 n
 relaxt	r ax0 l a1 k s t
 Relecture	r ax0 l ae0 k t yy1 r
-Relecturen	r ax0 l ae0 k t yy1 r n
+Relecturen	r ax0 l ae0 k t yy1 r ax0 n
 Relecturë	r ax0 l ae0 k t u1 r
 Relektür	r ax0 l ae0 k t yy1 r
 Relektüren	r ax0 l ae0 k t yy1 r ax0 n
@@ -48621,7 +48416,7 @@ Relevé	r ax1 l ax0 v ee0
 Relevéen	r ax1 l ax0 v ee0 ax0 n
 Relevéë	r ax1 l ax0 v ee0 ax1
 Relève	r ax0 l aae1 f
-Relèven	r ax0 l aae1 f n
+Relèven	r ax0 l aae1 v ax0 n
 Relèvë	r ax0 l aae1 f
 Relief	r ax0 l j ae0 f
 reliéis	r ax0 l j ei1 s
@@ -48635,7 +48430,7 @@ Reliounsgemeinschaften	r ax0 l j o1 w n s g ax0 m ai0 n sh a0 f t ax0 n
 Reliounsunterrecht	r ax0 l j o1 w n z u0 n t ax0 r e0 ch t
 Reliounsunterrechter	r ax0 l j o1 w n z u0 n t ax0 r e0 ch t er0
 Reliquie	r ax0 l ii1 k w ie0
-Reliquien	r ax0 l ii1 k w ie0 n
+Reliquien	r ax0 l ii1 k w ie0 ax0 n
 relogéieren	r ax0 l o0 zh ei1 ax0 r ax0 n
 relogéiere	r ax0 l o0 zh ei1 ax0 r ax0
 relogéier	r ax0 l o0 zh ei1 er0
@@ -48649,7 +48444,7 @@ remarkabel	r ax0 m a0 r k aa1 b ax0 l
 remarkabelen	r ax0 m a0 r k aa1 b ax0 l ax0 n
 remarquabel	r ax0 m a0 r k aa1 b ax0 l
 Remarque	r ax0 m a1 r k
-Remarquen	r ax0 m a1 r k n
+Remarquen	r ax0 m a1 r k ax0 n
 Remarquë	r ax0 m a1 r k ax1
 rembourséieren	r an0 m b u0 r s ei1 ax0 r ax0 n
 rembourséiere	r an0 m b u0 r s ei1 ax0 r ax0
@@ -48679,7 +48474,7 @@ Remork	r ax0 m o1 r k
 Remorken	r ax0 m o1 r k ax0 n
 Remorke	r ax0 m o1 r k ax0
 Remorque	r ax0 m o1 r k
-Remorquen	r ax0 m o1 r k n
+Remorquen	r ax0 m o1 r k ax0 n
 Remorquë	r ax0 m o1 r k ax1
 Rempart	r an1 m p aa0 r
 Remparte	r an1 m p aa0 r ax0
@@ -48832,12 +48627,11 @@ Renovéierungen	r ax0 n o0 v ei1 ax0 r u0 ng ax0 n
 Renovéierunge	r ax0 n o0 v ei1 ax0 r u0 ng ax0
 renseignéieren	r an0 s ae0 nh ei1 ax0 r ax0 n
 renseignéiere	r an0 s ae0 nh ei1 ax0 r ax0
-renseignéier	r an0 s ae0 nh ei1 ax0
-renseignéiers	r an0 s ae0 nh ei1 ax0 s
+renseignéier	r an0 s ae0 nh ei1 er0
+renseignéiers	r an0 s ae0 nh ei1 er0 s
 renseignéiert	r an0 s ae0 nh ei1 er0 t
 Renseignement	r an0 s ae0 nh ax0 m ae1 n t
 Renseignementer	r an0 s ae0 nh ax0 m ae1 n t er0
-Renseignement	r an0 s ae1 nh ax0 m an0
 Rent	r ae1 n t
 Renten	r ae1 n t ax0 n
 rentabel	r ae0 n t aa1 b ax0 l
@@ -48874,8 +48668,8 @@ Reparatioun	r e0 p a0 r a0 s j o1 w n
 Reparatiounen	r e0 p a0 r a0 s j o1 w n ax0 n
 Reparatioune	r e0 p a0 r a0 s j o1 w n ax0
 Reparatur	r ax0 p a0 r a0 t uer1
-Reparaturen	r ax0 p a0 r a0 t uu1 ax0 n
-Reparature	r ax0 p a0 r a0 t uu1 ax0
+Reparaturen	r ax0 p a0 r a0 t uu1 r ax0 n
+Reparature	r ax0 p a0 r a0 t uu1 r ax0
 reparéieren	r ax0 p a0 r ei1 ax0 r ax0 n
 reparéiere	r ax0 p a0 r ei1 ax0 r ax0
 reparéier	r ax0 p a0 r ei1 er0
@@ -48917,8 +48711,8 @@ repikéiers	r ax0 p i0 k ei1 er0 s
 repikéiert	r ax0 p i0 k ei1 er0 t
 repiquéieren	r ax0 p i0 k ei1 ax0 r ax0 n
 repiquéiere	r ax0 p i0 k ei1 ax0 r ax0
-repiquéier	r ax0 p i0 k ei1 ax0
-repiquéiers	r ax0 p i0 k ei1 ax0 s
+repiquéier	r ax0 p i0 k ei1 er0
+repiquéiers	r ax0 p i0 k ei1 er0 s
 repiquéiert	r ax0 p i0 k ei1 er0 t
 replay	r ii0 p l ei0
 Replik	r ax0 p l i1 k
@@ -48937,7 +48731,7 @@ Repondeur	r e0 p on0 d ooe1 r
 Repondeuren	r e0 p on0 d ooe1 r ax0 n
 Repondeure	r e0 p on0 d ooe1 r ax0
 Reportage	r ax0 p o0 r t aa1 sh
-Reportagen	r ax0 p o0 r t aa1 sh n
+Reportagen	r ax0 p o0 r t aa1 zh ax0 n
 Reportagë	r ax0 p o0 r t aa1 sh
 reportéieren	r ax0 p o0 r t ei1 ax0 r ax0 n
 reportéiere	r ax0 p o0 r t ei1 ax0 r ax0
@@ -48978,7 +48772,7 @@ representéiers	r ax0 p r e0 z an0 t ei1 er0 s
 representéiert	r ax0 p r e0 z an0 t ei1 er0 t
 Reproche	r ax0 p r o1 sh
 Reprochë	r ax0 p r o1 sh
-Reprochen	r ax0 p r o1 sh n
+Reprochen	r ax0 p r o1 sh ax0 n
 reprochéieren	r ax0 p r o0 sh ei1 ax0 r ax0 n
 reprochéiere	r ax0 p r o0 sh ei1 ax0 r ax0
 reprochéier	r ax0 p r o0 sh ei1 er0
@@ -49010,9 +48804,8 @@ Republicken	r ax0 p u0 b l i1 k ax0 n
 Reputatioun	r e0 p y0 t a0 s j o1 w n
 Requête	r ax0 k aae1 t
 Requiem	r ee0 k w i0 ae1 m
-Requiem	r ee0 k w i0 ae1
-Requiemen	r ee0 k w i0 ae1 ax0 n
-Requieme	r ee0 k w i0 ae1 ax0
+Requiemen	r ee0 k w i0 ae1 m ax0 n
+Requieme	r ee0 k w i0 ae1 m ax0
 Rescht	r ae1 sh t
 Reschter	r ae1 sh t er0
 rëschten	r ax1 sh t ax0 n
@@ -49055,7 +48848,7 @@ residéier	r e0 z i0 d ei1 er0
 residéiers	r e0 z i0 d ei1 er0 s
 residéiert	r e0 z i0 d ei1 er0 t
 Residence	r e0 z i0 d an1 s
-Residencen	r e0 z i0 d an1 s n
+Residencen	r e0 z i0 d an1 s ax0 n
 Residencë	r e0 z i0 d an1 s
 Resident	r ee1 z i0 d an0
 Residentë	r ee1 z i0 d an0 ax1
@@ -49069,9 +48862,9 @@ Residenze	r e0 z i0 d ae1 n ts ax0
 Resignatioun	r e0 z i0 nh a0 s j o1 w n
 resignéieren	r e0 z i0 nh ei1 ax0 r ax0 n
 resignéiere	r e0 z i0 nh ei1 ax0 r ax0
-resignéier	r e0 z i0 nh ei1 ax0
-resignéiers	r e0 z i0 nh ei1 ax0 s
-resignéiert	r e0 z i0 nh ei1 ax0 t
+resignéier	r e0 z i0 nh ei1 er0
+resignéiers	r e0 z i0 nh ei1 er0 s
+resignéiert	r e0 z i0 nh ei1 er0 t
 Resilienz	r e0 z i0 l j ae1 n ts
 resistéieren	r e0 z i0 s t ei1 ax0 r ax0 n
 resistéiere	r e0 z i0 s t ei1 ax0 r ax0
@@ -49143,7 +48936,7 @@ Restauratioun	r ae0 s t o0 r a0 s j o1 w n
 Restauratiounen	r ae0 s t o0 r a0 s j o1 w n ax0 n
 Restauratioune	r ae0 s t o0 r a0 s j o1 w n ax0
 Restauratrice	r ae0 s t o0 r a0 t r i1 s
-Restauratricen	r ae0 s t o0 r a0 t r i1 s n
+Restauratricen	r ae0 s t o0 r a0 t r i1 s ax0 n
 Restauratricë	r ae0 s t o0 r a0 t r i1 s
 restauréieren	r ae0 s t o0 r ei1 ax0 r ax0 n
 restauréiere	r ae0 s t o0 r ei1 ax0 r ax0
@@ -49193,10 +48986,10 @@ Retard	r ax0 t aa1 r
 Retarden	r ax0 t aa1 r ax0 n
 Retarde	r ax0 t aa1 r ax0
 Retenue	r ax0 t ax0 n yy1
-Retenuen	r ax0 t ax0 n yy1 n
+Retenuen	r ax0 t ax0 n yy1 ax0 n
 Retenuë	r ax0 t ax0 n u1 ax1
 Retouche	r ax0 t u1 sh
-Retouchen	r ax0 t u1 sh n
+Retouchen	r ax0 t u1 sh ax0 n
 Retouchë	r ax0 t u1 sh
 retouchéieren	r ax0 t u0 sh ei1 ax0 r ax0 n
 retouchéiere	r ax0 t u0 sh ei1 ax0 r ax0
@@ -49210,7 +49003,7 @@ retracéier	r ax0 t r a0 s ei1 er0
 retracéiers	r ax0 t r a0 s ei1 er0 s
 retracéiert	r ax0 t r a0 s ei1 er0 t
 Retraite	r ax0 t r aae1 t
-Retraiten	r ax0 t r aae1 t n
+Retraiten	r ax0 t r aae1 t ax0 n
 Retraitë	r ax0 t r aae1 t
 retroaktiv	r ee0 t r oo0 a0 k t ii1 f
 Retrospektiv	r ee0 t r oo0 s p ae0 k t ii1 f
@@ -49266,8 +49059,7 @@ revaloriséiers	r ax0 v a0 l o0 r i0 z ei1 er0 s
 revaloriséiert	r ax0 v a0 l o0 r i0 z ei1 er0 t
 Revaloriséierung	r ax0 v a0 l o0 r i0 z ei1 ax0 r u0 ng
 Revanche	r ax0 v an1 n ch
-Revanche	r ax0 v an1 n
-Revanchen	r ax0 v an1 n n
+Revanchen	r ax0 v an1 n ch ax0 n
 Revanchë	r ax0 v an1 n
 revanchéieren	r ax0 v an0 sh ei1 ax0 r ax0 n
 revanchéiere	r ax0 v an0 sh ei1 ax0 r ax0
@@ -49282,14 +49074,14 @@ Revendicatioune	r ax0 v an0 d i0 k a0 s j o1 w n ax0
 Revendicatiounen	r ax0 v an0 d i0 k a0 s j o1 w n ax0 n
 revendiquéieren	r ax0 v an0 d i0 k ei1 ax0 r ax0 n
 revendiquéiere	r ax0 v an0 d i0 k ei1 ax0 r ax0
-revendiquéier	r ax0 v an0 d i0 k ei1 ax0
-revendiquéiers	r ax0 v an0 d i0 k ei1 ax0 s
-revendiquéiert	r ax0 v an0 d i0 k ei1 ax0 t
+revendiquéier	r ax0 v an0 d i0 k ei1 er0
+revendiquéiers	r ax0 v an0 d i0 k ei1 er0 s
+revendiquéiert	r ax0 v an0 d i0 k ei1 er0 t
 Revengebuying	r i0 v ae1 n sh b ai0 i0 ng
 Revengeshopping	r i0 v ae1 n sh o0 p i0 ng
 Revengespending	r i0 v ae1 n sh s p ae0 n d i0 ng
 Revenu	r ax0 v ax0 n yy1
-Revenuen	r ax0 v ax0 n ue1 n
+Revenuen	r ax0 v ax0 n yy1 ax0 n
 Revenue	r ax0 v ax0 n ue1
 Revers	r ax1 v aae0 r
 Reversen	r ax1 v aae0 r ax0 n
@@ -49339,11 +49131,11 @@ Revolveren	r ax0 v o1 l v ax0 r ax0 n
 Revolvere	r ax0 v o1 l v ax0 r ax0
 revoquéieren	r ax0 v o0 k ei1 ax0 r ax0 n
 revoquéiere	r ax0 v o0 k ei1 ax0 r ax0
-revoquéier	r ax0 v o0 k ei1 ax0
-revoquéiers	r ax0 v o0 k ei1 ax0 s
+revoquéier	r ax0 v o0 k ei1 er0
+revoquéiers	r ax0 v o0 k ei1 er0 s
 revoquéiert	r ax0 v o0 k ei1 er0 t
 Revue	r ax0 v yy1
-Revuen	r ax0 v yy1 n
+Revuen	r ax0 v yy1 ax0 n
 Revuë	r ax0 v u1 ax1
 Rez-de-chaussée	r ee0 t sh oo1 s ee0
 Rez-de-chausséeën	r ee0 t sh oo1 s ee0 ax1 n
@@ -49380,7 +49172,7 @@ rezitéier	r e0 ts i0 t ei1 er0
 rezitéiers	r e0 ts i0 t ei1 er0 s
 rezitéiert	r e0 ts i0 t ei1 er0 t
 Rhapsodie	r a0 p s o0 d ii1
-Rhapsodien	r a0 p s o0 d ii1 n
+Rhapsodien	r a0 p s o0 d ii1 ax0 n
 Rhapsodië	r a0 p s o0 d ii1 ax1
 Rhenium	r ee1 n j u0 m
 Rhesusfaktor	r ee1 z u0 s f a0 k t oo0 r
@@ -49415,7 +49207,7 @@ riche	r i1 ch ax0
 gericht	g ax0 r i1 ch t
 geroch	g ax0 r o1 xh
 rich	r i1 ch
-richs	r i1 k s
+richs	r i1 ch s
 richt	r i1 ch t
 richteg	r i1 ch t ax0 ch
 richtege	r i1 ch t ax0 zz ax0
@@ -49561,13 +49353,12 @@ Risotto	r i1 z o0 t oo0
 Risottoen	r i1 z o0 t oo0 ax0 n
 Risottoe	r i1 z o0 t oo0 ax0
 Risque	r i1 s k
-Risquen	r i1 s k n
+Risquen	r i1 s k ax0 n
 Risquë	r i1 s k ax1
 risquéieren	r i0 s k ei1 ax0 r ax0 n
 risquéiere	r i0 s k ei1 ax0 r ax0
-risquéier	r i0 s k ei1 ax0
-risquéiers	r i0 s k ei1 ax0 s
-risquéiert	r i0 s k ei1 ax0 t
+risquéier	r i0 s k ei1 er0
+risquéiers	r i0 s k ei1 er0 s
 risquéiert	r i0 s k ei1 er0 t
 Ritschratsch	r i1 t sh r a0 t sh
 Ritschratschen	r i1 t sh r a0 t sh ax0 n
@@ -49579,8 +49370,7 @@ Rittersäll	r i1 t er0 z ae0 l
 Ritual	r i0 t u0 aa1 l
 Ritualer	r i0 t u0 aa1 l er0
 rituell	r i0 t u0 ae1 l
-rituell	r i0 t u0 ae1
-rituellen	r i0 t u0 ae1 ax0 n
+rituellen	r i0 t u0 ae1 l ax0 n
 Ritus	r i1 t u0 s
 Ritussen	r i1 t u0 s ax0 n
 Ritusse	r i1 t u0 s ax0
@@ -49779,7 +49569,7 @@ Rosé	r oo1 z ee0
 Roséë	r oo1 z ee0 ax1
 rosen	r oo1 z ax0 n
 rose	r oo1 z ax0
-geroost	zh e0 r oo1 s t
+geroost	g ax0 r oo1 s t
 roost	r oo1 s t
 ros	r oo1 s
 rosenen	r oo1 z ax0 n ax0 n
@@ -49836,7 +49626,7 @@ rouegt	r o1 w ax0 zz t
 gerout	g ax0 r o1 w t
 Rouer	r o1 w er0
 Roulade	r u1 l aa0 t
-Rouladen	r u1 l aa0 t n
+Rouladen	r u1 l aa0 d ax0 n
 Rouladë	r u1 l aa0 t
 Rouleau	r u1 l oo0
 Rouleauen	r u1 l oo0 ax0 n
@@ -49845,7 +49635,7 @@ Roulement	r u1 l ax0 m an0
 Roulementen	r u1 l ax0 m an0 ax0 n
 Roulemente	r u1 l ax0 m an0 ax0
 Roulotte	r u1 l o0 t
-Roulotten	r u1 l o0 t n
+Roulotten	r u1 l o0 t ax0 n
 Roulottë	r u1 l o0 t
 Roumecht	r o1 w m ax0 ch t
 Rous	r o1 w s
@@ -49878,8 +49668,8 @@ Routhalsgänse	r o1 w t h a0 l s g ae0 n z ax0
 Routhong	r o1 w t h o0 ng
 Routhénger	r o1 w t h e0 ng er0
 Routine	r u0 t i1 n
-Routinnen	r u0 t i1 n n
-Routinne	r u0 t i1 n
+Routinnen	r u0 t i1 n ax0 n
+Routinne	r u0 t i1 n ax0
 routinéiert	r u0 t i0 n ei1 er0 t
 routinéierte	r u0 t i0 n ei1 er0 t ax0
 Routinekontroll	r u0 t i1 n k o0 n t r o0 l
@@ -50000,7 +49790,7 @@ Rumäninnen	r u0 m aae1 n i0 n ax0 n
 Rumäninne	r u0 m aae1 n i0 n ax0
 Rumeur	r y1 m ooe0 r
 Rumeuren	r y1 m ooe0 r ax0 n
-Rumeure	r u1 m ooe0 r ax0
+Rumeure	r y1 m ooe0 r ax0
 Rumm	r u1 m
 Rummen	r u1 m ax0 n
 Rumme	r u1 m ax0
@@ -50091,7 +49881,7 @@ Säckelchen	z ae1 k ax0 l ch ax0 n
 Säckelche	z ae1 k ax0 l ch ax0
 Säckelcher	z ae1 k ax0 l ch er0
 Sacoche	s a0 k o1 sh
-Sacochen	s a0 k o1 sh n
+Sacochen	s a0 k o1 sh ax0 n
 Sacochë	s a0 k o1 sh
 sacrifiéieren	s a0 k r i0 f j ei1 ax0 r ax0 n
 sacrifiéiere	s a0 k r i0 f j ei1 ax0 r ax0
@@ -50108,10 +49898,10 @@ Sadistin	z a0 d i1 s t i0 n
 Sadistinnen	z a0 d i1 s t i0 n ax0 n
 Sadistinne	z a0 d i1 s t i0 n ax0
 Safari	z a0 f aa1 r ii0
-Safarien	z a0 f aa1 r ie0 n
-Safarie	z a0 f aa1 r ie0
+Safarien	z a0 f aa1 r ii0 ax0 n
+Safarie	z a0 f aa1 r ii0 ax0
 Safe	s ei1 f
-Safen	s ei1 f n
+Safen	s ei1 f ax0 n
 Safë	s a1 f
 säfteg	z ae1 f t ax0 ch
 säftegt	z ae1 f t ax0 zz t
@@ -50133,13 +49923,13 @@ saiséieren	s ee0 z ei1 ax0 r ax0 n
 saiséiere	s ee0 z ei1 ax0 r ax0
 saiséier	s ee0 z ei1 er0
 saiséiers	s ee0 z ei1 er0 s
-saiséiert	s aae0 z ei1 er0 t
+saiséiert	s ee0 z ei1 er0 t
 Saisie	s aae1 z ii0
-Saisien	s aae1 z ii0 n
+Saisien	s aae1 z ii0 ax0 n
 Saisië	s aae1 z ii0 ax1
 Saison	s aae1 z on0
-Saisonen	s aae1 z oo0 ax0 n
-Saisone	s aae1 z oo0 ax0
+Saisonen	s aae1 z on0 ax0 n
+Saisone	s aae1 z on0 ax0
 saisonal	s aae0 z o0 n aa1 l
 Saisonsaarbecht	s aae1 z on0 s aa0 b ax0 ch t
 Saisonsaarbechten	s aae1 z on0 s aa0 b ax0 ch t ax0 n
@@ -50191,7 +49981,7 @@ Sakristeien	s a0 k r i0 s t ai1 ax0 n
 Sakristeie	s a0 k r i0 s t ai1 ax0
 Salaire	s a1 l aae0 r
 Salairë	s a1 l aae0 r
-Salairen	s a1 l aae0 r n
+Salairen	s a1 l aae0 r ax0 n
 Salariat	s a0 l a0 r j aa1 t
 Salarié	s a0 l a1 r j ee0
 Salariéë	s a0 l a1 r j ee0 ax1
@@ -50210,15 +50000,13 @@ Sallefe	z a1 l ax0 f ax0
 Salomon	z a0 l o0 m oo1 n
 Salomonen	z a0 l o0 m oo1 n ax0 n
 Salomone	z a0 l o0 m oo1 n ax0
-Salomonen	s a0 l o0 m oo1 n ax0 n
-Salomone	s a0 l o0 m oo1 n ax0
 salomonesch	z a0 l o0 m oo1 n ax0 sh
 Salomonin	z a0 l o0 m oo1 n i0 n
 Salomoninnen	z a0 l o0 m oo1 n i0 n ax0 n
 Salomoninne	z a0 l o0 m oo1 n i0 n ax0
 Salon	s a1 l on0
-Salonen	s a1 l oo0 ax0 n
-Salone	s a1 l oo0 ax0
+Salonen	s a1 l on0 ax0 n
+Salone	s a1 l on0 ax0
 Salopett	s a0 l o0 p ae1 t
 Salopetten	s a0 l o0 p ae1 t ax0 n
 Salopette	s a0 l o0 p ae1 t ax0
@@ -50228,8 +50016,8 @@ Saltoen	s a1 l t oo0 ax0 n
 Saltoe	s a1 l t oo0 ax0
 salut	s a0 l yy1
 Salut	s a0 l yy1
-Saluten	s a0 l uu1 ax0 n
-Salute	s a0 l uu1 ax0
+Saluten	s a0 l yy1 ax0 n
+Salute	s a0 l yy1 ax0
 salutéieren	s a0 l u0 t ei1 ax0 r ax0 n
 salutéiere	s a0 l u0 t ei1 ax0 r ax0
 salutéier	s a0 l u0 t ei1 er0
@@ -50249,8 +50037,8 @@ gesalzt	g ax0 z a1 l ts t
 salz	z a1 l ts
 salzt	z a1 l ts t
 Salzregime	z a1 l ts r e0 zh i0 m
-Salzregimmen	z a1 l ts r e0 zh i0 m n
-Salzregimme	z a1 l ts r e0 zh i0 m
+Salzregimmen	z a1 l ts r e0 zh i0 m ax0 n
+Salzregimme	z a1 l ts r e0 zh i0 m ax0
 Salzregimm	z a1 l ts r e0 zh i0 m
 Salzsaier	z a1 l ts z ai0 er0
 Salzstaang	z a1 l ts sh t aa0 ng
@@ -50335,9 +50123,8 @@ Sandsteen	z a1 n t sh t ee0 n
 Sandstee	z a1 n t sh t ee0
 Sandweiler	z a1 n t v ai0 l er0
 Sandwich	s ae1 n t w i0 t sh
-Sandwich	s ae1 n t w i0 t
-Sandwichen	s ae1 n t w i0 t ax0 n
-Sandwiche	s ae1 n t w i0 t ax0
+Sandwichen	s ae1 n t w i0 t sh ax0 n
+Sandwiche	s ae1 n t w i0 t sh ax0
 sanéieren	z a0 n ei1 ax0 r ax0 n
 sanéiere	z a0 n ei1 ax0 r ax0
 sanéier	z a0 n ei1 er0
@@ -50353,7 +50140,7 @@ Sängerin	z ae1 ng ax0 r i0 n
 Sängerinnen	z ae1 ng ax0 r i0 n ax0 n
 Sängerinne	z ae1 ng ax0 r i0 n ax0
 sanitär	s a0 n i0 t aer1
-sanitären	s a0 n i0 t aer1 ax0 n
+sanitären	s a0 n i0 t aer1 r ax0 n
 Sanitär	z a0 n i0 t aae1 r
 Sanitäter	z a0 n i0 t aae1 t er0
 Sanitäterin	z a0 n i0 t aae1 t ax0 r i0 n
@@ -50375,8 +50162,8 @@ San-Marineesin	s a0 n m a0 r i0 n ee1 z i0 n
 San-Marineesinnen	s a0 n m a0 r i0 n ee1 z i0 n ax0 n
 San-Marineesinne	s a0 n m a0 r i0 n ee1 z i0 n ax0
 Sans-abri	s an0 z a0 b r ii1
-Sans-abrien	s an0 z a0 b r ie1 n
-Sans-abrie	s an0 z a0 b r ie1
+Sans-abrien	s an0 z a0 b r ii1 ax0 n
+Sans-abrie	s an0 z a0 b r ii1 ax0
 Santé	s an1 t ee0
 Sao-Toméer	s aa1 o0 t o0 m ee1 er0
 Sao-Toméerin	s aa1 o0 t o0 m ee1 er0 r i0 n
@@ -50384,14 +50171,14 @@ Sao-Toméerinnen	s aa1 o0 t o0 m ee1 er0 r i0 n ax0 n
 Sao-Toméerinne	s aa1 o0 t o0 m ee1 er0 r i0 n ax0
 sao-toméesch	s aa1 o0 t o0 m ee1 ax0 sh
 Saphir	z a0 f ier1
-Saphiren	z a0 f ii1 ax0 n
-Saphire	z a0 f ii1 ax0
+Saphiren	z a0 f ii1 r ax0 n
+Saphire	z a0 f ii1 r ax0
 Sardinn	z a0 r d i1 n
 Sardinne	z a0 r d i1 n ax0
 Sardinnen	z a0 r d i1 n ax0 n
 Sardinnebéchs	z a0 r d i1 n ax0 b e0 k s
-Sardinnebéchsen	z a0 r d i1 n ax0 b e0 ch z ax0 n
-Sardinnebéchse	z a0 r d i1 n ax0 b e0 ch z ax0
+Sardinnebéchsen	z a0 r d i1 n ax0 b e0 k z ax0 n
+Sardinnebéchse	z a0 r d i1 n ax0 b e0 k z ax0
 Sarg	z a1 r ch
 Särg	z ae1 r ch
 Sarkasmus	z a1 r k a0 s m u0 s
@@ -50400,7 +50187,6 @@ Sarkophag	z a0 r k oo0 f aa1 k
 Sarkophagen	z a0 r k oo0 f aa1 g ax0 n
 Sarkophage	z a0 r k oo0 f aa1 g ax0
 Sars-Cov-2	z a0 r s k o0 f ts w ee1
-Sars-Cov-2	z a1 r s k o0 f
 Saster	z a1 s t er0
 sat	z aa1 t
 Satellit	z a0 t ax0 l i1 t
@@ -50417,7 +50203,7 @@ Satin	s a1 t in0
 satinéiert	s a0 t i0 n ei1 er0 t
 satinéierte	s a0 t i0 n ei1 er0 t ax0
 Satir	z a0 t ier1
-Satiren	z a0 t ii1 ax0 n
+Satiren	z a0 t ii1 r ax0 n
 Satire	z a0 t ii1 ax0
 satiresch	z a0 t ii1 r ax0 sh
 Satiriker	z a0 t ii1 r i0 k er0
@@ -50470,17 +50256,17 @@ säift	z aei1 f t
 Sauge	s oo1 zh
 saugen	z au1 rh ax0 n
 sauge	z au1 rh ax0
-gesaugt	g ax0 z au1 rh t
+gesaugt	g ax0 z au1 xh t
 saug	z au1 xh
-saugs	z au1 rh s
-saugt	z au1 rh t
+saugs	z au1 xh s
+saugt	z au1 xh t
 sauméisseg	z aeu1 m ei0 s ax0 ch
 sauméissege	z aeu1 m ei0 s ax0 zz ax0
 Saumon	s oo1 m on0
-Saumone	s oo1 m oo0 ax0
-Saumonen	s oo1 m oo0 ax0 n
+Saumone	s oo1 m on0 ax0
+Saumonen	s oo1 m on0 ax0 n
 Saumonsmousse	s oo1 m on0 s m u0 s
-Saumonsmoussen	s oo1 m on0 s m u0 s n
+Saumonsmoussen	s oo1 m on0 s m u0 s ax0 n
 Saumonsmoussë	s oo1 m on0 s m u0 s
 Sauna	z au1 n aa0
 Saunaen	z au1 n aa0 ax0 n
@@ -50493,7 +50279,7 @@ saust	z au1 s t
 Saustall	z aeu1 sh t a0 l
 Sauställ	z aeu1 sh t ae0 l
 saven	s ei1 v ax0 n
-savë	s a1 v ax0
+savë	s ei1 v ax0
 gesaved	g ax0 s ei1 v ax0 t
 gesavet	g ax0 s ei1 v ax0 t
 save	s ei1 v ax0
@@ -50523,8 +50309,8 @@ Sazufank	z aa1 d z u0 f a0 ng k
 Sazzeechen	z aa1 ts ts ee0 ch ax0 n
 Sazzeeche	z aa1 ts ts ee0 ch ax0
 Scampi	s k a1 m p ii0
-Scampien	s k a1 m p ie0 n
-Scampie	s k a1 m p ie0
+Scampien	s k a1 m p ii0 ax0 n
+Scampie	s k a1 m p ii0 ax0
 Scandium	s k a1 n d j u0 m
 scannen	s k ae1 n ax0 n
 scanne	s k ae1 n ax0
@@ -50559,8 +50345,8 @@ Schachclub	sh a1 xh k l u0 p
 Schachclubben	sh a1 xh k l u0 b ax0 n
 Schachclubbe	sh a1 xh k l u0 b ax0
 Schachfigur	sh a1 xh f i0 g uer0
-Schachfigure	sh a1 xh f i0 g uu0 ax0
-Schachfiguren	sh a1 xh f i0 g uu0 ax0 n
+Schachfigure	sh a1 xh f i0 g uu0 r ax0
+Schachfiguren	sh a1 xh f i0 g uu0 r ax0 n
 schachmatt	sh a0 xh m a1 t
 Schachspill	sh a1 xh sh p i0 l
 Schachspiller	sh a1 xh sh p i0 l er0
@@ -50830,8 +50616,8 @@ Scheedung	sh ee1 d u0 ng
 Scheedungen	sh ee1 d u0 ng ax0 n
 Scheedunge	sh ee1 d u0 ng ax0
 Scheedungsprozedur	sh ee1 d u0 ng s p r o0 ts e0 d uer0
-Scheedungsprozeduren	sh ee1 d u0 ng s p r o0 ts e0 d uu0 ax0 n
-Scheedungsprozedure	sh ee1 d u0 ng s p r o0 ts e0 d uu0 ax0
+Scheedungsprozeduren	sh ee1 d u0 ng s p r o0 ts e0 d uu0 r ax0 n
+Scheedungsprozedure	sh ee1 d u0 ng s p r o0 ts e0 d uu0 r ax0
 Scheek	sh ee1 k
 Scheeke	sh ee1 k ax0
 Scheeken	sh ee1 k ax0 n
@@ -50846,7 +50632,7 @@ Schëffchen	sh ax1 f ch ax0 n
 Schëffche	sh ax1 f ch ax0
 Schëffleng	sh ax1 f l e0 ng
 Schëffshavarie	sh ax1 f s h a0 v aa0 r ii0
-Schëffshavarien	sh ax1 f s h a0 v aa0 r ii0 n
+Schëffshavarien	sh ax1 f s h a0 v aa0 r ii0 ax0 n
 Schëffshavarië	sh ax1 f s h a0 v aa0 r ii0 ax1
 schei	sh ai1
 scheien	sh ai1 ax0 n
@@ -51099,11 +50885,10 @@ Schigebidder	sh ii1 g ax0 b i0 d er0
 Schiggeri	sh i1 g ax0 r ii0
 schiggeri	sh i1 g ax0 r ii0
 Schiitt	sh ii0 i1 t
-Schiitten	sh ii0 i1 ax0 n
-Schiitte	sh ii0 i1 ax0
+Schiitten	sh ii0 i1 t ax0 n
+Schiitte	sh ii0 i1 t ax0
 Schiittentum	sh ii0 i1 t ax0 n t u0 m
 schiittesch	sh ii0 i1 t ax0 sh
-schiittesch	sh ii0 i1 t
 Schiittin	sh ii0 i1 t i0 n
 Schikan	sh i1 k aa0 n
 Schikane	sh i1 k aa0 n ax0
@@ -51269,7 +51054,7 @@ schlauchs	sh l aeu1 xh s
 schlaucht	sh l aeu1 xh t
 schlaudinn	sh l au1 d i0 n
 schlaudi	sh l au1 d i0
-schlaugedoen	sh l au1 rh ax0 d o1 ax0 n
+schlaugedoen	sh l au1 g ax0 d o1 ax0 n
 schlaudoen	sh l au1 d oo0 ax0 n
 schlaudoe	sh l au1 d oo0 ax0
 schlaufen	sh l aeu1 f ax0 n
@@ -51596,8 +51381,8 @@ schmink	sh m i1 ng k
 schminks	sh m i1 ng k s
 schminkt	sh m i1 ng k t
 Schminni	sh m i1 n ii0
-Schminnien	sh m i1 n ie0 n
-Schminnie	sh m i1 n ie0
+Schminnien	sh m i1 n ii0 ax0 n
+Schminnie	sh m i1 n ii0 ax0
 Schmis	sh m ii1 s
 Schmisen	sh m ii1 z ax0 n
 Schmise	sh m ii1 z ax0
@@ -51663,7 +51448,7 @@ schnaarchen	sh n aa1 r ch ax0 n
 schnaarche	sh n aa1 r ch ax0
 geschnaarcht	g ax0 sh n aa1 r ch t
 schnaarch	sh n aa1 r ch
-schnaarchs	sh n aa1 r k s
+schnaarchs	sh n aa1 r ch s
 schnaarcht	sh n aa1 r ch t
 Schnabbel	sh n a1 b ax0 l
 Schnabbelen	sh n a1 b ax0 l ax0 n
@@ -51725,8 +51510,8 @@ Schnappootmung	sh n a1 b oo0 t m u0 ng
 Schnappschoss	sh n a1 p sh o0 s
 Schnappschëss	sh n a1 p sh ax0 s
 Schnapsiddi	sh n a1 b z i0 d ii0
-Schnapsiddien	sh n a1 b z i0 d ie0 n
-Schnapsiddie	sh n a1 b z i0 d ie0
+Schnapsiddien	sh n a1 b z i0 d ii0 ax0 n
+Schnapsiddie	sh n a1 b z i0 d ii0 ax0
 Schnatt	sh n a1 t
 Schnëtt	sh n ax1 t
 Schnattwonn	sh n a1 t v o0 n
@@ -51858,8 +51643,8 @@ Schnëssen	sh n ax1 s ax0 n
 Schnësse	sh n ax1 s ax0
 Schnësser	sh n ax1 s er0
 Schnëssbatti	sh n ax1 s b a0 t ii0
-Schnëssbattien	sh n ax1 s b a0 t ie0 n
-Schnëssbattie	sh n ax1 s b a0 t ie0
+Schnëssbattien	sh n ax1 s b a0 t ii0 ax0 n
+Schnëssbattie	sh n ax1 s b a0 t ii0 ax0
 Schnësselchen	sh n ax1 s ax0 l ch ax0 n
 Schnësselche	sh n ax1 s ax0 l ch ax0
 Schnësselcher	sh n ax1 s ax0 l ch er0
@@ -51875,8 +51660,8 @@ Schnëssesch	sh n ax1 s ax0 sh
 Schnësseschen	sh n ax1 s ax0 sh ax0 n
 Schnëssesche	sh n ax1 s ax0 sh ax0
 Schnësskätti	sh n ax1 s k ae0 t ii0
-Schnësskättien	sh n ax1 s k ae0 t ie0 n
-Schnësskättie	sh n ax1 s k ae0 t ie0
+Schnësskättien	sh n ax1 s k ae0 t ii0 ax0 n
+Schnësskättie	sh n ax1 s k ae0 t ii0 ax0
 Schnëttpunkt	sh n ax1 t p u0 ng t
 Schnëttpunkten	sh n ax1 t p u0 ng t ax0 n
 Schnëttpunkte	sh n ax1 t p u0 ng t ax0
@@ -51895,8 +51680,8 @@ geschnëtzt	g ax0 sh n ax1 ts t
 schnëtz	sh n ax1 ts
 schnëtzt	sh n ax1 ts t
 Schnicki	sh n i1 k ii0
-Schnickien	sh n i1 k ie0 n
-Schnickie	sh n i1 k ie0
+Schnickien	sh n i1 k ii0 ax0 n
+Schnickie	sh n i1 k ii0 ax0
 Schniddelchen	sh n i1 d ax0 l ch ax0 n
 Schniddelche	sh n i1 d ax0 l ch ax0
 Schniddelcher	sh n i1 d ax0 l ch er0
@@ -51991,14 +51776,14 @@ Schockelascoulis	sh o0 k ax0 l aa0 s k u1 l ii0
 Schockelascoulisen	sh o0 k ax0 l aa0 s k u1 l ii0 ax0 n
 Schockelascoulise	sh o0 k ax0 l aa0 s k u1 l ii0 ax0
 Schockelasglace	sh o0 k ax0 l aa0 s g l a1 s
-Schockelasglacen	sh o0 k ax0 l aa0 s g l a1 s n
+Schockelasglacen	sh o0 k ax0 l aa0 s g l a1 s ax0 n
 Schockelasglacë	sh o0 k ax0 l aa0 s g l a1 s
 Schockelaskuch	sh o0 k ax0 l aa0 s k u1 xh
 Schockelaskuchen	sh o0 k ax0 l aa0 s k u1 xh ax0 n
 Schockelaskuche	sh o0 k ax0 l aa0 s k u1 xh ax0
 Schockelasmëllech	sh o0 k l aa0 s m ax1 l ax0 ch
 Schockelasmousse	sh o0 k ax0 l aa0 s m u1 s
-Schockelasmoussen	sh o0 k ax0 l aa0 s m u1 s n
+Schockelasmoussen	sh o0 k ax0 l aa0 s m u1 s ax0 n
 Schockelasmoussë	sh o0 k ax0 l aa0 s m u1 s
 Schockelaspudding	sh o0 k ax0 l aa0 s p u1 d i0 ng
 Schockelaspuddingen	sh o0 k ax0 l aa0 s p u1 d i0 ng ax0 n
@@ -52016,7 +51801,7 @@ schock	sh o1 k
 schocks	sh o1 k s
 schockt	sh o1 k t
 Schocki	sh o1 k ii0
-Schockie	sh o1 k ie0
+Schockie	sh o1 k ii0 ax0
 Schockmillen	sh o1 k m i0 l ax0 n
 Schockmille	sh o1 k m i0 l ax0
 Schof	sh oo1 f
@@ -52060,8 +51845,8 @@ Schongsuel	sh o0 ng z ue1 l
 Schongsuele	sh o0 ng z ue1 l ax0
 Schongsuelen	sh o0 ng z ue1 l ax0 n
 Schongwichs	sh o1 ng v i0 k s
-Schongwichsen	sh o1 ng v i0 ch z ax0 n
-Schongwichse	sh o1 ng v i0 ch z ax0
+Schongwichsen	sh o1 ng v i0 k z ax0 n
+Schongwichse	sh o1 ng v i0 k z ax0
 schonn	sh o1 n
 scho	sh o1
 schonns	sh o1 n s
@@ -52095,7 +51880,7 @@ Schoulbus	sh o1 w l b u0 s
 Schoulbussen	sh o1 w l b u0 s ax0 n
 Schoulbusse	sh o1 w l b u0 s ax0
 Schouldirectrice	sh o1 w l d i0 r ae0 k t r i0 s
-Schouldirectricen	sh o1 w l d i0 r ae0 k t r i0 s n
+Schouldirectricen	sh o1 w l d i0 r ae0 k t r i0 s ax0 n
 Schouldirectricë	sh o1 w l d i0 r ae0 k t r i0 s
 Schouldirekter	sh o1 w l d i0 r ae0 k t er0
 Schouldirekteren	sh o1 w l d i0 r ae0 k t ax0 r ax0 n
@@ -52401,8 +52186,8 @@ geschuet	g ax0 sh ue1 t
 schuet	sh ue1 t
 schuets	sh ue1 t s
 Schuedi	sh ue1 d ii0
-Schuedien	sh ue1 d ie0 n
-Schuedie	sh ue1 d ie0
+Schuedien	sh ue1 d ii0 ax0 n
+Schuedie	sh ue1 d ii0 ax0
 Schuel	sh ue1 l
 schueren	sh uer1 r ax0 n
 schuere	sh uer1 r ax0
@@ -52448,7 +52233,7 @@ Schutzblecher	sh u1 ts b l ae0 ch er0
 Schutzbrëll	sh u1 ts b r ax0 l
 Schutzbrëller	sh u1 ts b r ax0 l er0
 Schutzcostume	sh u1 ts k o0 s t y0 m
-Schutzcostumer	sh u1 ts k o0 s t y0 m
+Schutzcostumer	sh u1 ts k o0 s t y0 m er0
 Schutzcostumë	sh u1 ts k o0 s t u0 m
 Schütze	sh y1 ts ax0
 Schützen	sh y1 ts ax0 n
@@ -52457,9 +52242,8 @@ schütze	sh y1 ts ax0
 schütz	sh y1 ts
 schützt	sh y1 ts t
 Schutzengel	sh u1 d z ae0 ng ax0 l
-Schutzengel	sh u1 d z ae0 ng
-Schutzengelen	sh u1 d z ae0 ng ax0 n
-Schutzengele	sh u1 d z ae0 ng ax0
+Schutzengelen	sh u1 d z ae0 ng ax0 l ax0 n
+Schutzengele	sh u1 d z ae0 ng ax0 l ax0
 Schutzfunktioun	sh u1 ts f u0 n k s j o0 w n
 Schutzfunktiounen	sh u1 ts f u0 n k s j o0 w n ax0 n
 Schutzfunktioune	sh u1 ts f u0 n k s j o0 w n ax0
@@ -52480,7 +52264,7 @@ schwaachen	sh w aa1 xh ax0 n
 schwaacher	sh w aa1 xh er0
 schwaachfalen	sh w aa1 xh f aa0 l ax0 n
 schwaachfale	sh w aa1 xh f aa0 l ax0
-schwaachgefall	sh w aa1 xh zz ax0 f a0 l
+schwaachgefall	sh w aa1 xh g ax0 f a0 l
 Schwaachpunkt	sh w aa1 xh p u0 ng t
 Schwaachpunkte	sh w aa1 xh p u0 ng t ax0
 Schwaachpunkten	sh w aa1 xh p u0 ng t ax0 n
@@ -52500,8 +52284,8 @@ Schwaarzbieren	sh w aa1 r ts b ie0 r ax0 n
 Schwaarzbiersgebeess	sh w aa1 r ts b ier0 s g ax0 b ee0 s
 Schwaarzbiersgebeesser	sh w aa1 r ts b ier0 s g ax0 b ee0 s er0
 Schwaarzbiersjelli	sh w aa0 r ts b ier0 zh ae1 l ii0
-Schwaarzbiersjellien	sh w aa0 r ts b ier0 zh ae1 l ie0 n
-Schwaarzbiersjellie	sh w aa0 r ts b ier0 zh ae1 l ie0
+Schwaarzbiersjellien	sh w aa0 r ts b ier0 zh ae1 l ii0 ax0 n
+Schwaarzbiersjellie	sh w aa0 r ts b ier0 zh ae1 l ii0 ax0
 Schwaarzbrëschtchen	sh w aa1 r ts b r ax0 sh t ch ax0 n
 Schwaarzbrëschtche	sh w aa1 r ts b r ax0 sh t ch ax0
 Schwaarzenhaff	sh w aa1 r ts ax0 n h a0 f
@@ -52529,7 +52313,7 @@ schwabbelt	sh w a1 b ax0 l t
 schwächen	sh w ae1 ch ax0 n
 schwäche	sh w ae1 ch ax0
 geschwächt	g ax0 sh w ae1 ch t
-schwächs	sh w ae1 k s
+schwächs	sh w ae1 ch s
 schwächt	sh w ae1 ch t
 schwächlech	sh w ae1 ch l ax0 ch
 schwächleche	sh w ae1 ch l ax0 ch ax0
@@ -52664,7 +52448,7 @@ Schwéierblesséierten	sh w ei0 er0 b l ae0 s ei1 er0 t ax0 n
 Schwéierblesséierte	sh w ei0 er0 b l ae0 s ei1 er0 t ax0
 schwéierdinn	sh w ei1 er0 d i0 n
 schwéierdi	sh w ei1 er0 d i0
-schwéiergedoen	sh w ei1 er0 zz ax0 d o1 ax0 n
+schwéiergedoen	sh w ei1 er0 g ax0 d o1 ax0 n
 schwéierdoen	sh w ei1 er0 d oo0 ax0 n
 schwéierdoe	sh w ei1 er0 d oo0 ax0
 Schwéierelteren	sh w ei0 ax0 r ae1 l t ax0 r ax0 n
@@ -52824,13 +52608,13 @@ Scoutschef	s k au1 ts sh ae0 f
 Scoutscheffen	s k au1 t sh ae0 f ax0 n
 Scoutscheffe	s k au1 ts sh ae0 f ax0
 Scoutscheftaine	s k au1 ts sh ae0 f t aae0 n
-Scoutscheftainen	s k au1 ts sh ae0 f t aae0 n n
+Scoutscheftainen	s k au1 ts sh ae0 f t aae0 n ax0 n
 Scoutscheftainë	s k au1 ts sh ae0 f t aae0 n
 scratchen	s k r ae1 t ch ax0 n
 scratche	s k r ae1 t ch ax0
 gescratcht	g ax0 s k r ae1 t ch t
 scratch	s k r ae1 t ch
-scratchs	s k r ae1 t k s
+scratchs	s k r ae1 t ch s
 scratcht	s k r ae1 t ch t
 Screening	s k r ii1 n i0 ng
 Screeninge	s k r ii1 n i0 ng ax0
@@ -52850,12 +52634,12 @@ Sculpteur	s k y1 l p t ooe0 r
 Sculpteuren	s k y1 l p t ooe0 r ax0 n
 Sculpteure	s k y1 l p t ooe0 r ax0
 Sculptrice	s k y0 l p t r i1 s
-Sculptricen	s k y0 l p t r i1 s n
+Sculptricen	s k y0 l p t r i1 s ax0 n
 Sculptricë	s k y0 l p t r i1 s
 se	z ax1
 Seaborgium	s i0 b o1 r g j u0 m
 Seance	s e0 an1 s
-Seancen	s e0 an1 s n
+Seancen	s e0 an1 s ax0 n
 Seancë	s e0 an1 s
 sec	s ae1 k
 secke	s ae1 k ax0
@@ -52937,7 +52721,7 @@ Sécherunge	z e1 ch ax0 r u0 ng ax0
 sechs	z ae1 k s
 Sechs	z ae1 k s
 Sechsen	z ae1 k s ax0 n
-Sechse	z ae1 ch z ax0
+Sechse	z ae1 k z ax0
 sechsafofzeg	z ae0 g z a0 f o1 f ts ax0 ch
 sechsafofzegst	z ae0 g z a0 f o1 f ts ax0 ch s t
 sechsafofzegste	z ae0 g z a0 f o1 f ts ax0 ch s t ax0
@@ -53014,7 +52798,7 @@ seechen	z ee1 ch ax0 n
 seeche	z ee1 ch ax0
 geseecht	g ax0 z ee1 ch t
 seech	z ee1 ch
-seechs	z ee1 k s
+seechs	z ee1 ch s
 seecht	z ee1 ch t
 Seechen	z ee1 ch ax0 n
 Seeche	z ee1 ch ax0
@@ -53281,7 +53065,7 @@ Semikolon	s ax0 m i0 k oo1 l o0 n
 Semikolonen	s ax0 m i0 k oo1 l o0 n ax0 n
 Semikolone	s ax0 m i0 k oo1 l o0 n ax0
 Seminaire	s ax0 m i0 n aae1 r
-Seminairen	s ax0 m i0 n aae1 r n
+Seminairen	s ax0 m i0 n aae1 r ax0 n
 Seminairë	s ax0 m i0 n aae1 r
 Seminär	s ax0 m i0 n aae1 r
 Seminären	s ax0 m i0 n aae1 r ax0 n
@@ -53401,7 +53185,7 @@ sensibele	s ae0 n z ii1 b ax0 l ax0
 sensibelen	s ae0 n z ii1 b ax0 l ax0 n
 Sensibilisatioun	s ae0 n z i0 b i0 l i0 z a0 s j o1 w n
 Sensibilisatiounscampagne	s ae0 n z i0 b i0 l i0 z a0 s j o1 w n s k an0 m p a0 nh
-Sensibilisatiounscampagnen	s ae0 n z i0 b i0 l i0 z a0 s j o1 w n s k an0 m p a0 nh n
+Sensibilisatiounscampagnen	s ae0 n z i0 b i0 l i0 z a0 s j o1 w n s k an0 m p a0 nh ax0 n
 Sensibilisatiounscampagnë	s ae0 n z i0 b i0 l i0 z a0 s j o1 w n s k an0 m p a0 nh
 sensibiliséieren	z ae0 n z i0 b i0 l i0 z ei1 ax0 r ax0 n
 sensibiliséiere	z ae0 n z i0 b i0 l i0 z ei1 ax0 r ax0
@@ -53452,7 +53236,7 @@ Serbin	z aae1 r b i0 n
 Serbinnen	z aae1 r b i0 n ax0 n
 Serbinne	z aae1 r b i0 n ax0
 Serie	s e0 r ii1
-Serien	s e0 r ii1 n
+Serien	s e0 r ii1 ax0 n
 Serië	s e0 r ii1 ax1
 seriëméisseg	z ee1 r j ax0 m ei0 s ax0 ch
 seriëméisseger	z ee1 r j ax0 m ei0 s ax0 zz er0
@@ -53462,7 +53246,7 @@ Seriö	s aae0 r j yy1
 seriös	s aae0 r j yy1
 Seriositéit	s e0 r j o0 z i0 t ei1 t
 Serpentine	s aae0 r p an0 t i1 n
-Serpentinne	s aae0 r p an0 t i1 n
+Serpentinne	s aae0 r p an0 t i1 n ax0
 Serpentinnen	s aae0 r p an0 t i1 n ax0 n
 Servatius	s aae0 r v aa1 t j u0 s
 Server	s ooe1 v er0
@@ -53477,7 +53261,7 @@ Serveusë	s aae1 r v yy0 s
 Service	s aae0 r v i1 s
 Servicer	s aae0 r v i1 s er0
 Servitude	s aae0 r v i0 t yy1 t
-Servituden	s aae0 r v i0 t yy1 t n
+Servituden	s aae0 r v i0 t yy1 d ax0 n
 Servitudë	s aae0 r v i0 t u1 t
 Sëschter	z ax1 sh t er0
 Sëschteren	z ax1 sh t ax0 r ax0 n
@@ -53554,8 +53338,7 @@ Sexualliewe	s ae0 k s w aa1 l ie0 v ax0
 Sexualverbriechen	s ae0 k s w aa1 l f er0 b r ie0 ch ax0 n
 Sexualverbrieche	s ae0 k s w aa1 l f er0 b r ie0 ch ax0
 sexuell	s ae0 k s u0 ae1 l
-sexuell	s ae0 k s u0 ae1
-sexuelle	s ae0 k s u0 ae1 ax0
+sexuelle	s ae0 k s u0 ae1 l ax0
 sexy	s ae1 k s ii0
 Seychellen	z ei0 sh ae1 l ax0 n
 Seycheller	z ei0 sh ae1 l er0
@@ -53572,7 +53355,7 @@ Sezéierunge	z e0 ts ei1 ax0 r u0 ng ax0
 Shampoing	sh an1 m p w in0
 Shampooing	sh an1 m p w in0
 sharen	sh aae1 r ax0 n
-sharë	sh a1 r ax0
+sharë	sh aae1 r ax0
 geshared	g ax0 sh aae1 r ax0 t
 gesharet	g ax0 sh aae1 r ax0 t
 share	sh aae1 r ax0
@@ -53601,8 +53384,7 @@ Showe	sh o1 w ax0
 Shutdown	sh a1 t d au0 n
 Shutdownen	sh a1 t d au0 n ax0 n
 Shutdowne	sh a1 t d au0 n ax0
-si	z ii1
-Si	s ii1
+Si	z i1
 Sien	s ie1 n
 Sie	s ie1
 Sich	z i1 ch
@@ -53613,7 +53395,7 @@ sichen	z i1 ch ax0 n
 siche	z i1 ch ax0
 gesicht	g ax0 z i1 ch t
 sich	z i1 ch
-sichs	z i1 k s
+sichs	z i1 ch s
 sicht	z i1 ch t
 Sicherung	z i1 ch ax0 r u0 ng
 Sicherunge	z i1 ch ax0 r u0 ng ax0
@@ -53644,7 +53426,7 @@ siedege	z ie1 d ax0 zz ax0
 gesiedegt	g ax0 z ie1 d ax0 zz t
 siedegt	z ie1 d ax0 zz t
 Siège	s j aae1 sh
-Siègen	s j aae1 sh n
+Siègen	s j aae1 zh ax0 n
 Siègë	s j aae1 sh
 siegéieren	s i0 e0 zh ei1 ax0 r ax0 n
 sielen	z ie1 l ax0 n
@@ -53678,9 +53460,9 @@ signaliséieren	s i0 nh a0 l i0 z ei1 ax0 r ax0 n
 Signataire	s i0 nh a0 t aae1 r
 signéieren	s i0 nh ei1 ax0 r ax0 n
 signéiere	s i0 nh ei1 ax0 r ax0
-signéier	s i0 nh ei1 ax0
-signéiers	s i0 nh ei1 ax0 s
-signéiert	s i0 nh ei1 ax0 t
+signéier	s i0 nh ei1 er0
+signéiers	s i0 nh ei1 er0 s
+signéiert	s i0 nh ei1 er0 t
 Siicht	z ii1 ch t
 siichtbar	z ii1 ch t b aa0 r
 Siidlung	z ii1 d l u0 ng
@@ -53697,7 +53479,7 @@ Silbe	z i1 l b ax0
 Silbenzuel	z i1 l b ax0 n ts ue0 l
 Silenz	s i0 l ae1 n ts
 Silhouette	s i0 l w ae1 t
-Silhouetten	s i0 l w ae1 t n
+Silhouetten	s i0 l w ae1 t ax0 n
 Silhouettë	s i0 l w ae1 t
 Silizium	s i0 l ii1 ts j u0 m
 Silo	z i1 l oo0
@@ -53747,7 +53529,7 @@ simultan	z i0 m u0 l t aa1 n
 sinfonesch	z i0 n f oo1 n ax0 sh
 sinfoneschen	z i0 n f oo1 n ax0 sh ax0 n
 Sinfonie	z i0 n f o0 n ii1
-Sinfonien	z i0 n f o0 n ii1 n
+Sinfonien	z i0 n f o0 n ii1 ax0 n
 Sinfonië	z i0 n f o0 n ii1 ax1
 Sinfonieorchester	z i0 n f o0 n ii1 o0 r k ae0 s t er0
 Sinfonieorchesteren	z i0 n f o0 n ii1 o0 r k ae0 s t ax0 r ax0 n
@@ -53768,11 +53550,11 @@ sief	z ie1 f
 sieft	z ie1 f t
 waars	v aa1 s
 Sinusite	s i0 n y0 z i1 t
-Sinusitten	s i0 n y0 z i1 t n
-Sinusitte	s i0 n y0 z i1 t
+Sinusitten	s i0 n y0 z i1 t ax0 n
+Sinusitte	s i0 n y0 z i1 t ax0
 Siphon	s i1 f on0
-Siphonen	s i1 f oo0 n ax0 n
-Siphone	s i1 f oo0 n ax0
+Siphonen	s i1 f on0 ax0 n
+Siphone	s i1 f on0 ax0
 sippen	z i1 p ax0 n
 sippe	z i1 p ax0
 gesippt	g ax0 z i1 p t
@@ -53794,8 +53576,8 @@ Sirop	s i1 r oo0
 Siropen	s i1 r oo0 ax0 n
 Sirope	s i1 r oo0 ax0
 Site	s i1 t
-Sitte	s i1 t
-Sitten	s i1 t n
+Sitte	s i1 t ax0
+Sitten	s i1 t ax0 n
 Situatioun	s i0 t w a0 s j o1 w n
 Situatiounen	s i0 t w a0 s j o1 w n ax0 n
 Situatioune	s i0 t w a0 s j o1 w n ax0
@@ -53911,9 +53693,9 @@ Skizze	s k i1 ts ax0
 Skizzen	s k i1 ts ax0 n
 skizzéieren	s k i0 ts ei1 ax0 r ax0 n
 skizzéiere	s k i0 ts ei1 ax0 r ax0
-skizzéier	s k i0 ts ei1 ax0
-skizzéiers	s k i0 ts ei1 ax0 s
-skizzéiert	s k i0 ts ei1 ax0 t
+skizzéier	s k i0 ts ei1 er0
+skizzéiers	s k i0 ts ei1 er0 s
+skizzéiert	s k i0 ts ei1 er0 t
 Sklav	s k l aa1 f
 Sklaven	s k l aa1 v ax0 n
 Sklave	s k l aa1 v ax0
@@ -53962,8 +53744,8 @@ Slip	s l i1 p
 Slippe	s l i1 p ax0
 Slippen	s l i1 p ax0 n
 Slogan	s l o1 g an0
-Sloganen	s l o1 g aa0 ax0 n
-Slogane	s l o1 g aa0 ax0
+Sloganen	s l o1 g an0 ax0 n
+Slogane	s l o1 g an0 ax0
 Slowak	s l o0 v aa1 k
 Slowaken	s l o0 v aa1 k ax0 n
 Slowake	s l o0 v aa1 k ax0
@@ -53994,8 +53776,8 @@ smashs	s m ae1 sh s
 smasht	s m ae1 sh t
 Smog	s m o1 k
 Smoking	s m o0 w k i1 ng
-Smokingen	s m o0 k i1 ng ax0 n
-Smokinge	s m o0 k i1 ng ax0
+Smokingen	s m o0 w k i1 ng ax0 n
+Smokinge	s m o0 w k i1 ng ax0
 Snack	s n ae1 k
 Snacken	s n ae1 k ax0 n
 Snacke	s n ae1 k ax0
@@ -54023,7 +53805,7 @@ soe	z oo1 ax0
 gesot	g ax0 z oo1 t
 Soff	z o1 f
 Software	s o1 f t w aer0
-Softwaren	s o1 f t w aer0 n
+Softwaren	s o1 f t w aer0 ax0 n
 Softwarë	s o1 f t w a0
 Softwareentwéckler	s o1 f t w aer0 ax0 n t v e0 k l er0
 Software-Entwéckler	s o1 f t w aer0 ae0 n t v e0 k l er0
@@ -54105,7 +53887,6 @@ Somalierin	z oo0 m aa1 l j ax0 r i0 n
 Sommet	s o1 m ee0
 Sommeten	s o1 m ee0 ax0 n
 Sommete	s o1 m ee0 ax0
-Sommet	s o1 m aae0
 Sonat	z o0 n aa1 t
 Sonate	z o0 n aa1 t ax0
 Sonaten	z o0 n aa1 t ax0 n
@@ -54113,8 +53894,7 @@ Sondage	s on1 d aa0 sh
 Sondagen	s on1 d aa0 zh ax0 n
 Sondagë	s on1 d aa0 sh
 Sonde	s on1 n t
-Sonde	s on1 n
-Sonden	s on1 n n
+Sonden	s on1 n d ax0 n
 Sondë	s on1 n
 sondéieren	s on0 d ei1 ax0 r ax0 n
 sondéiere	s on0 d ei1 ax0 r ax0
@@ -54146,7 +53926,7 @@ Sonnebränn	z o1 n ax0 b r ae0 n
 Sonnebrëll	z o1 n ax0 b r ax0 l
 Sonnebrëller	z o1 n ax0 b r ax0 l er0
 Sonnecrème	z o1 n ax0 k r aae0 m
-Sonnecrèmen	z o1 n ax0 k r aae0 m n
+Sonnecrèmen	z o1 n ax0 k r aae0 m ax0 n
 Sonnecrèmë	z o1 n ax0 k r aae0 m
 sonneg	z o1 n ax0 ch
 sonnegen	z o1 n ax0 zz ax0 n
@@ -54176,11 +53956,11 @@ Sonnenopgang	z o1 n ax0 n o0 p g a0 ng
 Sonnenopgäng	z o1 n ax0 n o0 p g ae0 ng
 Sonnenopgank	z o1 n ax0 n o0 p g a0 ng k
 Sonneprabbeli	z o1 n ax0 p r a0 b ax0 l ii0
-Sonneprabbelien	z o1 n ax0 p r a0 b ax0 l ie0 n
-Sonneprabbelie	z o1 n ax0 p r a0 b ax0 l ie0
+Sonneprabbelien	z o1 n ax0 p r a0 b ax0 l ii0 ax0 n
+Sonneprabbelie	z o1 n ax0 p r a0 b ax0 l ii0 ax0
 Sonnepräbbeli	z o1 n ax0 p r ae0 b ax0 l ii0
-Sonnepräbbelien	z o1 n ax0 p r ae0 b ax0 l ie0 n
-Sonnepräbbelie	z o1 n ax0 p r ae0 b ax0 l ie0
+Sonnepräbbelien	z o1 n ax0 p r ae0 b ax0 l ii0 ax0 n
+Sonnepräbbelie	z o1 n ax0 p r ae0 b ax0 l ii0 ax0
 sonner	z o1 n er0
 sonnergläichen	z o1 n er0 g l aei0 ch ax0 n
 sonnergläiche	z o1 n er0 g l aei0 ch ax0
@@ -54210,7 +53990,7 @@ sortéier	z o0 r t ei1 er0
 sortéiers	z o0 r t ei1 er0 s
 sortéiert	z o0 r t ei1 er0 t
 Sortie	s o1 r t ii0
-Sortien	s o1 r t ii0 n
+Sortien	s o1 r t ii0 ax0 n
 Sortië	s o1 r t ii0 ax1
 Sortiment	z o0 r t i0 m ae1 n t
 Sortimenter	z o0 r t i0 m ae1 n t er0
@@ -54236,14 +54016,13 @@ Souffléë	s u1 f l ee0 ax1
 sougenannt	z o0 w g ax0 n a1 n t
 sougenannte	z o0 w g ax0 n a1 n t ax0
 souguer	z o0 w g uer1
-soulaang	z o0 w l aa1 ng
 soulaang	z o1 w l aa0 ng
 Soumissioun	s u0 m i0 s j o1 w n
 Soumissiounen	s u0 m i0 s j o1 w n ax0 n
 Soumissioune	s u0 m i0 s j o1 w n ax0
 Soupçon	s u1 p s on0
-Soupçonen	s u1 p s oo0 ax0 n
-Soupçone	s u1 p s oo0 ax0
+Soupçonen	s u1 p s on0 ax0 n
+Soupçone	s u1 p s on0 ax0
 soupçonéieren	s u0 p s o0 n ei1 ax0 r ax0 n
 soupçonéiere	s u0 p s o0 n ei1 ax0 r ax0
 soupçonéier	s u0 p s o0 n ei1 er0
@@ -54263,8 +54042,8 @@ Sous-Directrice	s uu1 d i0 r ae0 k t r i0 s
 Sous-Direkter	s uu1 d i0 r ae0 k t er0
 Sous-Direktesch	s uu1 d i0 r ae0 k t ax0 sh
 Soutane	s u1 t a0 n
-Soutannen	s u1 t a0 n n
-Soutanne	s u1 t a0 n
+Soutannen	s u1 t a0 n ax0 n
+Soutanne	s u1 t a0 n ax0
 Souterrain	s uu1 t aae0 r in0
 Souterrainen	s uu1 t aae0 r in0 ax0 n
 Souterraine	s uu1 t aae0 r in0 ax0
@@ -54360,13 +54139,13 @@ Spadséierweeër	sh p a0 d z ei1 er0 v ee0 er0
 Spagat	sh p a0 g aa1 t
 Spagater	sh p a0 g aa1 t er0
 Spagetti	sh p a1 g ae0 t ii0
-Spagettien	sh p a1 g ae0 t ie0 n
-Spagettie	sh p a1 g ae0 t ie0
+Spagettien	sh p a1 g ae0 t ii0 ax0 n
+Spagettie	sh p a1 g ae0 t ii0 ax0
 Spagettiszooss	sh p a0 g ae0 t i0 s ts oo1 s
 Spagettiszoossen	sh p a0 g ae0 t i0 s ts oo1 s ax0 n
 Spagettiszoosse	sh p a0 g ae0 t i0 s ts oo1 s ax0
 Spaghetti	sh p a0 g ae1 t ii0
-Spaghettien	sh p a0 g ae1 t ie0 n
+Spaghettien	sh p a0 g ae1 t ii0 ax0 n
 Spaghettiszooss	sh p a0 g ae0 t ii0 s ts oo1 s
 Spaghettiszoossen	sh p a0 g ae0 t ii0 s ts oo1 s ax0 n
 Spaghettiszoosse	sh p a0 g ae0 t ii0 s ts oo1 s ax0
@@ -54448,7 +54227,7 @@ Spectateur	s p ae1 k t aa0 t ooe0 r
 Spectateure	s p ae1 k t aa0 t ooe0 r ax0
 Spectateuren	s p ae1 k t a0 t ooe0 r ax0 n
 Spectatrice	s p ae0 k t a0 t r i1 s
-Spectatricen	s p ae0 k t a0 t r i1 s n
+Spectatricen	s p ae0 k t a0 t r i1 s ax0 n
 Spectatricë	s p ae0 k t a0 t r i1 s
 Speechel	sh p ee1 ch ax0 l
 Speechelen	sh p ee1 ch ax0 l ax0 n
@@ -54456,7 +54235,7 @@ Speechele	sh p ee1 ch ax0 l ax0
 speecheleg	sh p ee1 ch ax0 l ax0 ch
 speechelege	sh p ee1 ch ax0 l ax0 zz ax0
 Speer	sh p ee1 er0
-Speerer	sh p ee1 er0 er0
+Speerer	sh p ee1 r er0
 spéider	sh p ei1 d er0
 spéideren	sh p ei1 d ax0 r ax0 n
 spéiderhin	sh p ei1 d er0 h i0 n
@@ -54504,8 +54283,7 @@ Spekuléieren	sh p e0 k u0 l ei1 ax0 r ax0 n
 spekuléiers	sh p e0 k u0 l ei1 er0 s
 spekuléiert	sh p e0 k u0 l ei1 er0 t
 Spellchecker	s p ae1 l t sh ae0 k er0
-Spellchecker	s p ae1 l t sh ae0
-Spellcheckere	s p ae1 l t sh ae0 r ax0
+Spellcheckere	s p ae1 l t sh ae0 k ax0 r ax0
 spellen	sh p ae1 l ax0 n
 spelle	sh p ae1 l ax0
 spell	sh p ae1 l
@@ -54633,8 +54411,8 @@ spezifizéier	sh p e0 ts i0 f i0 ts ei1 er0
 spezifizéiers	sh p e0 ts i0 f i0 ts ei1 er0 s
 spezifizéiert	sh p e0 ts i0 f i0 ts ei1 er0 t
 Sphär	s f aer1
-Sphären	s f aer1 ax0 n
-Sphäre	s f aer1 ax0
+Sphären	s f aer1 r ax0 n
+Sphäre	s f aer1 r ax0
 Spidol	sh p i0 d oo1 l
 Spideeler	sh p i0 d ee1 l er0
 spieren	sh p ier1 r ax0 n
@@ -54670,13 +54448,13 @@ Spiissinten	sh p ii1 s i0 n t ax0 n
 Spiissinte	sh p ii1 s i0 n t ax0
 Spike	s p ai1 k
 Spikë	s p i1 k
-Spiken	s p ai1 k n
+Spiken	s p ai1 k ax0 n
 Spikeprotein	s p ai1 k p r o0 t e0 i0 n
-Spikeproteinnen	s p ai1 k p r o0 t e0 i0 ax0 n
-Spikeproteinne	s p ai1 k p r o0 t e0 i0 ax0
+Spikeproteinnen	s p ai1 k p r o0 t e0 i0 n ax0 n
+Spikeproteinne	s p ai1 k p r o0 t e0 i0 n ax0
 Spike-Protein	s p ai1 k p r o0 t e0 i0 n
-Spike-Proteinnen	s p ai1 k p r o0 t e0 i0 ax0 n
-Spike-Proteinne	s p ai1 k p r o0 t e0 i0 ax0
+Spike-Proteinnen	s p ai1 k p r o0 t e0 i0 n ax0 n
+Spike-Proteinne	s p ai1 k p r o0 t e0 i0 n ax0
 Spill	sh p i1 l
 Spiller	sh p i1 l er0
 Spillchen	sh p i1 l ch ax0 n
@@ -54691,12 +54469,12 @@ Spillerin	sh p i1 l ax0 r i0 n
 Spillerinne	sh p i1 l ax0 r i0 n ax0
 Spillerinnen	sh p i1 l ax0 r i0 n ax0 n
 Spillernatur	sh p i1 l er0 n a0 t uer0
-Spillernaturen	sh p i1 l er0 n a0 t uu0 ax0 n
-Spillernature	sh p i1 l er0 n a0 t uu0 ax0
+Spillernaturen	sh p i1 l er0 n a0 t uu0 r ax0 n
+Spillernature	sh p i1 l er0 n a0 t uu0 r ax0
 spilles	sh p i1 l ax0 s
 Spillfigur	sh p i1 l f i0 g uer0
 Spillfiguren	sh p i1 l f i0 g uu0 r ax0 n
-Spillfigure	sh p i1 l f i0 g uu0 ax0
+Spillfigure	sh p i1 l f i0 g uu0 r ax0
 Spillgezei	sh p i1 l g ax0 ts ai0
 Spillkaart	sh p i1 l k aa0 r t
 Spillkaarten	sh p i1 l k aa0 r t ax0 n
@@ -54760,7 +54538,6 @@ Spiralen	sh p i0 r aa1 l ax0 n
 Spirale	sh p i0 r aa1 l ax0
 Spiritualitéit	sh p i0 r i0 t w a0 l i0 t ei1 t
 spirituell	sh p i0 r i0 t u0 ae1 l
-spirituell	sh p i0 r i0 t u0 ae1
 Spitzfindegkeet	sh p i1 ts f i0 n d ax0 ch k ee0 t
 Spitzfindegkeeten	sh p i1 ts f i0 n d ax0 ch k ee0 t ax0 n
 Spitzfindegkeete	sh p i1 ts f i0 n d ax0 ch k ee0 t ax0
@@ -54836,7 +54613,7 @@ Sportssendung	sh p o1 r ts z ae0 n d u0 ng
 Sportssendungen	sh p o1 r ts z ae0 n d u0 ng ax0 n
 Sportssendunge	sh p o1 r ts z ae0 n d u0 ng ax0
 Sportsstage	sh p o1 r ts sh t aa0 sh
-Sportsstagen	sh p o1 r ts sh t aa0 sh n
+Sportsstagen	sh p o1 r ts sh t aa0 zh ax0 n
 Sportsstagë	sh p o1 r ts sh t aa0 sh
 Sportsunterrecht	sh p o1 r d z u0 n t ax0 r e0 ch t
 Sportsunterrechter	sh p o1 r d z u0 n t ax0 r e0 ch t er0
@@ -54883,9 +54660,6 @@ Spraydous	s p r ei1 d o0 w s
 sprayen	s p r ei1 ax0 n
 spraye	s p r ei1 ax0
 gesprayt	g ax0 s p r ei1 t
-spray	s p r ei1 ax0
-sprays	s p r ei1 ax0
-sprayt	s p r ei1 ax0
 Spréchwuert	sh p r e1 ch v uer0 t
 Spréchwierder	sh p r e1 ch v ier0 d er0
 spreeden	sh p r ee1 d ax0 n
@@ -55236,14 +55010,14 @@ Stadbriedemes	sh t aa0 t b r ie1 d ax0 m ax0 s
 Stadhaus	sh t aa1 t h aeu0 s
 Stadhaiser	sh t aa1 t h ai0 z er0
 Stadion	sh t aa1 d j on0
-Stadionen	sh t aa1 d j oo0 ax0 n
-Stadione	sh t aa1 d j oo0 ax0
+Stadionen	sh t aa1 d j on0 ax0 n
+Stadione	sh t aa1 d j on0 ax0
 Stadium	sh t aa1 d j u0 m
 Stadiumen	sh t aa1 d j u0 m ax0 n
 Stadiume	sh t aa1 d j u0 m ax0
 Stadkär	sh t aa1 t k aer0
-Stadkären	sh t aa1 t k aer0 ax0 n
-Stadkäre	sh t aa1 t k aer0 ax0
+Stadkären	sh t aa1 t k aer0 r ax0 n
+Stadkäre	sh t aa1 t k aer0 r ax0
 Stadplang	sh t aa1 t p l a0 ng
 Stadpläng	sh t aa1 t p l ae0 ng
 Stadzentrum	sh t aa1 ts ae0 n t r u0 m
@@ -55296,7 +55070,7 @@ stalken	s t oo1 k ax0 n
 stalke	s t oo1 k ax0
 stalk	s t oo1 k ax0
 stalks	s t oo1 k ax0
-stalkt	s t oo1 k ax0
+stalkt	s t oo1 k t
 Stall	sh t a1 l
 Ställ	sh t ae1 l
 Ställchen	sh t ae1 l ch ax0 n
@@ -55306,8 +55080,8 @@ Stalldieren	sh t a0 l d ie1 r ax0 n
 Stalldiere	sh t a0 l d ie1 r ax0
 stallhalen	sh t a1 l h aa0 l ax0 n
 stallhale	sh t a1 l h aa0 l ax0
-stallgehal	sh t a1 l zz ax0 h a0 l
-stallgehalen	sh t a1 l zz ax0 h aa0 l ax0 n
+stallgehal	sh t a1 l g ax0 h a0 l
+stallgehalen	sh t a1 l g ax0 h aa0 l ax0 n
 stallhält	sh t a1 l h ae0 l t
 Stallschmuebel	sh t a1 l sh m ue0 b ax0 l
 Stallschmuebelen	sh t a1 l sh m ue0 b ax0 l ax0 n
@@ -55369,14 +55143,14 @@ stapel	sh t aa1 p ax0 l
 stapels	sh t aa1 p ax0 l s
 stapelt	sh t aa1 p ax0 l t
 Staphylocoque	s t a0 f i0 l o0 k o1 k
-Staphylocoquen	s t a0 f i0 l o0 k o1 k n
+Staphylocoquen	s t a0 f i0 l o0 k o1 k ax0 n
 Staphylocoquë	s t a0 f i0 l o0 k o1 k ax1
 Staphylocoqueninfektioun	s t a0 f i0 l o0 k o1 k ax0 n i0 n f ae0 k s j o0 w n
 Staphylocoqueninfektiounen	s t a0 f i0 l o0 k o1 k ax0 n i0 n f ae0 k s j o0 w n ax0 n
 Staphylocoqueninfektioune	s t a0 f i0 l o0 k o1 k ax0 n i0 n f ae0 k s j o0 w n ax0
 Stär	sh t aer1
-Stäre	sh t aer1 ax0
-Stären	sh t aer1 ax0 n
+Stäre	sh t aer1 r ax0
+Stären	sh t aer1 r ax0 n
 Star	s t aa1 r
 Staren	s t aa1 r ax0 n
 Stare	s t aa1 r ax0
@@ -55405,8 +55179,8 @@ Startschwieregkeet	sh t a1 r t sh w ier0 r ax0 ch k ee0 t
 Startschwieregkeeten	sh t a1 r t sh w ier0 r ax0 ch k ee0 t ax0 n
 Startschwieregkeete	sh t a1 r t sh w ier0 r ax0 ch k ee0 t ax0
 Start-up	s t aa0 r d a1 p
-Start-uppen	s t aa0 r d u1 p ax0 n
-Start-uppe	s t aa0 r d u1 p ax0
+Start-uppen	s t aa0 r d a1 p ax0 n
+Start-uppe	s t aa0 r d a1 p ax0
 Startup	s t aa0 r d a1 p
 Startuppen	s t aa0 r d a1 p ax0 n
 Startuppe	s t aa0 r d a1 p ax0
@@ -55498,7 +55272,7 @@ stattfanne	sh t a1 t f a0 n ax0
 statt	sh t a1 t
 stattfonnt	sh t a1 t f o0 n t
 Statu	sh t aa1 t uu0
-Statuen	sh t aa1 t ue0 n
+Statuen	sh t aa1 t uu0 ax0 n
 Statue	sh t aa1 t ue0
 statuéieren	sh t a0 t u0 ei1 ax0 r ax0 n
 statuéiere	sh t a0 t u0 ei1 ax0 r ax0
@@ -55514,7 +55288,6 @@ Statussymboler	sh t aa1 t u0 s i0 m b oo0 l er0
 Statut	sh t a0 t uu1 t
 Statute	sh t a0 t uu1 t ax0
 Statuten	sh t a0 t uu1 t ax0 n
-Statut	sh t a0 t u1 t
 Statutten	sh t a0 t u1 t ax0 n
 Statutte	sh t a0 t u1 t ax0
 Statutenännerung	sh t a0 t uu1 t ax0 n ae0 n ax0 r u0 ng
@@ -55573,8 +55346,8 @@ Stëbsfänkert	sh t ax1 p s f ae0 ng k er0 t
 Stëbsfänkerten	sh t ax1 p s f ae0 ng k er0 t ax0 n
 Stëbsfänkerte	sh t ax1 p s f ae0 ng k er0 t ax0
 Stëbskär	sh t ax1 p s k aer0
-Stëbskären	sh t ax1 p s k aer0 ax0 n
-Stëbskäre	sh t ax1 p s k aer0 ax0
+Stëbskären	sh t ax1 p s k aer0 r ax0 n
+Stëbskäre	sh t ax1 p s k aer0 r ax0
 Stëbslomp	sh t ax1 p s l o0 m p
 Stëbslompe	sh t ax1 p s l o0 m p ax0
 Stëbslompen	sh t ax1 p s l o0 m p ax0 n
@@ -55756,7 +55529,7 @@ stëll	sh t ax1 l
 stëlle	sh t ax1 l ax0
 Stëll	sh t ax1 l
 Stellage	s t ae0 l aa1 sh
-Stellagen	s t ae0 l aa1 sh n
+Stellagen	s t ae0 l aa1 zh ax0 n
 Stellagë	s t ae0 l aa1 sh
 stellen	sh t ae1 l ax0 n
 stelle	sh t ae1 l ax0
@@ -56017,8 +55790,8 @@ stimuléier	sh t i0 m u0 l ei1 er0
 stimuléiers	sh t i0 m u0 l ei1 er0 s
 stimuléiert	sh t i0 m u0 l ei1 er0 t
 Stippi	sh t i1 p ii0
-Stippien	sh t i1 p ie0 n
-Stippie	sh t i1 p ie0
+Stippien	sh t i1 p ii0 ax0 n
+Stippie	sh t i1 p ii0 ax0
 stipuléieren	sh t i0 p u0 l ei1 ax0 r ax0 n
 stipuléiere	sh t i0 p u0 l ei1 ax0 r ax0
 stipuléiert	sh t i0 p u0 l ei1 er0 t
@@ -56122,7 +55895,7 @@ Storch	sh t o1 r ch
 Storchen	sh t o1 r ch ax0 n
 Storche	sh t o1 r ch ax0
 Store	s t oo1 r
-Storen	s t oo1 r n
+Storen	s t oo1 r ax0 n
 Storë	s t oo1 r
 stornéieren	sh t o0 r n ei1 ax0 r ax0 n
 stornéiere	sh t o0 r n ei1 ax0 r ax0
@@ -56151,7 +55924,7 @@ sträichen	sh t r aei1 ch ax0 n
 sträiche	sh t r aei1 ch ax0
 gestrach	g ax0 sh t r a1 xh
 sträich	sh t r aei1 ch
-sträichs	sh t r aei1 k s
+sträichs	sh t r aei1 ch s
 sträicht	sh t r aei1 ch t
 Sträif	sh t r aei1 f
 Sträife	sh t r aei1 f ax0
@@ -56228,7 +56001,7 @@ strateegesch	sh t r a0 t ee1 g ax0 sh
 strateegesche	sh t r a0 t ee1 g ax0 sh ax0
 strategesch	s t r a0 t ee1 g ax0 sh
 Strategie	s t r a1 t ee0 zh ii0
-Strategien	s t r a1 t ee0 zh ii0 n
+Strategien	s t r a1 t ee0 zh ii0 ax0 n
 Strategië	s t r a0 t ee0 zh ii0 ax1
 Strauch	sh t r aeu1 xh
 Straich	sh t r ai1 ch
@@ -56289,8 +56062,8 @@ Streeberin	sh t r ee1 b ax0 r i0 n
 Streeberinnen	sh t r ee1 b ax0 r i0 n ax0 n
 Streeberinne	sh t r ee1 b ax0 r i0 n ax0
 Streecamion	sh t r ee1 k a0 m j on0
-Streecamionen	sh t r ee1 k a0 m j oo0 ax0 n
-Streecamione	sh t r ee1 k a0 m j oo0 ax0
+Streecamionen	sh t r ee1 k a0 m j on0 ax0 n
+Streecamione	sh t r ee1 k a0 m j on0 ax0
 Streech	sh t r ee1 ch
 Streedéngscht	sh t r ee1 d e0 ng sh t
 Streedéngschter	sh t r ee1 d e0 ng sh t er0
@@ -56385,7 +56158,7 @@ strëpp	sh t r ax1 p
 strëpps	sh t r ax1 p s
 strëppt	sh t r ax1 p t
 Streptocoque	s t r ae0 p t oo0 k o1 k
-Streptocoquen	s t r ae0 p t oo0 k o1 k n
+Streptocoquen	s t r ae0 p t oo0 k o1 k ax0 n
 Streptocoquë	s t r ae0 p t oo0 k o1 k ax1
 Streptocoqueninfektioun	s t r ae0 p t oo0 k o1 k ax0 n i0 n f ae0 k s j o0 w n
 Streptocoqueninfektiounen	s t r ae0 p t oo0 k o1 k ax0 n i0 n f ae0 k s j o0 w n ax0 n
@@ -56514,8 +56287,8 @@ struewel	sh t r ue1 v ax0 l
 struewels	sh t r ue1 v ax0 l s
 struewelt	sh t r ue1 v ax0 l t
 Struktur	sh t r u0 k t uer1
-Strukturen	sh t r u0 k t uu1 ax0 n
-Strukture	sh t r u0 k t uu1 ax0
+Strukturen	sh t r u0 k t uu1 r ax0 n
+Strukture	sh t r u0 k t uu1 r ax0
 strukturéieren	sh t r u0 k t u0 r ei1 ax0 r ax0 n
 strukturéiere	sh t r u0 k t u0 r ei1 ax0 r ax0
 strukturéier	sh t r u0 k t u0 r ei1 er0
@@ -56549,8 +56322,8 @@ strutzt	sh t r u1 ts t
 struwweleg	sh t r u1 v ax0 l ax0 ch
 Stuck	sh t u1 k
 Stuckatur	sh t u0 k a0 t uer1
-Stuckaturen	sh t u0 k a0 t uu1 ax0 n
-Stuckature	sh t u0 k a0 t uu1 ax0
+Stuckaturen	sh t u0 k a0 t uu1 r ax0 n
+Stuckature	sh t u0 k a0 t uu1 r ax0
 stuckelen	sh t u1 k ax0 l ax0 n
 stuckele	sh t u1 k ax0 l ax0
 stuckel	sh t u1 k ax0 l
@@ -56642,7 +56415,7 @@ Subjekter	s u0 b j ae1 k t er0
 subjektiv	s u0 b zz ae0 k t ii1 f
 Subjektivitéit	s u0 b zz ae1 k t i0 v i0 t ei0 t
 Subsid	s u0 p s ii1 t
-Subsiden	s u0 p s ii1 d ax0 n
+Subsiden	s y0 p s ii1 d ax0 n
 Subside	s y0 p s ii1 t
 Substantiv	s u1 p s t a0 n t ii0 f
 Substantive	s u1 p s t a0 n t ii0 v ax0
@@ -56660,7 +56433,6 @@ Substanz	s u0 p s t a1 n ts
 Substanze	s u0 p s t a1 n ts ax0
 Substanzen	s u0 p s t a1 n ts ax0 n
 substanziell	z u0 p s t a0 n ts i0 ae1 l
-substanziell	z u0 p s t a0 n ts i0 ae1
 subtil	s u0 p t i1 l
 Subtilitéit	s y0 p t i0 l i0 t ei1 t
 Subtilitéite	s y0 p t i0 l i0 t ei1 t ax0
@@ -56681,7 +56453,7 @@ Successeuren	s y1 k s ae0 s ooe0 r ax0 n
 Successeure	s y1 k s ae0 s ooe0 r ax0
 Successioun	s y0 k s ae0 s j o1 w n
 Sucette	s y1 s ae0 t
-Sucetten	s y1 s ae0 t n
+Sucetten	s y1 s ae0 t ax0 n
 Sucettë	s y1 s ae0 t
 Sucht	z u1 xh t
 Suchten	z u1 xh t ax0 n
@@ -56768,11 +56540,10 @@ Suffix	s u0 f i1 k s
 Suffixen	s u0 f i1 k s ax0 n
 Suffixe	s u0 f i1 k s ax0
 suggeréieren	s y0 g zh e0 r ei1 ax0 r ax0 n
-suggeréiere	s y0 g zh e0 r ei1
-suggeréier	s y1 g zh e0
-suggeréieren	s y0 g zh e0 r ei1 ax0
-suggeréiers	s y1 g zh e0 s
-suggeréiert	s y1 g zh e0 t
+suggeréiere	s y0 g zh e0 r ei1 ax0 r ax0
+suggeréier	s y0 g zh e0 r ei1 er0
+suggeréiers	s y0 g zh e0 r ei1 er0 s
+suggeréiert	s y0 g zh e0 r ei1 er0 t
 Suggestioun	s y0 g zh ae0 s t j o1 w n
 suggestiv	s u0 g zh ae0 s t ii1 f
 Suicide	s jw i0 s ii1 t
@@ -56783,7 +56554,7 @@ suivéieren	s jw i0 v ei1 ax0 r ax0 n
 Suivi	s jw i1 v ii0
 Sujet	s y1 zh ee0
 Sujete	s y0 zh ee1 ax0
-Sujeten	s u1 zh ee0 ax0 n
+Sujeten	s y1 zh ee0 ax0 n
 Sujéte	s y0 zh ee1 ax0
 Sujéten	s u1 zh ee0 ax0 n
 Sultan	z u0 l t aa1 n
@@ -56889,14 +56660,14 @@ suppriméier	s y0 p r i0 m ei1 er0
 suppriméiers	s y0 p r i0 m ei1 er0 s
 suppriméiert	s y0 p r i0 m ei1 er0 t
 Surface	s y0 r f a1 s
-Surfacen	s y0 r f a1 s n
+Surfacen	s y0 r f a1 s ax0 n
 Surfacë	s y0 r f a1 s
 surfen	s ooe1 f ax0 n
 surfe	s ooe1 f ax0
-gesurft	g ax0 s ooe1 f ax0
+gesurft	g ax0 s ooe1 f t
 surf	s ooe1 f ax0
 surfs	s ooe1 f ax0
-surft	s ooe1 f ax0
+surft	s ooe1 f t
 Surinam	z u1 r i0 n aa0 m
 Surinamer	z u0 r i0 n aa1 m er0
 Surinamerin	z u0 r i0 n aa1 m ax0 r i0 n
@@ -56904,11 +56675,11 @@ Surinamerinnen	z u0 r i0 n aa1 m ax0 r i0 n ax0 n
 Surinamerinne	z u0 r i0 n aa1 m ax0 r i0 n ax0
 surinamesch	s u0 r i0 n aa1 m ax0 sh
 Surprise	s y0 r p r ii1 s
-Surprisen	s y0 r p r ii1 s n
+Surprisen	s y0 r p r ii1 z ax0 n
 Surprisë	s y0 r p r ii1 s
 surrealistesch	s u0 r e0 a0 l i1 s t ax0 sh
 Surveillance	s y1 r v aae0 j an0 s
-Surveillancen	s y1 r v aae0 j an0 s n
+Surveillancen	s y1 r v aae0 j an0 s ax0 n
 Surveillancë	s y1 r v aae0 j an0 s
 Surveillant	s y1 r v aae0 j an0
 Surveillanten	s y1 r v aae0 j an0 ax0 n
@@ -56959,11 +56730,11 @@ symmeetresch	s i0 m ee1 t r ax0 sh
 symmetresch	s i0 m ee1 t r ax0 sh
 symmetrescht	s i0 m ee1 t r ax0 sh t
 Symmetrie	s i0 m e0 t r ii1
-Symmetrien	s i0 m e0 t r ii1 n
+Symmetrien	s i0 m e0 t r ii1 ax0 n
 Symmetrië	s i0 m e0 t r ii1 ax1
 sympathesch	s i0 m p aa1 t ax0 sh
 Sympathie	s i0 m p a0 t ii1
-Sympathien	s i0 m p a0 t ii1 n
+Sympathien	s i0 m p a0 t ii1 ax0 n
 Sympathië	s i0 m p a0 t ii1 ax1
 Sympathisant	s i0 m p a0 t i0 z a1 n t
 Sympathisanten	s i0 m p a0 t i0 z a1 n t ax0 n
@@ -56978,7 +56749,7 @@ sympathiséiers	s i0 m p a0 t i0 z ei1 er0 s
 sympathiséiert	s i0 m p a0 t i0 z ei1 er0 t
 symphonesch	s i0 m f oo1 n ax0 sh
 Symphonie	s i0 m f o0 n ii1
-Symphonien	s i0 m f o0 n ii1 n
+Symphonien	s i0 m f o0 n ii1 ax0 n
 Symphonië	s i0 m f o0 n ii1 ax1
 Symphonieorchester	s i0 m f o0 n ii1 o0 r k ae0 s t er0
 Symphonieorchesteren	s i0 m f o0 n ii1 o0 r k ae0 s t ax0 r ax0 n
@@ -57082,8 +56853,8 @@ Tabouret	t a1 b u0 r aae0
 Taboureten	t a1 b u0 r aae0 ax0 n
 Tabourete	t a1 b u0 r aae0 ax0
 Tabu	t a0 b uu1
-Tabuen	t a0 b ue1 n
-Tabue	t a0 b ue1
+Tabuen	t a0 b uu1 ax0 n
+Tabue	t a0 b uu1 ax0
 tabu	t a0 b uu1
 tabuiséieren	t a0 b u0 i0 z ei1 ax0 r ax0 n
 tabuiséiere	t a0 b u0 i0 z ei1 ax0 r ax0
@@ -57147,9 +56918,8 @@ Tagliatelle	t a0 l j a0 t ae1 l
 Taigamouergäns	t ai1 g aa0 m o0 w er0 g ae0 n s
 Taigamouergänsen	t ai1 g aa0 m o0 w er0 g ae0 n z ax0 n
 Taigamouergänse	t ai1 g aa0 m o0 w er0 g ae0 n z ax0
-Taille	t a1 j l
 Taille	t a1 j
-Taillen	t a1 j n
+Taillen	t a1 j l ax0 n
 Taillë	t a1 j
 tailléiert	t a0 j ei1 er0 t
 tailléierte	t a0 j ei1 er0 t ax0
@@ -57201,18 +56971,18 @@ Tallong	t a1 l o0 ng
 Tallongen	t a1 l o0 ng ax0 n
 Tallonge	t a1 l o0 ng ax0
 Talon	t a1 l on0
-Talonen	t a1 l oo0 ax0 n
-Talone	t a1 l oo0 ax0
+Talonen	t a1 l on0 ax0 n
+Talone	t a1 l on0 ax0
 Tamburin	t a1 m b u0 r i0 n
 Tamburinen	t a1 m b u0 r i0 n ax0 n
 Tamburine	t a1 m b u0 r i0 n ax0
 Tampon	t an1 m p on0
-Tampone	t an1 m p oo0 ax0
-Tamponen	t an1 m p oo0 ax0 n
+Tampone	t an1 m p on0 ax0
+Tamponen	t an1 m p on0 ax0 n
 Tandel	t a1 n d ax0 l
 tangéieren	t a0 ng g ei1 ax0 r ax0 n
 Tangente	t an1 zh an0 t
-Tangenten	t an1 zh an0 t n
+Tangenten	t an1 zh an0 t ax0 n
 Tangentë	t an1 zh an0 t
 Tank	t a1 ng k
 Tanken	t a1 ng k ax0 n
@@ -57254,7 +57024,7 @@ Tapisserei	t a0 p i0 s ax0 r ai1
 Tapissereien	t a0 p i0 s ax0 r ai1 ax0 n
 Tapissereie	t a0 p i0 s ax0 r ai1 ax0
 Tapisserie	t a0 p i0 s ax0 r ii1
-Tapisserien	t a0 p i0 s ax0 r ii1 n
+Tapisserien	t a0 p i0 s ax0 r ii1 ax0 n
 Tapisserië	t a0 p i0 s ax0 r ii1 ax1
 Tapissier	t a0 p i1 s j ee0
 Tapissière	t a0 p i1 s j aae0 r
@@ -57300,7 +57070,7 @@ Täschemessere	t ae1 sh ax0 m ae0 s ax0 r ax0
 Täschendéif	t ae1 sh ax0 n d ei0 f
 Täscherechner	t ae1 sh ax0 r ae0 ch n er0
 Taskforce	t aa1 s k f o0 r s
-Taskforcen	t aa1 s k f o0 r s n
+Taskforcen	t aa1 s k f o0 r s ax0 n
 Taskforcë	t aa1 s k f o0 r s
 tässelen	t ae1 s ax0 l ax0 n
 tässele	t ae1 s ax0 l ax0
@@ -57312,8 +57082,8 @@ Tast	t a1 s t
 Taste	t a1 s t ax0
 Tasten	t a1 s t ax0 n
 Tastatur	t a0 s t a0 t uer1
-Tastaturen	t a0 s t a0 t uu1 ax0 n
-Tastature	t a0 s t a0 t uu1 ax0
+Tastaturen	t a0 s t a0 t uu1 r ax0 n
+Tastature	t a0 s t a0 t uu1 r ax0
 Tatbestand	t aa1 t b ax0 sh t a0 n t
 Tatbestänn	t aa1 t b ax0 sh t ae0 n
 täteg	t aae1 t ax0 ch
@@ -57370,8 +57140,8 @@ taxéier	t a0 k s ei1 er0
 taxéiers	t a0 k s ei1 er0 s
 taxéiert	t a0 k s ei1 er0 t
 Taxi	t a1 k s ii0
-Taxien	t a1 k s ie0 n
-Taxie	t a1 k s ie0
+Taxien	t a1 k s ii0 ax0 n
+Taxie	t a1 k s ii0 ax0
 Taxichauffer	t a1 k s ii0 sh oo0 f er0
 Taxichaufferen	t a1 k s ii0 sh oo0 f ax0 r ax0 n
 Taxichauffere	t a1 k s ii0 sh oo0 f ax0 r ax0
@@ -57440,7 +57210,7 @@ téitsch	t ei1 t sh
 téitschs	t ei1 t sh s
 téitscht	t ei1 t sh t
 Telecommande	t ee0 l ee0 k o0 m an1 t
-Telecommanden	t ee0 l ee0 k o0 m an1 t n
+Telecommanden	t ee0 l ee0 k o0 m an1 d ax0 n
 Telecommandë	t ee0 l ee0 k o0 m an1 t
 Tëlee	t ax1 l ee0
 Tëleeën	t ax1 l ee0 ax1 n
@@ -57452,7 +57222,7 @@ Tëleesprogramm	t ax1 l ee0 s p r o0 g r a0 m
 Tëleesprogrammen	t ax1 l ee0 s p r o0 g r a0 m ax0 n
 Tëleesprogramme	t ax1 l ee0 s p r o0 g r a0 m ax0
 Tëleesserie	t ax1 l ee0 s e0 r ii0
-Tëleesserien	t ax1 l ee0 s e0 r ii0 n
+Tëleesserien	t ax1 l ee0 s e0 r ii0 ax0 n
 Tëleesserië	t ax1 l ee0 s e0 r ii0 ax1
 Telefon	t ax1 l ax0 f oo0 n
 Telefonen	t ax1 l ax0 f oo0 n ax0 n
@@ -57465,8 +57235,8 @@ telefonesch	t ax0 l ax0 f oo1 n ax0 sh
 Telefonsbuch	t ax1 l ax0 f oo0 n s b u0 xh
 Telefonsbicher	t ax1 l ax0 f oo0 n s b i0 ch er0
 Telefonscabine	t ax1 l ax0 f oo0 n s k a0 b i0 n
-Telefonscabinnen	t ax1 l ax0 f oo0 n s k a0 b i0 n n
-Telefonscabinne	t ax1 l ax0 f oo0 n s k a0 b i0 n
+Telefonscabinnen	t ax1 l ax0 f oo0 n s k a0 b i0 n ax0 n
+Telefonscabinne	t ax1 l ax0 f oo0 n s k a0 b i0 n ax0
 Telefonsgespréich	t ax1 l ax0 f oo0 n s g ax0 sh p r ei0 ch
 Telefonsgespréicher	t ax1 l ax0 f oo0 n s g ax0 sh p r ei0 ch er0
 Telefonskabel	t ax1 l ax0 f oo0 n s k aa0 b ax0 l
@@ -57527,8 +57297,8 @@ telephonesch	t ax0 l ax0 f oo1 n ax0 sh
 Telephonsbuch	t ax1 l ax0 f oo0 n s b u0 xh
 Telephonsbicher	t ax1 l ax0 f oo0 n s b i0 ch er0
 Telephonscabine	t ax1 l ax0 f oo0 n s k a0 b i0 n
-Telephonscabinnen	t ax1 l ax0 f oo0 n s k a0 b i0 n n
-Telephonscabinne	t ax1 l ax0 f oo0 n s k a0 b i0 n
+Telephonscabinnen	t ax1 l ax0 f oo0 n s k a0 b i0 n ax0 n
+Telephonscabinne	t ax1 l ax0 f oo0 n s k a0 b i0 n ax0
 Telephonsgespréich	t ax1 l ax0 f oo0 n s g ax0 sh p r ei0 ch
 Telephonsgespréicher	t ax1 l ax0 f oo0 n s g ax0 sh p r ei0 ch er0
 Telephonskabel	t ax1 l ax0 f oo0 n s k aa0 b ax0 l
@@ -57560,7 +57330,7 @@ Televisiounsprogramm	t ax0 l ax0 v i0 z j o1 w n s p r o0 g r a0 m
 Televisiounsprogrammen	t ax0 l ax0 v i0 z j o1 w n s p r o0 g r a0 m ax0 n
 Televisiounsprogramme	t ax0 l ax0 v i0 z j o1 w n s p r o0 g r a0 m ax0
 Televisiounsserie	t ax0 l ax0 v i0 z j o1 w n s e0 r ii0
-Televisiounsserien	t ax0 l ax0 v i0 z j o1 w n s e0 r ii0 n
+Televisiounsserien	t ax0 l ax0 v i0 z j o1 w n s e0 r ii0 ax0 n
 Televisiounsserië	t ax0 l ax0 v i0 z j o1 w n s e0 r ii0 ax1
 Teller	t ae1 l er0
 Tellere	t ae1 l ax0 r ax0
@@ -57588,7 +57358,7 @@ temperamentvoll	t ae0 m p e0 r a0 m ae1 n t f o0 l
 temperamentvollt	t ae0 m p e0 r a0 m ae1 n t f o0 l t
 Temperatur	t ae0 m p ax0 r a0 t uer1
 Temperature	t ae0 m p ax0 r a0 t uu1 ax0
-Temperaturen	t ae0 m p ax0 r a0 t uu1 ax0 n
+Temperaturen	t ae0 m p ax0 r a0 t uu1 r ax0 n
 temperéieren	t ae0 m p ax0 r ei1 ax0 r ax0 n
 temperéiere	t ae0 m p ax0 r ei1 ax0 r ax0
 temperéier	t ae0 m p ax0 r ei1 er0
@@ -57608,8 +57378,8 @@ Tendenzen	t ae0 n d ae1 n ts ax0 n
 Tendenze	t ae0 n d ae1 n ts ax0
 tendenziell	t ae0 n d ae0 n ts j ae1 l
 Tendinite	t an0 d i0 n i1 t
-Tendinitten	t an0 d i0 n i1 t n
-Tendinitte	t an0 d i0 n i1 t
+Tendinitten	t an0 d i0 n i1 t ax0 n
+Tendinitte	t an0 d i0 n i1 t ax0
 Tennessin	t ae0 n ax0 s ii1 n
 Tennis	t ae1 n i0 s
 Tennisclub	t ae1 n i0 s k l u0 p
@@ -57641,7 +57411,7 @@ tentéiert	t an0 t ei1 er0 t
 Tëntesmillen	t ax0 n t ax0 s m i1 l ax0 n
 Tëntesmille	t ax0 n t ax0 s m i1 l ax0
 Tenue	t ax0 n yy1
-Tenuen	t ax0 n yy1 n
+Tenuen	t ax0 n yy1 ax0 n
 Tenuë	t ax0 n u1 ax1
 Teppech	t ae1 p ax0 ch
 Teppecher	t ae1 p ax0 ch er0
@@ -57667,12 +57437,12 @@ Termäiner	t aae0 r m aei1 n er0
 Termin	t aae0 r m ii1 n
 Terminer	t aae0 r m ii1 n er0
 Terminologie	t aae0 r m i0 n o0 l o0 zh ii1
-Terminologien	t aae0 r m i0 n o0 l o0 zh ii1 n
+Terminologien	t aae0 r m i0 n o0 l o0 zh ii1 ax0 n
 Terminologië	t aae0 r m i0 n o0 l o0 zh ii1 ax1
 Terpetäin	t aae0 r p ax0 t aei1 n
 Terpetäi	t aae0 r p ax0 t aei1
 Terrain	t aae1 r in0
-Terrainen	t ae1 r in0 ax0 n
+Terrainen	t aae1 r in0 ax0 n
 Terraine	t aae1 r in0 ax0
 Terrarium	t aae0 r aa1 r i0 u0 m
 Terrariumen	t aae0 r aa1 r i0 u0 m ax0 n
@@ -57725,7 +57495,7 @@ Tëschelageren	t ax1 sh ax0 l aa0 rh ax0 r ax0 n
 Tëschelagere	t ax1 sh ax0 l aa0 rh ax0 r ax0
 tëschelageren	t ax1 sh ax0 l aa0 rh ax0 r ax0 n
 tëschelagere	t ax1 sh ax0 l aa0 rh ax0 r ax0
-tëschegelagert	t ax1 sh ax0 zz ax0 l a0 rh er0 t
+tëschegelagert	t ax1 sh ax0 g ax0 l a0 rh er0 t
 tëschelager	t ax1 sh ax0 l aa0 rh er0
 tëschelagers	t ax1 sh ax0 l aa0 rh er0 s
 tëschelagert	t ax1 sh ax0 l aa0 rh er0 t
@@ -57787,7 +57557,7 @@ Textilindustrie	t ae0 k s t i0 l i0 n d u0 s t r ii1
 Textmarker	t ae1 k s t m aa0 r k er0
 Textmarkere	t ae1 k s t m aa0 r k ax0 r ax0
 Textpassage	t ae1 k s t p a0 s aa0 sh
-Textpassagen	t ae1 k s t p a0 s aa0 sh n
+Textpassagen	t ae1 k s t p a0 s aa0 zh ax0 n
 Textpassagë	t ae1 k s t p a0 s aa0 sh
 textuell	t ae0 k s t w ae1 l
 Textzort	t ae1 k s ts o0 r t
@@ -57983,7 +57753,7 @@ Timberesammlung	t in1 m b ax0 r ax0 z a0 m l u0 ng
 Timberesammlungen	t in1 m b ax0 r ax0 z a0 m l u0 ng ax0 n
 Timberesammlunge	t in1 m b ax0 r ax0 z a0 m l u0 ng ax0
 timen	t ai1 m ax0 n
-timë	t i1 m ax0
+timë	t ai1 m ax0
 getimed	g ax0 t ai1 m ax0 t
 getimet	g ax0 t ai1 m ax0 t
 time	t ai1 m ax0
@@ -57999,8 +57769,8 @@ Timoreesinnen	t i0 m o0 r ee1 z i0 n ax0 n
 Timoreesinne	t i0 m o0 r ee1 z i0 n ax0
 Timor-Leste	t i1 m o0 r l ae1 s t ee0
 Tinktur	t i0 ng k t uer1
-Tinkturen	t i0 ng k t uu1 ax0 n
-Tinkture	t i0 ng k t uu1 ax0
+Tinkturen	t i0 ng k t uu1 r ax0 n
+Tinkture	t i0 ng k t uu1 r ax0
 Tinner	t i1 n er0
 Tinneren	t i1 n ax0 r ax0 n
 Tinnere	t i1 n ax0 r ax0
@@ -58021,14 +57791,14 @@ Tirang	t ii1 r a0 ng
 Tiräng	t ii1 r ae0 ng
 Tirange	t ii1 r a0 ng ax0
 Tirebouchon	t ii0 r b u1 sh on0
-Tirebouchonen	t ii0 r b u1 sh oo0 ax0 n
-Tirebouchone	t ii0 r b u1 sh oo0 ax0
+Tirebouchonen	t ii0 r b u1 sh on0 ax0 n
+Tirebouchone	t ii0 r b u1 sh on0 ax0
 Tirett	t i1 r ae0 t
 Tiretten	t i1 r ae0 t ax0 n
 Tirette	t i1 r ae0 t ax0
 Tiretteprinzip	t i1 r ae0 t ax0 p r i0 n ts i0 p
 Tissu	t i1 s yy0
-Tissuen	t i1 s ue0 n
+Tissuen	t i1 s yy0 ax0 n
 Tissue	t i1 s ue0
 Titan	t i0 t aa1 n
 Titchen	t ii1 t ch ax0 n
@@ -58042,9 +57812,8 @@ Titelsäit	t i1 t ax0 l z aei0 t
 Titelsäiten	t i1 t ax0 l z aei0 t ax0 n
 Titelsäite	t i1 t ax0 l z aei0 t ax0
 Titulaire	t i0 t y0 l aae1 r
-Titulairen	t i0 t y0 l aae1 r n
+Titulairen	t i0 t y0 l aae1 r ax0 n
 Titulairë	t i0 t y0 l aae1 r
-Titulaire	t i0 t u0 l aae1 r
 tja	t j aa1
 tjo	t j oo1
 Toast	t o1 w s t
@@ -58145,7 +57914,7 @@ topografesch	t o0 p oo0 g r aa1 f ax0 sh
 Topografie	t o0 p o0 g r a0 f ii1
 topographesch	t o0 p o0 g r aa1 f ax0 sh
 Topographie	t o0 p o0 g r a0 f ii1
-Topographien	t o0 p o0 g r a0 f ii1 n
+Topographien	t o0 p o0 g r a0 f ii1 ax0 n
 Topographië	t o0 p o0 g r a0 f ii1 ax1
 topp	t o1 p
 toppaktuell	t o0 b a0 k t w ae1 l
@@ -58172,14 +57941,14 @@ Torschong	t o1 r sh o0 ng
 Torschongen	t o1 r sh o0 ng ax0 n
 Torschonge	t o1 r sh o0 ng ax0
 Tortekolli	t o0 r t ax0 k o1 l ii0
-Tortekollien	t o0 r t ax0 k o1 l ie0 n
-Tortekollie	t o0 r t ax0 k o1 l ie0
+Tortekollien	t o0 r t ax0 k o1 l ii0 ax0 n
+Tortekollie	t o0 r t ax0 k o1 l ii0 ax0
 Torticolis	t o0 r t i0 k o1 l ii0
 Torticolisen	t o0 r t i0 k o1 l ii0 ax0 n
 Torticolise	t o0 r t i0 k o1 l ii0 ax0
 Tortikolli	t o0 r t i0 k o1 l ii0
-Tortikollien	t o0 r t i0 k o1 l ie0 n
-Tortikollie	t o0 r t i0 k o1 l ie0
+Tortikollien	t o0 r t i0 k o1 l ii0 ax0 n
+Tortikollie	t o0 r t i0 k o1 l ii0 ax0
 Tortur	t o0 r t uer1
 torturéieren	t o0 r t y0 r ei1 ax0 r ax0 n
 torturéiere	t o0 r t y0 r ei1 ax0 r ax0
@@ -58192,7 +57961,6 @@ total	t o0 t aa1 l
 totale	t o0 t aa1 l ax0
 Total	t o0 t aa1 l
 Totaler	t o0 t aa1 l er0
-Total	t o0 t a1 l
 Totallen	t o0 t a1 l ax0 n
 Totalle	t o0 t a1 l ax0
 totalitär	t o0 t a0 l i0 t aae1 r
@@ -58200,7 +57968,7 @@ Totalitarismus	t o0 t a0 l i0 t a0 r i1 s m u0 s
 Totalitéit	t o0 t a0 l i0 t ei1 t
 Totalschued	t o0 t aa1 l sh ue0 t
 Touche	t u1 sh
-Touchen	t u1 sh n
+Touchen	t u1 sh ax0 n
 Touchë	t u1 sh
 touchéieren	t u0 sh ei1 ax0 r ax0 n
 touchéiere	t u0 sh ei1 ax0 r ax0
@@ -58255,8 +58023,8 @@ Touristenzuel	t u0 r i1 s t ax0 n ts ue0 l
 Touristenzuele	t u0 r i1 s t ax0 n ts ue0 l ax0
 Touristenzuelen	t u0 r i1 s t ax0 n ts ue0 l ax0 n
 Touristesaison	t u0 r i1 s t ax0 s aae0 z on0
-Touristesaisonen	t u0 r i1 s t ax0 s aae0 z oo0 ax0 n
-Touristesaisone	t u0 r i1 s t ax0 s aae0 z oo0 ax0
+Touristesaisonen	t u0 r i1 s t ax0 s aae0 z on0 ax0 n
+Touristesaisone	t u0 r i1 s t ax0 s aae0 z on0 ax0
 touristesch	t u0 r i1 s t ax0 sh
 Touristin	t u0 r i1 s t i0 n
 Touristinnen	t u0 r i1 s t i0 n ax0 n
@@ -58269,7 +58037,7 @@ Tournevissen	t u0 r n ax0 v i1 s ax0 n
 Tournevisse	t u0 r n ax0 v i1 s ax0
 Tournoi	t u1 r n w a0
 Tournure	t u0 r n yy1 r
-Tournuren	t u0 r n yy1 r n
+Tournuren	t u0 r n yy1 r ax0 n
 Tournurë	t u0 r n u1 r
 Toussaintsmillen	t u1 s in0 s m i0 l ax0 n
 toxesch	t o1 k s ax0 sh
@@ -58308,11 +58076,11 @@ tracéiert	t r a0 s ei1 er0 t
 Trach	t r a1 xh
 Träch	t r ae1 ch
 Tracheotomie	t r a0 k e0 o0 t o0 m ii1
-Tracheotomien	t r a0 k e0 o0 t o0 m ii1 n
+Tracheotomien	t r a0 k e0 o0 t o0 m ii1 ax0 n
 Tracheotomië	t r a0 k e0 o0 t o0 m ii1 ax1
 Tracing	t r ei1 s i0 ng
-Tracingen	t r a1 s i0 ng ax0 n
-Tracinge	t r a1 s i0 ng ax0
+Tracingen	t r ei1 s i0 ng ax0 n
+Tracinge	t r ei1 s i0 ng ax0
 Tracingapp	t r ei1 s i0 ng g ae0 p
 Tracing-App	t r ei1 s i0 ng ae0 p
 Tracing-Appen	t r ei1 s i0 ng ae0 p ax0 n
@@ -58355,7 +58123,7 @@ trafikéiers	t r a0 f i0 k ei1 er0 s
 trafikéiert	t r a0 f i0 k ei1 er0 t
 träg	t r aae1 ch
 Tragedie	t r a0 zh e0 d ii1
-Tragedien	t r a0 zh e0 d ii1 n
+Tragedien	t r a0 zh e0 d ii1 ax0 n
 Tragedië	t r a0 zh e0 d ii1 ax1
 Träger	t r aae1 zz er0
 tragesch	t r aa1 g ax0 sh
@@ -58385,7 +58153,7 @@ Träipeverschlëppung	t r aei1 p ax0 f er0 sh l ax1 p u0 ng
 Träipeverschlëppungen	t r aei1 p ax0 f er0 sh l ax1 p u0 ng ax0 n
 Träipeverschlëppunge	t r aei1 p ax0 f er0 sh l ax1 p u0 ng ax0
 Traité	t r aae1 t ee0
-Traitéen	t r ee1 t ee0 ax0 n
+Traitéen	t r aae1 t ee0 ax0 n
 Traitéë	t r aae1 t ee0 ax1
 traitéieren	t r ee0 t ei1 ax0 r ax0 n
 traitéiere	t r ee0 t ei1 ax0 r ax0
@@ -58395,7 +58163,7 @@ traitéiert	t r ee0 t ei1 er0 t
 Traitement	t r aae0 t ax0 m ae1 n t
 Traitementer	t r aae0 t ax0 m ae1 n t er0
 Traiteur	t r aae1 t ooe0 r
-Traiteuren	t r ee1 t ooe0 r ax0 n
+Traiteuren	t r aae1 t ooe0 r ax0 n
 Traiteure	t r aae1 t ooe0 r ax0
 Trajectoire	t r a0 zh ae0 k t w aa1 r
 Trajet	t r a1 zh ee0
@@ -58445,7 +58213,7 @@ Tramsschinne	t r a0 m s sh i1 n ax0
 Tramsschinnen	t r a0 m s sh i1 n ax0 n
 Trance	t r an1 s
 Tranche	t r an1 sh
-Tranchen	t r an1 sh n
+Tranchen	t r an1 sh ax0 n
 Tranchë	t r an1 sh
 tranchéieren	t r an0 sh ei1 ax0 r ax0 n
 tranchéiere	t r an0 sh ei1 ax0 r ax0
@@ -58567,8 +58335,8 @@ Transvestit	t r a0 n s v ae0 s t i1 t
 Transvestitten	t r a0 n s v ae0 s t i1 t ax0 n
 Transvestitte	t r a0 n s v ae0 s t i1 t ax0
 Träntelbatti	t r ae1 n t ax0 l b a0 t ii0
-Träntelbattien	t r ae1 n t ax0 l b a0 t ie0 n
-Träntelbattie	t r ae1 n t ax0 l b a0 t ie0
+Träntelbattien	t r ae1 n t ax0 l b a0 t ii0 ax0 n
+Träntelbattie	t r ae1 n t ax0 l b a0 t ii0 ax0
 träntelen	t r ae1 n t ax0 l ax0 n
 träntele	t r ae1 n t ax0 l ax0
 geträntelt	g ax0 t r ae1 n t ax0 l t
@@ -58580,8 +58348,8 @@ Träntelesch	t r ae1 n t ax0 l ax0 sh
 Tränteleschen	t r ae1 n t ax0 l ax0 sh ax0 n
 Träntelesche	t r ae1 n t ax0 l ax0 sh ax0
 Träntelkätti	t r ae1 n t ax0 l k ae0 t ii0
-Träntelkättien	t r ae1 n t ax0 l k ae0 t ie0 n
-Träntelkättie	t r ae1 n t ax0 l k ae0 t ie0
+Träntelkättien	t r ae1 n t ax0 l k ae0 t ii0 ax0 n
+Träntelkättie	t r ae1 n t ax0 l k ae0 t ii0 ax0
 Trap	t r aa1 p
 Trapen	t r aa1 p ax0 n
 Trape	t r aa1 p ax0
@@ -58684,7 +58452,7 @@ getréischt	g ax0 t r ei1 sh t
 tréischt	t r ei1 sh t
 tréischts	t r ei1 sh t s
 Treizième	t r aae1 z j ae0 m
-Treizièmen	t r aae1 z j ae0 m n
+Treizièmen	t r aae1 z j ae0 m ax0 n
 Treizièmë	t r aae1 z j ae0 m
 trëllen	t r ax1 l ax0 n
 trëlle	t r ax1 l ax0
@@ -58742,15 +58510,14 @@ getrëtzt	g ax0 t r ax1 ts t
 trëtz	t r ax1 ts
 trëtzt	t r ax1 ts t
 Tri	t r ii1
-Trien	t r ie1 n
-Trie	t r ie1
+Trien	t r ii1 ax0 n
+Trie	t r ii1 ax0
 Triage	t r i1 aa0 sh
-Triagen	t r i1 aa0 sh n
+Triagen	t r i1 aa0 zh ax0 n
 Triagë	t r i1 aa0 sh
 Triangel	t r i0 a1 ng g ax0 l
-Triangel	t r i0 a1 ng g
-Triangelen	t r i0 a1 ng g ax0 n
-Triangele	t r i0 a1 ng g ax0
+Triangelen	t r i0 a1 ng g ax0 l ax0 n
+Triangele	t r i0 a1 ng g ax0 l ax0
 Triathleet	t r i0 a0 t l ee1 t
 Triathleeten	t r i0 a0 t l ee1 t ax0 n
 Triathleete	t r i0 a0 t l ee1 t ax0
@@ -58764,8 +58531,8 @@ Triathletin	t r i1 a0 t l ee0 t i0 n
 Triathletinnen	t r i1 a0 t l ee0 t i0 n ax0 n
 Triathletinne	t r i1 a0 t l ee0 t i0 n ax0
 Triathlon	t r ii1 a0 t l on0
-Triathlonen	t r ii1 a0 t l oo0 ax0 n
-Triathlone	t r ii1 a0 t l oo0 ax0
+Triathlonen	t r ii1 a0 t l on0 ax0 n
+Triathlone	t r ii1 a0 t l on0 ax0
 Tribün	t r i0 b yy1 n
 Tribüne	t r i0 b yy1 n ax0
 Tribünen	t r i0 b yy1 n ax0 n
@@ -58803,7 +58570,7 @@ Trillerpäif	t r i1 l er0 p aei0 f
 Trillerpäife	t r i1 l er0 p aei0 f ax0
 Trillerpäifen	t r i1 l er0 p aei0 f ax0 n
 Trilogie	t r i0 l o0 zh ii1
-Trilogien	t r i0 l o0 zh ii1 n
+Trilogien	t r i0 l o0 zh ii1 ax0 n
 Trilogië	t r i0 l o0 zh ii1 ax1
 Trimester	t r i0 m ae1 s t er0
 Trimestere	t r i0 m ae1 s t ax0 r ax0
@@ -58828,7 +58595,7 @@ getripst	g ax0 t r i1 p s t
 trips	t r i1 p s
 tripst	t r i1 p s t
 Trisomie	t r i0 z o0 m ii1
-Trisomien	t r i0 z o0 m ii1 n
+Trisomien	t r i0 z o0 m ii1 ax0 n
 Trisomië	t r i0 z o0 m ii1 ax1
 trist	t r i1 s t
 tristen	t r i1 s t ax0 n
@@ -58858,8 +58625,8 @@ Triwwelesche	t r i1 v ax0 l ax0 sh ax0
 Trockner	t r o1 k n er0
 Troisième	t r w a1 z j ae0 m
 Trombone	t r on0 m b o1 n
-Trombonnen	t r on0 m b o1 n n
-Trombonne	t r on0 m b o1 n
+Trombonnen	t r on0 m b o1 n ax0 n
+Trombonne	t r on0 m b o1 n ax0
 Trombonn	t r on0 m b o1 n
 Tromm	t r o1 m
 Trommen	t r o1 m ax0 n
@@ -58909,8 +58676,8 @@ Troter	t r oo1 t er0
 Trotere	t r oo1 t ax0 r ax0
 Troteren	t r oo1 t ax0 r ax0 n
 Troterbatti	t r oo1 t er0 b a0 t ii0
-Troterbattien	t r oo1 t er0 b a0 t ie0 n
-Troterbattie	t r oo1 t er0 b a0 t ie0
+Troterbattien	t r oo1 t er0 b a0 t ii0 ax0 n
+Troterbattie	t r oo1 t er0 b a0 t ii0 ax0
 trotere	t r oo1 t ax0 r ax0
 getrotert	g ax0 t r oo1 t er0 t
 Trottinett	t r o0 t i0 n ae1 t
@@ -58941,13 +58708,13 @@ Trouscht	t r o1 w sh t
 Trouschtpräis	t r o1 w sh t p r aei0 s
 Trouschtpräisser	t r o1 w sh t p r aei0 s er0
 Trousse	t r u1 s
-Troussen	t r u1 s n
+Troussen	t r u1 s ax0 n
 Troussë	t r u1 s
 Trousseau	t r u1 s oo0
 Trousseauen	t r u1 s oo0 ax0 n
 Trousseaue	t r u1 s oo0 ax0
 Tru	t r uu1
-Truen	t r ue1 n
+Truen	t r uu1 ax0 n
 True	t r ue1
 Trudlermillen	t r u1 d l er0 m i0 l ax0 n
 Trudlermille	t r u1 d l er0 m i0 l ax0
@@ -58958,7 +58725,7 @@ Trüff	t r y1 f
 Trüffen	t r y1 f ax0 n
 Trüffe	t r y1 f ax0
 Truffe	t r y1 f
-Truffen	t r y1 f n
+Truffen	t r y1 f ax0 n
 Truffë	t r y1 f
 Trüffel	t r y1 f ax0 l
 Trüffelen	t r y1 f ax0 l ax0 n
@@ -58993,8 +58760,8 @@ T-Shirt	t ii1 sh ooe0 r t
 T-Shirten	t ii1 sh ooe0 r t ax0 n
 T-Shirte	t ii1 sh ooe0 r t ax0
 Tsunami	ts u0 n aa1 m ii0
-Tsunamien	ts u0 n aa1 m ie0 n
-Tsunamie	ts u0 n aa1 m ie0
+Tsunamien	ts u0 n aa1 m ii0 ax0 n
+Tsunamie	ts u0 n aa1 m ii0 ax0
 Tüb	t yy1 p
 Tüben	t yy1 b ax0 n
 Tübe	t yy1 b ax0
@@ -59042,7 +58809,7 @@ Tulpe	t u1 l p ax0
 Tulpen	t u1 l p ax0 n
 Tumeur	t y1 m ooe0 r
 Tumeuren	t y1 m ooe0 r ax0 n
-Tumeure	t u1 m ooe0 r ax0
+Tumeure	t y1 m ooe0 r ax0
 Tumor	t uu1 m oo0 r
 Tumoren	t uu1 m oo0 r ax0 n
 Tumore	t uu1 m oo0 r ax0
@@ -59055,7 +58822,7 @@ Tuneesierin	t u0 n ee1 z j ax0 r i0 n
 Tunesien	t u0 n ee1 z ie0 n
 Tunesie	t u0 n ee1 z ie0
 Tunique	t y1 n i0 k
-Tuniquen	t y1 n i0 k n
+Tuniquen	t y1 n i0 k ax0 n
 Tuniquë	t y1 n i0 k ax1
 Tunnel	t u1 n ae0 l
 Tunnellen	t u1 n ae0 l ax0 n
@@ -59067,8 +58834,8 @@ tupp	t u1 p
 tupps	t u1 p s
 tuppt	t u1 p t
 Tuppi	t u1 p ii0
-Tuppien	t u1 p ie0 n
-Tuppie	t u1 p ie0
+Tuppien	t u1 p ii0 ax0 n
+Tuppie	t u1 p ii0 ax0
 Turbinn	t u0 r b i1 n
 Turbinne	t u0 r b i1 n ax0
 Turbinnen	t u0 r b i1 n ax0 n
@@ -59157,8 +58924,8 @@ Tut	t uu1 t
 Tuten	t uu1 t ax0 n
 Tute	t uu1 t ax0
 Tutebatti	t uu1 t ax0 b a0 t ii0
-Tutebattien	t uu1 t ax0 b a0 t ie0 n
-Tutebattie	t uu1 t ax0 b a0 t ie0
+Tutebattien	t uu1 t ax0 b a0 t ii0 ax0 n
+Tutebattie	t uu1 t ax0 b a0 t ii0 ax0
 Tutelle	t y0 t ae1 l
 tuten	t uu1 t ax0 n
 tute	t uu1 t ax0
@@ -59166,11 +58933,11 @@ getut	g ax0 t uu1 t
 tut	t uu1 t
 tuuts	t uu1 t s
 Tuteur	t y1 t ooe0 r
-Tuteuren	t u1 t ooe0 r ax0 n
-Tuteure	t u1 t ooe0 r ax0
+Tuteuren	t y1 t ooe0 r ax0 n
+Tuteure	t y1 t ooe0 r ax0
 tuteweis	t uu1 t ax0 v ai0 s
 Tutrice	t y0 t r i1 s
-Tutricen	t y0 t r i1 s n
+Tutricen	t y0 t r i1 s ax0 n
 Tutricë	t y0 t r i1 s
 Tutschemillen	t u1 t sh ax0 m i0 l ax0 n
 Tutschemille	t u1 t sh ax0 m i0 l ax0
@@ -59179,7 +58946,6 @@ Tuvalu	t u0 v aa0 l uu1
 Tuvaluer	t u0 v a0 l uer1
 Tuvaluerin	t u0 v a0 l uu1 ax0 r i0 n
 tuvaluesch	t u0 v a0 l uu1 ax0 sh
-tuvaluesch	t u0 v a0 l uu1 ax0
 Tuyau	t jw ii1 oo0
 tweeten	t w ii1 t ax0 n
 tweete	t w ii1 t ax0
@@ -59556,8 +59322,8 @@ ugrinsen	u1 g r i0 n z ax0 n
 ugrinse	u1 g r i0 n z ax0
 unzegrinsen	u1 n ts ax0 zz r i0 n z ax0 n
 Uhu	uu1 h uu0
-Uhuen	uu1 h ue0 n
-Uhue	uu1 h ue0
+Uhuen	uu1 h uu0 ax0 n
+Uhue	uu1 h uu0 ax0
 ukatzen	u1 k a0 ts ax0 n
 ukatze	u1 k a0 ts ax0
 ugekatzt	u1 g ax0 k a0 ts t
@@ -59762,7 +59528,7 @@ uneneestrécken	u0 n ax0 n ee1 sh t r e0 k ax0 n
 uneneestrécke	u0 n ax0 n ee1 sh t r e0 k ax0
 uneneewuessen	u0 n ax0 n ee1 v ue0 s ax0 n
 uneneewuesse	u0 n ax0 n ee1 v ue0 s ax0
-uneneegewuess	u0 n ax0 n ee1 zz ax0 v ue0 s
+uneneegewuess	u0 n ax0 n ee1 g ax0 v ue0 s
 unerkennen	u1 n er0 k ae0 n ax0 n
 unerkenne	u1 n er0 k ae0 n ax0
 unerkannt	u1 n er0 k a0 n t
@@ -59801,8 +59567,8 @@ unzehuelen	u1 n ts ax0 h ue0 l ax0 n
 unhunn	u1 n h u0 n
 unhu	u1 n h u0
 Uni	u1 n ii0
-Unien	u1 n ie0 n
-Unie	u1 n ie0
+Unien	u1 n ii0 ax0 n
+Unie	u1 n ii0 ax0
 Uniform	u1 n i0 f o0 r m
 Uniformen	u1 n i0 f o0 r m ax0 n
 Uniforme	u1 n i0 f o0 r m ax0
@@ -59830,7 +59596,7 @@ Universalschlëssele	u0 n i0 v aae0 r z aa1 l sh l ax0 s ax0 l ax0
 universell	u0 n i0 v aae0 r z ae1 l
 universitaire	y0 n i0 v aae0 r s i0 t aae1 r
 Universitaire	y0 n i0 v aae0 r s i0 t aae1 r
-Universitairen	y0 n i0 v aae0 r s i0 t aae1 r n
+Universitairen	y0 n i0 v aae0 r s i0 t aae1 r ax0 n
 Universitairë	y0 n i0 v aae0 r s i0 t aae1 r
 universitär	u0 n i0 v aae0 r z i0 t aae1 r
 Universitär	u0 n i0 v aae0 r z i0 t aae1 r
@@ -59920,7 +59686,7 @@ Upassung	u1 p a0 s u0 ng
 Upassungen	u1 p a0 s u0 ng ax0 n
 Upassunge	u1 p a0 s u0 ng ax0
 Update	a1 p d ei0 t
-Updaten	a1 p d ei0 t n
+Updaten	a1 p d ei0 t ax0 n
 Updatë	a1 p d a0 t
 updaten	a1 p d ei0 t ax0 n
 update	a1 p d ei0 t ax0
@@ -60051,7 +59817,7 @@ ursprünglech	uer1 sh p r y0 ng l ax0 ch
 Urteel	uer1 t ee0 l
 urteelen	uer1 t ee0 l ax0 n
 Urticaire	y1 r t i0 k aae0 r
-Urticairen	y1 r t i0 k aae0 r n
+Urticairen	y1 r t i0 k aae0 r ax0 n
 Urticairë	y1 r t i0 k aae0 r
 Uruff	u1 r u0 f
 Uriff	u1 r i0 f
@@ -60107,7 +59873,7 @@ Uschlag	u1 sh l aa0 xh
 Uschléi	u1 sh l ei0
 uschläichen	u1 sh l aei0 ch ax0 n
 uschläiche	u1 sh l aei0 ch ax0
-uschläichs	u1 sh l aei0 k s
+uschläichs	u1 sh l aei0 ch s
 uschléissen	u1 sh l ei0 s ax0 n
 uschléisse	u1 sh l ei0 s ax0
 uschléissend	u1 sh l ei0 s ax0 n t
@@ -60255,11 +60021,11 @@ Utilisateur	y0 t i0 l i0 z a0 t ooe1 r
 Utilisateure	y0 t i0 l i0 z a0 t ooe1 r ax0
 Utilisateuren	y0 t i0 l i0 z a0 t ooe1 r ax0 n
 Utilisatrice	y0 t i0 l i0 z a0 t r i1 s
-Utilisatricen	y0 t i0 l i0 z a0 t r i1 s n
+Utilisatricen	y0 t i0 l i0 z a0 t r i1 s ax0 n
 Utilisatricë	y0 t i0 l i0 z a0 t r i1 s
 utopesch	u0 t oo1 p ax0 sh
 Utopie	u0 t oo0 p ii1
-Utopien	u0 t oo0 p ii1 n
+Utopien	u0 t oo0 p ii1 ax0 n
 Utopië	u0 t oo0 p ii1 ax1
 Uucht	uu1 xh t
 Uuchten	uu1 xh t ax0 n
@@ -60311,7 +60077,7 @@ uze	uu1 ts ax0
 uuzt	uu1 ts t
 uz	uu1 ts
 Vaccin	v a1 k s in0
-Vaccine	v a1 k s ii0 ax0
+Vaccine	v a1 k s in0 ax0
 Vaccinen	v a1 k s in0 ax0 n
 Vaccinatioun	v a0 k s i0 n a0 s j o1 w n
 Vaccinatiounen	v a0 k s i0 n a0 s j o1 w n ax0 n
@@ -60331,8 +60097,8 @@ Vagabund	v a0 g a0 b u1 n t
 Vagabunde	v a0 g a0 b u1 n d ax0
 Vagabunden	v a0 g a0 b u1 n d ax0 n
 Vagin	v a1 zh in0
-Vaginen	v a1 zh ii0 ax0 n
-Vagine	v a1 zh ii0 ax0
+Vaginen	v a1 zh in0 ax0 n
+Vagine	v a1 zh in0 ax0
 vakant	v a0 k a1 n t
 Vakanz	v a0 k a1 n ts
 Vakanze	v a0 k a1 n ts ax0
@@ -60341,16 +60107,15 @@ Vakanzefoto	v a0 k a1 n ts ax0 f o0 t oo0
 Vakanzefotoen	v a0 k a1 n ts ax0 f o0 t oo0 ax0 n
 Vakanzefotoe	v a0 k a1 n ts ax0 f o0 t oo0 ax0
 Vakanzekolonie	v a0 k a1 n ts ax0 k o0 l o0 n ii0
-Vakanzekolonien	v a0 k a1 n ts ax0 k o0 l o0 n ii0 n
+Vakanzekolonien	v a0 k a1 n ts ax0 k o0 l o0 n ii0 ax0 n
 Vakanzekolonië	v a0 k a1 n ts ax0 k o0 l o0 n ii0 ax1
 Vakanzenaarbecht	v a0 k a1 n ts ax0 n aa0 b ax0 ch t
 Vakanzenzentrum	v a0 k a1 n ts ax0 n ts ae0 n t r u0 m
 Vakanzenzentrumen	v a0 k a1 n ts ax0 n ts ae0 n t r u0 m ax0 n
 Vakanzenzentrume	v a0 k a1 n ts ax0 n ts ae0 n t r u0 m ax0
 Vakuum	v aa1 k u0 u0 m
-Vakuum	v aa1 k u0 u0
-Vakuumen	v aa1 k u0 u0 ax0 n
-Vakuume	v aa1 k u0 u0 ax0
+Vakuumen	v aa1 k u0 u0 m ax0 n
+Vakuume	v aa1 k u0 u0 m ax0
 vakuumverpaakt	v aa1 k u0 u0 m f er0 p aa0 k t
 valabel	v a0 l aa1 b ax0 l
 Valentinsdag	v a1 l ae0 n t ii0 n s d aa0 xh
@@ -60375,14 +60140,14 @@ Valoriséierungen	v a0 l o0 r i0 z ei1 ax0 r u0 ng ax0 n
 Valoriséierunge	v a0 l o0 r i0 z ei1 ax0 r u0 ng ax0
 Vältesdag	f ae1 l t ax0 s d aa0 xh
 Vampir	v a0 m p ier1
-Vampiren	v a0 m p ii1 ax0 n
+Vampiren	v a0 m p ii1 r ax0 n
 Vampire	v a0 m p ii1 ax0
 Vampirin	v a0 m p ii1 r i0 n
 Vampirinnen	v a0 m p ii1 r i0 n ax0 n
 Vampirinne	v a0 m p ii1 r i0 n ax0
 Van	v ae1 n
-Vannen	v a1 n ax0 n
-Vanne	v a1 n ax0
+Vannen	v ae1 n ax0 n
+Vanne	v ae1 n ax0
 Vanadium	v a0 n aa1 d j u0 m
 Vandal	v a0 n d aa1 l
 Vandale	v a0 n d aa1 l ax0
@@ -60393,10 +60158,10 @@ Vandalinne	v a0 n d aa1 l i0 n ax0
 Vandalismus	v a0 n d a0 l i1 s m u0 s
 Vanill	v a0 n i1 l
 Vanillscrème	v a0 n i1 l s k r aae0 m
-Vanillscrèmen	v a0 n i1 l s k r aae0 m n
+Vanillscrèmen	v a0 n i1 l s k r aae0 m ax0 n
 Vanillscrèmë	v a0 n i1 l s k r aae0 m
 Vanillsglace	v a0 n i0 l s g l a1 s
-Vanillsglacen	v a0 n i0 l s g l a1 s n
+Vanillsglacen	v a0 n i0 l s g l a1 s ax0 n
 Vanillsglacë	v a0 n i0 l s g l a1 s
 Vanillsstaang	v a0 n i1 l s sh t aa0 ng
 Vanillszocker	v a0 n i1 l s ts o0 k er0
@@ -60405,7 +60170,6 @@ Vanuatu	v a0 n u0 aa0 t uu1
 Vanuatuer	v a0 n u0 aa0 t uer1
 Vanuatuerin	v a0 n u0 aa0 t uu1 ax0 r i0 n
 vanuatuesch	v a0 n u0 a0 t uu1 ax0 sh
-vanuatuesch	v a0 n u0 a0 t uu1 ax0
 Variabel	v a0 r i0 aa1 b ax0 l
 Variabele	v a0 r i0 aa1 b ax0 l ax0
 Variabelen	v a0 r i0 aa1 b ax0 l ax0 n
@@ -60421,7 +60185,7 @@ Variatiounen	v a0 r i0 a0 s j o1 w n ax0 n
 Variatioune	v a0 r i0 a0 s j o1 w n ax0
 Varice	v a1 r i0 s
 Varicë	v a1 r i0 s
-Varicen	v a1 r i0 s n
+Varicen	v a1 r i0 s ax0 n
 Varicëstrëmp	v a1 r i0 s ax0 sh t r ax0 m p
 variéieren	v a0 r j ei1 ax0 r ax0 n
 variéiere	v a0 r j ei1 ax0 r ax0
@@ -60430,7 +60194,7 @@ Vas	v aa1 s
 Vasen	v aa1 z ax0 n
 Vase	v aa1 z ax0
 Vasektomie	v a0 z ae0 k t o0 m ii1
-Vasektomien	v a0 z ae0 k t o0 m ii1 n
+Vasektomien	v a0 z ae0 k t o0 m ii1 ax0 n
 Vasektomië	v a0 z ae0 k t o0 m ii1 ax1
 Vaterunser	f aa0 t ax0 r u1 n z er0
 Vaterunserlächelchen	f aa0 t ax0 r uu1 n z er0 l ae0 ch ax0 l ch ax0 n
@@ -60454,7 +60218,6 @@ Veganerinne	v e0 g aa1 n ax0 r i0 n ax0
 vegetaresch	v e0 zh e0 t aa0 r ax0 sh
 vegetaresche	v e1 zh e0 t aa0 r ax0 sh ax0
 Vegetarier	v e0 zh e0 t aa0 r i0 er1
-Vegetarier	v e1 zh e0 t aa0 r i0 er0
 Vegetarierin	v e0 zh e0 t aa1 r j ax0 r i0 n
 Vegetatioun	v e0 zz e0 t a0 s j o1 w n
 Vegetatiounen	v e0 zz e0 t a0 s j o1 w n ax0 n
@@ -60485,8 +60248,7 @@ Véiere	f ei1 ax0 r ax0
 véierafofzeg	f ei0 ax0 r a0 f o1 f ts ax0 ch
 véierafofzegst	f ei0 ax0 r a0 f o1 f ts ax0 ch s t
 véierafofzegste	f ei0 ax0 r a0 f o1 f ts ax0 ch s t ax0
-véieranachtzeg	f ei0 ax0 r a0 n a0 xh t s ax1 ch
-véieranachtzeg	f ei1 ax0 r a0 n a0 xh t s
+véieranachtzeg	f ei0 ax0 r a0 n a0 xh ts ax1 ch
 véieranachtzegst	f ei0 ax0 r a0 n a1 xh ts ax0 ch s t
 véieranachtzegste	f ei0 ax0 r a0 n a1 xh ts ax0 ch s t ax0
 véierandrësseg	f ei0 ax0 r a0 n d r ax1 s ax0 ch
@@ -60586,8 +60348,8 @@ Vëlomotor	v ax0 l oo0 m o1 t oo0 r
 Vëlomotoren	v ax0 l oo0 m o1 t oo0 r ax0 n
 Vëlomotore	v ax0 l oo0 m o1 t oo0 r ax0
 Vëloscourse	v ax1 l oo0 s k u0 r s
-Vëloscourssen	v ax1 l oo0 s k u0 r s n
-Vëloscoursse	v ax1 l oo0 s k u0 r s
+Vëloscourssen	v ax1 l oo0 s k u0 r s ax0 n
+Vëloscoursse	v ax1 l oo0 s k u0 r s ax0
 Vëlosfuerer	v ax1 l oo0 s f uer0 r er0
 Vëlosfuererin	v ax1 l oo0 s f uer0 r ax0 r i0 n
 Vëlosfuererinnen	v ax1 l oo0 s f uer0 r ax0 r i0 n ax0 n
@@ -60607,13 +60369,13 @@ Vëlospneue	v ax1 l oo0 s p n yy0 ax0
 Vëlosport	v ax1 l oo0 sh p o0 r t
 Vëlossport	v ax1 l oo0 s sh p o0 r t
 Vëlostour	v ax1 l oo0 s t uer0
-Vëlostouren	v ax1 l oo0 s t uer0 ax0 n
-Vëlostoure	v ax1 l oo0 s t uer0 ax0
+Vëlostouren	v ax1 l oo0 s t uer0 r ax0 n
+Vëlostoure	v ax1 l oo0 s t uer0 r ax0
 Vëloswee	v ax1 l oo0 s v ee0
 Vëlosweeër	v ax1 l oo0 s v ee0 er1
 Ven	v ee1 n
-Venen	v ax1 n ax0 n
-Vene	v ax1 n ax0
+Venen	v ee1 n ax0 n
+Vene	v ee1 n ax0
 Vendeur	v an1 d ooe0 r
 Vendeuren	v an1 d ooe0 r ax0 n
 Vendeure	v an1 d ooe0 r ax0
@@ -60645,7 +60407,7 @@ ventiléier	v ae0 n t i0 l ei1 er0
 ventiléiers	v ae0 n t i0 l ei1 er0 s
 ventiléiert	v ae0 n t i0 l ei1 er0 t
 Ventouse	v an0 t uu1 s
-Ventousen	v an0 t uu1 s n
+Ventousen	v an0 t uu1 z ax0 n
 Ventousë	v an0 t uu1 s
 veraarbechten	f ax0 r aa1 b ax0 ch t ax0 n
 veraarbechte	f ax0 r aa1 b ax0 ch t ax0
@@ -60934,7 +60696,7 @@ verdaddert	f er0 d a1 d er0 t
 verdäitlechen	f er0 d aei1 t l ax0 ch ax0 n
 verdäitleche	f er0 d aei1 t l ax0 ch ax0
 verdäitlech	f er0 d aei1 t l ax0 ch
-verdäitlechs	f er0 d aei1 t l ax0 k s
+verdäitlechs	f er0 d aei1 t l ax0 ch s
 verdäitlecht	f er0 d aei1 t l ax0 ch t
 verdäiwelen	f er0 d aei1 v ax0 l ax0 n
 verdäiwele	f er0 d aei1 v ax0 l ax0
@@ -61042,8 +60804,6 @@ verdees	f er0 d ee1 s
 verdeet	f er0 d ee1 t
 verdéi	f er0 d ei1
 verditt	f er0 d i1 t
-verdo	f er0 d o1
-verdot	f er0 d o1 t
 verdoen	f er0 d oo1 ax0 n
 verdoe	f er0 d oo1 ax0
 verdo	f er0 d oo1
@@ -61166,7 +60926,7 @@ vereetert	f er0 ee1 t er0 t
 verëffentlechen	f er0 ax1 f ax0 n t l ax0 ch ax0 n
 verëffentleche	f er0 ax1 f ax0 n t l ax0 ch ax0
 verëffentlech	f er0 ax1 f ax0 n t l ax0 ch
-verëffentlechs	f er0 ax1 f ax0 n t l ax0 k s
+verëffentlechs	f er0 ax1 f ax0 n t l ax0 ch s
 verëffentlecht	f er0 ax1 f ax0 n t l ax0 ch t
 Verëffentlechung	f er0 ax1 f ax0 n t l ax0 ch u0 ng
 Verëffentlechungen	f er0 ax1 f ax0 n t l ax0 ch u0 ng ax0 n
@@ -61174,15 +60934,15 @@ Verëffentlechunge	f er0 ax1 f ax0 n t l ax0 ch u0 ng ax0
 Verehrer	f er0 ee1 r er0
 veréieren	f er0 ei1 ax0 r ax0 n
 veréiere	f er0 ei1 ax0 r ax0
-veréier	f er0 ei1 ax0
-veréiers	f er0 ei1 ax0 s
-veréiert	f er0 ei1 ax0 t
+veréier	f er0 ei1 er0
+veréiers	f er0 ei1 er0 s
+veréiert	f er0 ei1 er0 t
 Veréierer	f er0 ei1 ax0 r er0
 Veréierung	f er0 ei1 ax0 r u0 ng
 vereinbaren	f ax0 r ai1 n b aa0 r ax0 n
 vereinbare	f ax0 r ai1 n b aa0 r ax0
-vereinbaars	f ax0 r ai1 n b aa0 s
-vereinbaart	f ax0 r ai1 n b aa0 t
+vereinbaars	f ax0 r ai1 n b aa0 r s
+vereinbaart	f ax0 r ai1 n b aa0 r t
 vereinbar	f ax0 r ai1 n b aa0 r
 vereinfachen	f ax0 r ai1 n f a0 xh ax0 n
 vereinfache	f ax0 r ai1 n f a0 xh ax0
@@ -61201,7 +60961,7 @@ veréiwegt	f ax0 r ei1 v ax0 zz t
 verënnerlechen	f er0 ax1 n er0 l ax0 ch ax0 n
 verënnerleche	f er0 ax1 n er0 l ax0 ch ax0
 verënnerlech	f er0 ax1 n er0 l ax0 ch
-verënnerlechs	f er0 ax1 n er0 l ax0 k s
+verënnerlechs	f er0 ax1 n er0 l ax0 ch s
 verënnerlecht	f er0 ax1 n er0 l ax0 ch t
 verfaassen	f er0 f aa1 s ax0 n
 verfaasse	f er0 f aa1 s ax0
@@ -61482,7 +61242,7 @@ vergläichen	f er0 g l aei1 ch ax0 n
 vergläiche	f er0 g l aei1 ch ax0
 verglach	f er0 g l a1 xh
 vergläich	f er0 g l aei1 ch
-vergläichs	f er0 g l aei1 k s
+vergläichs	f er0 g l aei1 ch s
 vergläicht	f er0 g l aei1 ch t
 verglasen	f er0 g l aa1 z ax0 n
 verglase	f er0 g l aa1 z ax0
@@ -61609,7 +61369,7 @@ verheelt	f er0 h ee1 l t
 verheemlechen	f er0 h ee1 m l ax0 ch ax0 n
 verheemleche	f er0 h ee1 m l ax0 ch ax0
 verheemlech	f er0 h ee1 m l ax0 ch
-verheemlechs	f er0 h ee1 m l ax0 k s
+verheemlechs	f er0 h ee1 m l ax0 ch s
 verheemlecht	f er0 h ee1 m l ax0 ch t
 Verhéier	f er0 h ei1 er0
 verhéieren	f er0 h ei1 ax0 r ax0 n
@@ -61631,7 +61391,7 @@ verhënnert	f er0 h ax1 n er0 t
 verherrlechen	f er0 h aae1 r l ax0 ch ax0 n
 verherrleche	f er0 h aae1 r l ax0 ch ax0
 verherrlech	f er0 h aae1 r l ax0 ch
-verherrlechs	f er0 h aae1 r l ax0 k s
+verherrlechs	f er0 h aae1 r l ax0 ch s
 verherrlecht	f er0 h aae1 r l ax0 ch t
 Verherrlechung	f er0 h aae1 r l ax0 ch u0 ng
 Verherrlechungen	f er0 h aae1 r l ax0 ch u0 ng ax0 n
@@ -61726,7 +61486,7 @@ Verkafspolitik	f er0 k aa1 f s p o0 l i0 t i0 k
 Verkafspoliticken	f er0 k aa1 f s p o0 l i0 t i0 k ax0 n
 Verkafspoliticke	f er0 k aa1 f s p o0 l i0 t i0 k ax0
 Verkafsstrategie	f er0 k aa1 f s t r a0 t ee0 zh ii0
-Verkafsstrategien	f er0 k aa1 f s t r a0 t ee0 zh ii0 n
+Verkafsstrategien	f er0 k aa1 f s t r a0 t ee0 zh ii0 ax0 n
 Verkafsstrategië	f er0 k aa1 f s t r a0 t ee0 zh ii0 ax1
 Verkafszuel	f er0 k aa1 f s ts ue0 l
 Verkafszuele	f er0 k aa1 f s ts ue0 l ax0
@@ -62181,8 +61941,8 @@ vermumms	f er0 m u1 m s
 vermummt	f er0 m u1 m t
 vermurksen	f er0 m uer1 k s ax0 n
 vermurkse	f er0 m uer1 k s ax0
-vermurks	f er0 m uer1 k s s
-vermurkst	f er0 m uer1 k s s
+vermurks	f er0 m uer1 k s
+vermurkst	f er0 m uer1 k s t
 vermuuschten	f er0 m uu1 sh t ax0 n
 vermuuschte	f er0 m uu1 sh t ax0
 vermuuscht	f er0 m uu1 sh t
@@ -62236,7 +61996,7 @@ Vernis	v aae1 r n ii0
 Vernisen	v aae1 r n ii0 ax0 n
 Vernise	v aae1 r n ii0 ax0
 Vernissage	v aae0 r n i0 s aa1 sh
-Vernissagen	v aae0 r n i0 s aa1 sh n
+Vernissagen	v aae0 r n i0 s aa1 zh ax0 n
 Vernissagë	v aae0 r n i0 s aa1 sh
 vernoléissegen	f er0 n oo1 l ei0 s ax0 zz ax0 n
 vernoléissege	f er0 n oo1 l ei0 s ax0 zz ax0
@@ -62274,7 +62034,7 @@ verpasst	f er0 p a1 s t
 verpechen	f er0 p ae1 ch ax0 n
 verpeche	f er0 p ae1 ch ax0
 verpech	f er0 p ae1 ch
-verpechs	f er0 p ae1 k s
+verpechs	f er0 p ae1 ch s
 verpecht	f er0 p ae1 ch t
 verpennen	f er0 p ae1 n ax0 n
 verpenne	f er0 p ae1 n ax0
@@ -62703,7 +62463,7 @@ verschrauft	f er0 sh r au1 f t
 verschrëftlechen	f er0 sh r ax1 f t l ax0 ch ax0 n
 verschrëftleche	f er0 sh r ax1 f t l ax0 ch ax0
 verschrëftlech	f er0 sh r ax1 f t l ax0 ch
-verschrëftlechs	f er0 sh r ax1 f t l ax0 k s
+verschrëftlechs	f er0 sh r ax1 f t l ax0 ch s
 verschrëftlecht	f er0 sh r ax1 f t l ax0 ch t
 Verschrëftlechung	f er0 sh r ax1 f t l ax0 ch u0 ng
 Verschrëftlechungen	f er0 sh r ax1 f t l ax0 ch u0 ng ax0 n
@@ -62773,7 +62533,7 @@ Verschwörungen	f er0 sh w yy1 r u0 ng ax0 n
 Verschwörunge	f er0 sh w yy1 r u0 ng ax0
 Verschwörungstheorie	f er0 sh w yy1 r u0 ng s t e0 o0 r ii0
 Verschwörungstheorië	f er0 sh w yy1 r u0 ng s t e0 o0 r ii0 ax1
-Verschwörungstheorien	f er0 sh w yy1 r u0 ng s t e0 o0 r ii0 n
+Verschwörungstheorien	f er0 sh w yy1 r u0 ng s t e0 o0 r ii0 ax0 n
 versécheren	f er0 z e1 ch ax0 r ax0 n
 verséchere	f er0 z e1 ch ax0 r ax0
 versécher	f er0 z e1 ch er0
@@ -62827,7 +62587,7 @@ Versetzunge	f er0 z ae1 ts u0 ng ax0
 verseuchen	f er0 z oi1 ch ax0 n
 verseuche	f er0 z oi1 ch ax0
 verseuch	f er0 z oi1 ch
-verseuchs	f er0 z oi1 k s
+verseuchs	f er0 z oi1 ch s
 verseucht	f er0 z oi1 ch t
 Verseuchung	f er0 z oi1 ch u0 ng
 Verseuchungen	f er0 z oi1 ch u0 ng ax0 n
@@ -62835,7 +62595,7 @@ Verseuchunge	f er0 z oi1 ch u0 ng ax0
 versichen	f er0 z i1 ch ax0 n
 versiche	f er0 z i1 ch ax0
 versich	f er0 z i1 ch
-versichs	f er0 z i1 k s
+versichs	f er0 z i1 ch s
 versicht	f er0 z i1 ch t
 versickeren	f er0 z i1 k ax0 r ax0 n
 versickere	f er0 z i1 k ax0 r ax0
@@ -62878,7 +62638,7 @@ versoen	f er0 z oo1 ax0 n
 versoe	f er0 z oo1 ax0
 versees	f er0 z ee1 s
 verseet	f er0 z ee1 t
-verso	f er0 z oo1
+verso	v aae1 r s oo0
 versot	f er0 z oo1 t
 versoffen	f er0 z o1 f ax0 n
 versoffe	f er0 z o1 f ax0
@@ -62948,7 +62708,7 @@ Verspriechungen	f er0 sh p r ie1 ch u0 ng ax0 n
 verstaatlechen	f er0 sh t aa1 t l ax0 ch ax0 n
 verstaatleche	f er0 sh t aa1 t l ax0 ch ax0
 verstaatlech	f er0 sh t aa1 t l ax0 ch
-verstaatlechs	f er0 sh t aa1 t l ax0 k s
+verstaatlechs	f er0 sh t aa1 t l ax0 ch s
 verstaatlecht	f er0 sh t aa1 t l ax0 ch t
 Verstaatlechung	f er0 sh t aa1 t l ax0 ch u0 ng
 Verstaatlechungen	f er0 sh t aa1 t l ax0 ch u0 ng ax0 n
@@ -62971,7 +62731,7 @@ Verstännegung	f er0 sh t ae1 n ax0 zz u0 ng
 verstatlechen	f er0 sh t aa1 t l ax0 ch ax0 n
 verstatleche	f er0 sh t aa1 t l ax0 ch ax0
 verstatlech	f er0 sh t aa1 t l ax0 ch
-verstatlechs	f er0 sh t aa1 t l ax0 k s
+verstatlechs	f er0 sh t aa1 t l ax0 ch s
 verstatlecht	f er0 sh t aa1 t l ax0 ch t
 Verstatlechung	f er0 sh t aa1 t l ax0 ch u0 ng
 Verstatlechungen	f er0 sh t aa1 t l ax0 ch u0 ng ax0 n
@@ -63341,7 +63101,7 @@ verwiert	f er0 v ier1 t
 verwierklechen	f er0 v ier1 k l ax0 ch ax0 n
 verwierkleche	f er0 v ier1 k l ax0 ch ax0
 verwierklech	f er0 v ier1 k l ax0 ch
-verwierklechs	f er0 v ier1 k l ax0 k s
+verwierklechs	f er0 v ier1 k l ax0 ch s
 verwierklecht	f er0 v ier1 k l ax0 ch t
 Verwierklechung	f er0 v ier1 k l ax0 ch u0 ng
 verwiesselen	f er0 v ie1 s ax0 l ax0 n
@@ -63425,9 +63185,9 @@ verzëns	f er0 ts ax1 n s
 verzënst	f er0 ts ax1 n s t
 verzerren	f er0 ts ae1 r ax0 n
 verzerre	f er0 ts ae1 r ax0
-verzerr	f er0 ts er1
-verzerrs	f er0 ts er1 s
-verzerrt	f er0 ts er1 t
+verzerr	f er0 ts ae1 r
+verzerrs	f er0 ts ae1 r s
+verzerrt	f er0 ts ae1 r t
 Verzerrung	f er0 ts aae1 r u0 ng
 Verzerrungen	f er0 ts aae1 r u0 ng ax0 n
 Verzerrunge	f er0 ts aae1 r u0 ng ax0
@@ -63480,7 +63240,7 @@ Vesperen	f ae1 s p ax0 r ax0 n
 Vespere	f ae1 s p ax0 r ax0
 Vesquenhaff	v ae1 s k ax0 n h a0 f
 Vestiaire	v ae1 s t j aae0 r
-Vestiairen	v ae1 s t j aae0 r n
+Vestiairen	v ae1 s t j aae0 r ax0 n
 Vestiairë	v ae1 s t j aae0 r
 Vestiär	v ae1 s t j aae0 r
 Vestiäre	v ae1 s t j aae0 r ax0
@@ -63492,7 +63252,7 @@ Veteranin	v ax0 t ax0 r aa1 n i0 n
 Veteraninnen	v ax0 t ax0 r aa1 n i0 n ax0 n
 Veteraninne	v ax0 t ax0 r aa1 n i0 n ax0
 Veterinaire	v e0 t r i0 n aae1 r
-Veterinairen	v e0 t r i0 n aae1 r n
+Veterinairen	v e0 t r i0 n aae1 r ax0 n
 Veterinairë	v e0 t r i0 n aae1 r
 Veterinairin	v e0 t r i0 n aae1 r i0 n
 Veterinairinnen	v e0 t r i0 n aae1 r i0 n ax0 n
@@ -63535,8 +63295,8 @@ vibréieren	v i0 b r ei1 ax0 r ax0 n
 vibréiere	v i0 b r ei1 ax0 r ax0
 vibréiert	v i0 b r ei1 er0 t
 Victime	v i1 k t i0 m
-Victimme	v i1 k t i0 m
-Victimmen	v i1 k t i0 m n
+Victimme	v i1 k t i0 m ax0
+Victimmen	v i1 k t i0 m ax0 n
 Victoire	v i1 k t w aa0 r
 Vidange	v i1 d an0 sh
 Video	v i1 d ee0 oo0
@@ -63574,7 +63334,7 @@ Vietnamees	v j ae0 t n a0 m ee1 s
 vietnameesesch	v j ae0 t n a0 m ee1 z ax0 sh
 Vietnameesin	v j ae0 t n a0 m ee1 z i0 n
 Vignette	v i1 nh ae0 t
-Vignetten	v i1 nh ae0 t n
+Vignetten	v i1 nh ae0 t ax0 n
 Vignettë	v i1 nh ae0 t
 Viichten	f ii1 ch t ax0 n
 Viichte	f ii1 ch t ax0
@@ -63606,7 +63366,7 @@ villsäiteg	f i1 l z aei0 t ax0 ch
 villt	f i1 l t
 villverspriechend	f i1 l f er0 sh p r ie0 ch ax0 n t
 Vinaigrette	v i0 n e0 g r ae1 t
-Vinaigretten	v i0 n e0 g r ae1 t n
+Vinaigretten	v i0 n e0 g r ae1 t ax0 n
 Vinaigrettë	v i0 n e0 g r ae1 t
 Vincenter	v i0 n ts ae1 n t er0
 Vincenterin	v i0 n ts ae1 n t ax0 r i0 n
@@ -63649,7 +63409,6 @@ viralgaang	v i0 r aa1 l g aa0 ng
 Viranung	f ier1 aa0 n u0 ng
 Viraus	f ii1 r aeu0 s
 viraus	f i0 r aeu1 s
-viraus	f ii1 r aeu0 s
 virausbestëmmen	f i0 r aeu1 s b ax0 sh t ax0 m ax0 n
 virausbestëmme	f i0 r aeu1 s b ax0 sh t ax0 m ax0
 virausbestëmmt	f i0 r aeu1 s b ax0 sh t ax0 m t
@@ -63786,8 +63545,8 @@ virgeet	f ier1 g oo0 ee0
 virgräifen	f ier1 g r aei0 f ax0 n
 virhalen	f ier1 h aa0 l ax0 n
 virhale	f ier1 h aa0 l ax0
-virgehal	f ier1 h ax0 h a0 l
-virgehalen	f ier1 h ax0 h aa0 l ax0 n
+virgehal	f ier1 g ax0 h a0 l
+virgehalen	f ier1 g ax0 h aa0 l ax0 n
 Virherrschaft	f ier1 h aae0 r sh a0 f t
 virhuelen	f ier1 h ue0 l ax0 n
 virhuele	f ier1 h ue0 l ax0
@@ -63961,7 +63720,6 @@ virusoen	f ii1 r u0 z oo0 ax0 n
 virusoe	f ii1 r u0 z oo0 ax0
 viruverzielen	f ii1 r u0 f er0 ts ie0 l ax0 n
 viruverziele	f ii1 r u0 f er0 ts ie0 l ax0
-verziels	f er1 ts ie0 l s
 viruverzielt	f ii1 r u0 f er0 ts ie0 l t
 Virverkaf	f ier1 f er0 k aa0 f
 virverleeën	f ier1 f er0 l ee0 ax0 n
@@ -64039,7 +63797,6 @@ Visittekaarten	v i0 z i1 t ax0 k aa0 r t ax0 n
 Visittekaarte	v i0 z i1 t ax0 k aa0 r t ax0
 Visittekäertchen	v i0 z i1 t ax0 k aer0 t ch ax0 n
 visuell	v i0 z u0 ae1 l
-visuell	v i0 z u0 ae1
 Visuellt	v i0 z u0 ae1 t
 Vitaminn	v i0 t a0 m i1 n
 Vitaminnen	v i0 t a0 m i1 n ax0 n
@@ -64070,7 +63827,7 @@ Vizfest	f ii1 ts f ae0 s t
 Vizfester	f ii1 ts f ae0 s t er0
 vläicht	f l aei1 ch t
 Vocabulaire	v o0 k a0 b y0 l aae1 r
-Vocabulairen	v o0 k a0 b y0 l aae1 r n
+Vocabulairen	v o0 k a0 b y0 l aae1 r ax0 n
 Vocabulairë	v o0 k a0 b y0 l aae1 r
 Vocatioun	v o0 k a0 s j o1 w n
 Vocatiounen	v o0 k a0 s j o1 w n ax0 n
@@ -64089,8 +63846,8 @@ Volant	v o1 l an0
 Volanten	v o1 l an0 ax0 n
 Volante	v o1 l an0 ax0
 Vol-au-vent	v o0 l oo0 v an1
-Vol-au-venten	v o0 l oo0 v ax1 ax0 n
-Vol-au-vente	v o0 l oo0 v ax1 ax0
+Vol-au-venten	v o0 l oo0 v an1 ax0 n
+Vol-au-vente	v o0 l oo0 v an1 ax0
 Volet	v o1 l ee0
 Voleten	v o1 l ee0 ax0 n
 Volete	v o1 l ee0 ax0
@@ -64175,7 +63932,7 @@ vollzitt	f o1 l ts i0 t
 vollzitts	f o1 l ts i0 t s
 vollzunn	f o1 l ts u0 n
 Volontaire	v o1 l on0 t aae0 r
-Volontairen	v o1 l on0 t aae0 r n
+Volontairen	v o1 l on0 t aae0 r ax0 n
 Volontairë	v o1 l on0 t aae0 r
 Volontariat	v o0 l o0 n t a0 r j aa1 t
 Volontariater	v o0 l o0 n t a0 r j aa1 t er0
@@ -64184,8 +63941,8 @@ Volume	v o0 l y1 m
 Volumme	v o0 l u1 m
 voluminéis	v o0 l u0 m i0 n ei1 s
 Vote	v o1 t
-Votten	v o1 t n
-Votte	v o1 t
+Votten	v o1 t ax0 n
+Votte	v o1 t ax0
 votéieren	v o0 t ei1 ax0 r ax0 n
 votéiere	v o0 t ei1 ax0 r ax0
 votéier	v o0 t ei1 er0
@@ -64223,10 +63980,10 @@ vrun	f r u1 n
 vru	f r u1
 Vue	v yy1
 Vuen	v yy1 ax0 n
-Vugel	f  u1 rh ax0 l
+Vugel	f u1 rh ax0 l
 Vigel	f ii1 zz ax0 l
 vulgär	v u0 l g aer1
-vulgärer	v u0 l g aer1 er0
+vulgärer	v u0 l g aer1 r er0
 vulgariséieren	v u0 l g a0 r i0 z ei1 ax0 r ax0 n
 vulgariséiere	v u0 l g a0 r i0 z ei1 ax0 r ax0
 vulgariséier	v u0 l g a0 r i0 z ei1 er0
@@ -64252,11 +64009,10 @@ Vullekäfeger	f u1 l ax0 k aae0 f ax0 zz er0
 Vullekuerf	f u1 l ax0 k uer0 f
 Vullekierf	f u1 l ax0 k ier0 f
 Vullemätti	f u1 l ax0 m ae0 t ii0
-Vullemättien	f u1 l ax0 m ae0 t ie0 n
-Vullemättie	f u1 l ax0 m ae0 t ie0
+Vullemättien	f u1 l ax0 m ae0 t ii0 ax0 n
+Vullemättie	f u1 l ax0 m ae0 t ii0 ax0
 Vullenhaischen	f u1 l ax0 n h ai0 s j ax0 n
-Vullenhaische	f u1 l ax0 n h ai0 s
-Vullenhaischen	f u1 l ax0 n h ai0 s j
+Vullenhaische	f u1 l ax0 n h ai0 s j ax0
 Vullenhaisercher	f u1 l ax0 n h ai0 z ch er0
 Vulleperspektiv	f u1 l ax0 p aae0 r s p ae0 k t ii0 f
 Vulleschäich	f u1 l ax0 sh aei0 ch
@@ -64431,9 +64187,9 @@ Waffeschäin	v a1 f ax0 sh aei0 n
 Waffeschäi	v a1 f ax0 sh aei0
 Waffeschäiner	v a1 f ax0 sh aei0 n er0
 Waggon	v a1 g on0
-Waggone	v a1 g oo0 ax0
-Waggonen	v a1 g oo0 ax0 n
-Wagner	v aa1 g n er0 
+Waggone	v a1 g on0 ax0
+Waggonen	v a1 g on0 ax0 n
+Wagner	v aa1 g n er0
 Wäibau	v aei1 b aeu0
 wäiche	v aei1 ch ax0
 gewach	g ax0 v a1 xh
@@ -64485,8 +64241,8 @@ Wäisheetszant	v aei1 s h ee0 ts ts a0 n t
 Wäisheetszänn	v aei1 s h ee0 ts ts ae0 n
 wäismaachen	v aei1 s m aa0 xh ax0 n
 wäismaache	v aei1 s m aa0 xh ax0
-wäisgemaach	v aei1 s zz ax0 m aa0 xh
-wäisgemaacht	v aei1 s zz ax0 m aa0 xh t
+wäisgemaach	v aei1 s g ax0 m aa0 xh
+wäisgemaacht	v aei1 s g ax0 m aa0 xh t
 wäiss	v aei1 s
 wäisse	v aei1 s ax0
 wäisst	v aei1 s t
@@ -64547,8 +64303,8 @@ Wake	v aa1 k ax0
 Wäck	v ae1 k
 Wakelter	v aa1 k ax0 l t er0
 Wakelterkär	v aa1 k ax0 l t er0 k aer0
-Wakelterkären	v aa1 k ax0 l t er0 k aer0 ax0 n
-Wakelterkäre	v aa1 k ax0 l t er0 k aer0 ax0
+Wakelterkären	v aa1 k ax0 l t er0 k aer0 r ax0 n
+Wakelterkäre	v aa1 k ax0 l t er0 k aer0 r ax0
 wakereg	v aa1 k ax0 r ax0 ch
 wakeregt	v aa1 k ax0 r ax0 zz t
 Wal	v aa1 l
@@ -64563,7 +64319,7 @@ Walbüro	v aa1 l b yy0 r oo0
 Walbüroen	v aa1 l b yy0 r oo0 ax0 n
 Walbüroe	v aa1 l b yy0 r oo0 ax0
 Walcampagne	v aa1 l k an0 m p a0 nh
-Walcampagnen	v aa1 l k an0 m p a0 nh n
+Walcampagnen	v aa1 l k an0 m p a0 nh ax0 n
 Walcampagnë	v aa1 l k an0 m p a0 nh
 Waldag	v aa1 l d aa0 xh
 Waldeeg	v aa1 l d ee0 ch
@@ -64849,11 +64605,10 @@ weeder	v ee1 d er0
 Weekend	w ii1 k ae0 n t
 Weekender	w ii1 k ae0 n d er0
 Weekendhaischen	w ii1 k ae0 n t h ai0 s j ax0 n
-Weekendhaische	w ii1 k ae0 n t h ai0 s
-Weekendhaischen	w ii1 k ae0 n t h ai0 s j
+Weekendhaische	w ii1 k ae0 n t h ai0 s j ax0
 Weekendhaisercher	w ii1 k ae0 n t h ai0 z ch er0
 Weekend-Haischen	w ii1 k ae0 n t h ai0 s j ax0 n
-Weekend-Haische	w ii1 k ae0 n t h ai0 s
+Weekend-Haische	w ii1 k ae0 n t h ai0 s j ax0
 Weekend-Haisercher	w ii1 k ae0 n t h ai0 z ch er0
 Weekräiz	v ee1 k r aei0 ts
 Weekräizer	v ee1 k r aei0 ts er0
@@ -64963,7 +64718,7 @@ weiderschaffe	v ai1 d er0 sh a0 f ax0
 weidergeschafft	v ai1 d er0 g ax0 sh a0 f t
 weiderschécken	v ai1 d er0 sh e0 k ax0 n
 weiderschécke	v ai1 d er0 sh e0 k ax0
-weidergeschéckt	v ai1 d er0 zz ax0 sh e0 k t
+weidergeschéckt	v ai1 d er0 g ax0 sh e0 k t
 weiderschleefen	v ai1 d er0 sh l ee0 f ax0 n
 weiderschleefe	v ai1 d er0 sh l ee0 f ax0
 weiderschlofen	v ai1 d er0 sh l oo0 f ax0 n
@@ -65017,7 +64772,7 @@ weiderziele	v ai1 d er0 ts ie0 l ax0
 weidergezielt	v ai1 d er0 g ax0 ts ie0 l t
 wéidinn	v ei1 d i0 n
 wéidi	v ei1 d i0
-wéigedoen	v ei1 zz ax0 d o1 ax0 n
+wéigedoen	v ei1 g ax0 d o1 ax0 n
 wéidoen	v ei1 d oo0 ax0 n
 wéidoe	v ei1 d oo0 ax0
 geweit	g ax0 v ai1 t
@@ -65076,8 +64831,8 @@ Weisheetszant	v ai1 s h ee0 ts ts a0 n t
 Weisheetszänn	v ai1 s h ee0 ts ts ae0 n
 weismaachen	v ai1 s m aa0 xh ax0 n
 weismaache	v ai1 s m aa0 xh ax0
-weisgemaach	v ai1 s zz ax0 m aa0 xh
-weisgemaacht	v ai1 s zz ax0 m aa0 xh t
+weisgemaach	v ai1 s g ax0 m aa0 xh
+weisgemaacht	v ai1 s g ax0 m aa0 xh t
 wéisou	v ei0 z o1 w
 wéitschen	v ei1 t sh ax0 n
 wéitsche	v ei1 t sh ax0
@@ -65148,9 +64903,8 @@ Welt	v ae1 l t
 Welten	v ae1 l t ax0 n
 Weltall	v ae1 l d a0 l
 Weltausstellung	v ae1 l d aeu0 s sh t ae0 l u0 ng
-Weltausstellung	v ae1 l d aeu0 s sh t ae0 l
-Weltausstellunge	v ae1 l d aeu0 s sh t ae0 l ax0
-Weltausstellungen	v ae1 l d aeu0 s sh t ae0 l ax0 n
+Weltausstellunge	v ae1 l d aeu0 s sh t ae0 l u0 ng ax0
+Weltausstellungen	v ae1 l d aeu0 s sh t ae0 l u0 ng ax0 n
 weltbekannt	v ae0 l t b ax0 k a1 n t
 weltbekannter	v ae0 l t b ax0 k a1 n t er0
 weltberüümt	v ae0 l t b ax0 r yy1 m t
@@ -65337,7 +65091,7 @@ wibbel	v i1 b ax0 l
 wibbels	v i1 b ax0 l s
 wibbelt	v i1 b ax0 l t
 Wichs	v i1 k s
-Wichsen	v i1 ch z ax0 n
+Wichsen	v i1 k z ax0 n
 Wichse	v i1 k s ax0
 Wichsbiischt	v i1 k s b ii0 sh t
 Wichsbiischten	v i1 k s b ii0 sh t ax0 n
@@ -65717,8 +65471,8 @@ Witze	v i1 ts ax0
 Witzer	v i1 ts er0
 witzeg	v i1 ts ax0 ch
 Witzfigur	v i1 ts f i0 g uer0
-Witzfiguren	v i1 ts f i0 g uu0 ax0 n
-Witzfigure	v i1 ts f i0 g uu0 ax0
+Witzfiguren	v i1 ts f i0 g uu0 r ax0 n
+Witzfigure	v i1 ts f i0 g uu0 r ax0
 Wo	v oo1
 Woen	v oo1 ax0 n
 Woe	v oo1 ax0
@@ -65782,7 +65536,7 @@ Wonschziedelen	v o1 n sh ts ie0 d ax0 l ax0 n
 Wonschziedele	v o1 n sh ts ie0 d ax0 l ax0
 Wooltz	v oo1 l ts
 Wopen	v oo1 p ax0 n
-Wope	v oo1 p
+Wope	v oo1 p ax0
 Wopendéier	v oo1 p ax0 n d ei0 er0
 Wopendéieren	v oo1 p ax0 n d ei0 ax0 r ax0 n
 Wopendéiere	v oo1 p ax0 n d ei0 ax0 r ax0
@@ -66029,8 +65783,7 @@ Wüüstefallek	v yy1 s t ax0 f a0 l e0 k
 Wüüstefalleken	v yy1 s t ax0 f a0 l e0 k ax0 n
 Wüüstefalleke	v yy1 s t ax0 f a0 l e0 k ax0
 x-belibeg	i0 k s b ax0 l ii1 b ax0 ch
-x-belibeg	i0 k s b ax0 l ii1 b
-x-belibege	i0 k s b i0 l ii1 zz ax0
+x-belibege	i0 k s b ax0 l ii1 b ax0 zz ax0
 Xenon	k s ee1 n o0 n
 xenophob	k s e0 n o0 f oo1 p
 xenophoben	k s e0 n o0 f oo1 b ax0 n
@@ -66053,8 +65806,8 @@ Yogascours	j oo1 g aa0 s k uer0
 Yogascoursen	j oo1 g aa0 s k uer0 ax0 n
 Yogascoursë	j oo1 g aa0 s k uer0 ax1
 Yogi	j oo1 g i0
-Yogien	j oo1 g ie0 n
-Yogie	j oo1 g ie0
+Yogien	j oo1 g i0 ax0 n
+Yogie	j oo1 g i0 ax0
 Youtube	j uu1 t j uu0 p
 Youtube-Channel	j uu1 t j uu0 p t sh ae0 n ax0 l
 Youtubechannel	j uu1 t j uu0 p t sh ae0 n ax0 l
@@ -66200,8 +65953,8 @@ zapp	ts a1 p
 zapps	ts a1 p s
 zappt	ts a1 p t
 Zär	ts aer1
-Zären	ts aer1 ax0 n
-Zäre	ts aer1 ax0
+Zären	ts aer1 r ax0 n
+Zäre	ts aer1 r ax0
 Zar	ts aa1 r
 Zaren	ts aa1 r ax0 n
 Zare	ts aa1 r ax0
@@ -66212,8 +65965,8 @@ Zarin	ts aa1 r i0 n
 Zarinnen	ts aa1 r i0 n ax0 n
 Zarinne	ts aa1 r i0 n ax0
 Zäsur	ts aae0 z uer1
-Zäsuren	ts aae0 z uu1 ax0 n
-Zäsure	ts aae0 z uu1 ax0
+Zäsuren	ts aae0 z uu1 r ax0 n
+Zäsure	ts aae0 z uu1 r ax0
 Zatz	ts a1 ts
 Zatzen	ts a1 ts ax0 n
 Zatze	ts a1 ts ax0
@@ -66250,7 +66003,7 @@ zechen	ts ae1 ch ax0 n
 zeche	ts ae1 ch ax0
 gezecht	g ax0 ts ae1 ch t
 zech	ts ae1 ch
-zechs	ts ae1 k s
+zechs	ts ae1 ch s
 zecht	ts ae1 ch t
 Zeck	ts ae1 k
 Zecke	ts ae1 k ax0
@@ -66434,8 +66187,8 @@ Zëmmerschlëssel	ts ax1 m er0 sh l ax0 s ax0 l
 Zëmmerschlësselen	ts ax1 m er0 sh l ax0 s ax0 l ax0 n
 Zëmmerschlëssele	ts ax1 m er0 sh l ax0 s ax0 l ax0
 Zëmmertemperatur	ts ax1 m er0 t ae0 m p ax0 r a0 t uer0
-Zëmmertemperaturen	ts ax1 m er0 t ae0 m p ax0 r a0 t uer0 ax0 n
-Zëmmertemperature	ts ax1 m er0 t ae0 m p ax0 r a0 t uer0 ax0
+Zëmmertemperaturen	ts ax1 m er0 t ae0 m p ax0 r a0 t uer0 r ax0 n
+Zëmmertemperature	ts ax1 m er0 t ae0 m p ax0 r a0 t uer0 r ax0
 zemol	ts ax0 m oo1 l
 zemools	ts ax0 m oo1 l s
 zemutt	ts ax0 m u1 t
@@ -66625,7 +66378,7 @@ zeréckerwaarde	ts ax0 r e1 k er0 v aa0 r d ax0
 zeréckerwaart	ts ax0 r e1 k er0 v aa0 r t
 zeréckfalen	ts ax0 r e1 k f aa0 l ax0 n
 zeréckfale	ts ax0 r e1 k f aa0 l ax0
-zeréckgefall	ts ax0 r e1 k zz ax0 f a0 l
+zeréckgefall	ts ax0 r e1 k g ax0 f a0 l
 zeréckfannen	ts ax0 r e1 k f a0 n ax0 n
 zeréckfanne	ts ax0 r e1 k f a0 n ax0
 zeréckfonnt	ts ax0 r e1 k f o0 n t
@@ -66637,11 +66390,11 @@ zeréckfroen	ts ax0 r e1 k f r oo0 ax0 n
 zeréckfroe	ts ax0 r e1 k f r oo0 ax0
 zeréckfuerderen	ts ax0 r e1 k f uer0 d ax0 r ax0 n
 zeréckfuerdere	ts ax0 r e1 k f uer0 d ax0 r ax0
-zeréckgefuerdert	ts ax0 r e1 k zz ax0 f uer0 d er0 t
+zeréckgefuerdert	ts ax0 r e1 k g ax0 f uer0 d er0 t
 zeréckzefuerderen	ts ax0 r e1 k ts ax0 f uer0 d ax0 r ax0 n
 zeréckfueren	ts ax0 r e1 k f uer0 r ax0 n
 zeréckfuere	ts ax0 r e1 k f uer0 r ax0
-zeréckgefuer	ts ax0 r e1 k zz ax0 f uer0
+zeréckgefuer	ts ax0 r e1 k g ax0 f uer0
 zeréckgewannen	ts ax0 r e1 k g ax0 v a0 n ax0 n
 zeréckgewanne	ts ax0 r e1 k g ax0 v a0 n ax0
 zeréckgewonn	ts ax0 r e1 k g ax0 v o0 n
@@ -66657,8 +66410,8 @@ zeréckgräifen	ts ax0 r e1 k g r aei0 f ax0 n
 zeréckgräife	ts ax0 r e1 k g r aei0 f ax0
 zeréckhalen	ts ax0 r e1 k h aa0 l ax0 n
 zeréckhale	ts ax0 r e1 k h aa0 l ax0
-zeréckgehal	ts ax0 r e1 k zz ax0 h a0 l
-zeréckgehalen	ts ax0 r e1 k zz ax0 h a0 l ax0 n
+zeréckgehal	ts ax0 r e1 k g ax0 h a0 l
+zeréckgehalen	ts ax0 r e1 k g ax0 h a0 l ax0 n
 zeréckzehalen	ts ax0 r e1 k ts ax0 h a0 l ax0 n
 zeréckhuelen	ts ax0 r e1 k h ue0 l ax0 n
 zeréckhuele	ts ax0 r e1 k h ue0 l ax0
@@ -66675,37 +66428,37 @@ zeréckkréie	ts ax0 r e1 k r ei0 ax0
 zeréckkritt	ts ax0 r e1 k r i0 t
 zeréckkucken	ts ax0 r e1 k u0 k ax0 n
 zeréckkucke	ts ax0 r e1 k u0 k ax0
-zeréckgekuckt	ts ax0 r e1 k ax0 k u0 k t
+zeréckgekuckt	ts ax0 r e1 k g ax0 k u0 k t
 zerécklafen	ts ax0 r e1 k l aa0 f ax0 n
 zerécklafe	ts ax0 r e1 k l aa0 f ax0
-zeréckgelaf	ts ax0 r e1 k zz ax0 l a0 f
+zeréckgelaf	ts ax0 r e1 k g ax0 l a0 f
 zeréckleeën	ts ax0 r e1 k l ee0 ax0 n
 zeréckleeë	ts ax0 r e1 k l ee0 ax0
 zeréckleien	ts ax0 r e1 k l ai0 ax0 n
 zeréckleie	ts ax0 r e1 k l ai0 ax0
 zeréckloossen	ts ax0 r e1 k l oo0 s ax0 n
 zeréckloosse	ts ax0 r e1 k l oo0 s ax0
-zeréckgelooss	ts ax0 r e1 k zz ax0 l oo0 s
+zeréckgelooss	ts ax0 r e1 k g ax0 l oo0 s
 zeréckmailen	ts ax0 r e1 k m ei0 l ax0 n
 zeréckmaile	ts ax0 r e1 k m ei0 l ax0
 zeréckgemailt	ts ax0 r e1 k g ax0 m ei0 l t
 zeréckmaulen	ts ax0 r e1 k m au0 l ax0 n
 zeréckmaule	ts ax0 r e1 k m au0 l ax0
-zeréckgemault	ts ax0 r e1 k zz ax0 m au0 l t
+zeréckgemault	ts ax0 r e1 k g ax0 m au0 l t
 zeréckpäifen	ts ax0 r e1 k p aei0 f ax0 n
 zeréckpäife	ts ax0 r e1 k p aei0 f ax0
 zeréckgepaff	ts ax0 r e1 k zz ax0 p a0 f
 zeréckreechen	ts ax0 r e1 k r ee0 ch ax0 n
 zeréckreeche	ts ax0 r e1 k r ee0 ch ax0
-zeréckgereecht	ts ax0 r e1 k zz ax0 r ee0 ch t
+zeréckgereecht	ts ax0 r e1 k g ax0 r ee0 ch t
 zeréckruffen	ts ax0 r e1 k r u0 f ax0 n
 zeréckruffe	ts ax0 r e1 k r u0 f ax0
-zeréckgeruff	ts ax0 r e1 k zz ax0 r u0 f
+zeréckgeruff	ts ax0 r e1 k g ax0 r u0 f
 zeréckschalten	ts ax0 r e1 k sh a0 l t ax0 n
 zeréckschalte	ts ax0 r e1 k sh a0 l t ax0
 zeréckschécken	ts ax0 r e1 k sh e0 k ax0 n
 zeréckschécke	ts ax0 r e1 k sh e0 k ax0
-zeréckgeschéckt	ts ax0 r e1 k zz ax0 sh e0 k t
+zeréckgeschéckt	ts ax0 r e1 k g ax0 sh e0 k t
 zeréckschéissen	ts ax0 r e1 k sh ei0 s ax0 n
 zeréckschéisse	ts ax0 r e1 k sh ei0 s ax0
 zeréckgeschoss	ts ax0 r e1 k zz ax0 sh o0 s
@@ -66744,7 +66497,7 @@ zeréckgeworf	ts ax0 r e1 k zz ax0 r v o0 r f
 zeréckzéien	ts ax0 r e1 k ts ei0 ax0 n
 zeréckzéie	ts ax0 r e1 k ts ei0 ax0
 Zeremonie	ts ee0 r ee0 m o0 n ii1
-Zeremonien	ts ee0 r ee0 m o0 n ii1 n
+Zeremonien	ts ee0 r ee0 m o0 n ii1 ax0 n
 Zeremonië	ts ee0 r ee0 m o0 n ii1 ax1
 Zeremoniell	ts e0 r e0 m o0 n j ae1 l
 zeremoniell	ts e0 r e0 m o0 n j ae1 l
@@ -66841,7 +66594,7 @@ zerkraz	ts er0 k r aa1 ts
 zerkrichen	ts er0 k r i1 ch ax0 n
 zerkriche	ts er0 k r i1 ch ax0
 zerkrich	ts er0 k r i1 ch
-zerkrichs	ts er0 k r i1 k s
+zerkrichs	ts er0 k r i1 ch s
 zerkricht	ts er0 k r i1 ch t
 zerkrozelen	ts er0 k r oo1 ts ax0 l ax0 n
 zerkrozele	ts er0 k r oo1 ts ax0 l ax0
@@ -66900,7 +66653,7 @@ zerreift	ts er0 r ai1 f t
 zerriwwen	ts er0 r i1 v ax0 n
 zerren	ts ae1 r ax0 n
 zerre	ts ae1 r ax0
-gezerrt	g ax0 ts er1 t
+gezerrt	g ax0 ts ae1 r t
 zerr	ts ae1 r
 zerrs	ts ae1 r s
 zerrt	ts ae1 r t
@@ -67198,7 +66951,7 @@ zesummerechnen	ts ax0 z u1 m ax0 r ae0 ch n ax0 n
 zesummerechne	ts ax0 z u1 m ax0 r ae0 ch n ax0
 zesummeréckelen	ts ax0 z u1 m ax0 r e0 k ax0 l ax0 n
 zesummeréckele	ts ax0 z u1 m ax0 r e0 k ax0 l ax0
-zesummegeréckelt	ts ax0 z u1 m ax0 zz ax0 r e0 k ax0 l t
+zesummegeréckelt	ts ax0 z u1 m ax0 g ax0 r e0 k ax0 l t
 zesummereimen	ts ax0 z u1 m ax0 r ai0 m ax0 n
 zesummereime	ts ax0 z u1 m ax0 r ai0 m ax0
 zesummegereimt	ts ax0 z u1 m ax0 g ax0 r ai0 m t
@@ -67252,8 +67005,8 @@ zesummewuessen	ts ax0 z u1 m ax0 v ue0 s ax0 n
 zesummewuesse	ts ax0 z u1 m ax0 v ue0 s ax0
 zesummegewuess	ts ax0 z u1 m ax0 g ax0 v ue0 s
 Zëttär	ts ax1 t aer0
-Zëttären	ts ax1 t aer0 ax0 n
-Zëttäre	ts ax1 t aer0 ax0
+Zëttären	ts ax1 t aer0 r ax0 n
+Zëttäre	ts ax1 t aer0 r ax0
 Zëtteg	ts ax1 t ax0 ch
 zevirkommen	ts ax0 f ier1 k o0 m ax0 n
 zewee	ts ax0 v ee1
@@ -67426,7 +67179,7 @@ Zirkumfixen	ts i1 r k u0 m f i0 k s ax0 n
 Zirkumfixe	ts i1 r k u0 m f i0 k s ax0
 Zirkus	ts i1 r k u0 s
 Zirkusdirectrice	ts i1 r k u0 s d i0 r ae0 k t r i0 s
-Zirkusdirectricen	ts i1 r k u0 s d i0 r ae0 k t r i0 s n
+Zirkusdirectricen	ts i1 r k u0 s d i0 r ae0 k t r i0 s ax0 n
 Zirkusdirectricë	ts i1 r k u0 s d i0 r ae0 k t r i0 s
 Zirkusdirekter	ts i1 r k u0 s d i0 r ae0 k t er0
 Zirkusdirekteren	ts i1 r k u0 s d i0 r ae0 k t ax0 r ax0 n
@@ -67499,8 +67252,8 @@ Zivilpersoune	ts i0 v i1 l p aae0 r s o0 w n ax0
 Zivilrecht	ts i0 v i1 l r ae0 ch t
 Zivilstand	ts i0 v i1 l sh t a0 n t
 Ziwwi	ts i1 v ii0
-Ziwwien	ts i1 v ie0 n
-Ziwwie	ts i1 v ie0
+Ziwwien	ts i1 v ii0 ax0 n
+Ziwwie	ts i1 v ii0 ax0
 Zoch	ts o1 xh
 Zock	ts o1 k
 Zocker	ts o1 k er0
@@ -67623,7 +67376,7 @@ zoubleiwe	ts o1 w b l ai0 v ax0
 zoubliwwen	ts o1 w b l i0 v ax0 n
 zoudecken	ts o1 w d ae0 k ax0 n
 zoudecke	ts o1 w d ae0 k ax0
-zougedeckt	ts o1 w rh ae0 d ax0 k t
+zougedeckt	ts o1 w g ax0 d ae0 k t
 zoudinn	ts o1 w d i0 n
 zoudi	ts o1 w d i0
 zougedoen	ts o1 w g ax0 d oo0 ax0 n
@@ -67766,7 +67519,7 @@ zouneele	ts o1 w n ee0 l ax0
 zougeneelt	ts o1 w g ax0 n ee0 l t
 zoupechen	ts o1 w p ae0 ch ax0 n
 zoupeche	ts o1 w p ae0 ch ax0
-zougepecht	ts o1 w g ae0 p ax0 ch t
+zougepecht	ts o1 w g ax0 p ae0 ch t
 zouzepechen	ts o1 w ts ae0 p ax0 ch ax0 n
 zoupëtzen	ts o1 w p ax0 ts ax0 n
 zoupëtze	ts o1 w p ax0 ts ax0
@@ -67871,7 +67624,7 @@ zoustrécken	ts o1 w sh t r e0 k ax0 n
 zoustrécke	ts o1 w sh t r e0 k ax0
 zoutässelen	ts o1 w t ae0 s ax0 l ax0 n
 zoutässele	ts o1 w t ae0 s ax0 l ax0
-zougetässelt	ts o1 w g ae0 t ae0 s ax0 l t
+zougetässelt	ts o1 w g ax0 t ae0 s ax0 l t
 zoutippen	ts o1 w t i0 p ax0 n
 zoutippe	ts o1 w t i0 p ax0
 zougetippt	ts o1 w g ax0 t i0 p t
@@ -68178,7 +67931,7 @@ Zwëschelageren	ts w ax1 sh ax0 l aa0 rh ax0 r ax0 n
 Zwëschelagere	ts w ax1 sh ax0 l aa0 rh ax0 r ax0
 zwëschelageren	ts w ax1 sh ax0 l aa0 rh ax0 r ax0 n
 zwëschelagere	ts w ax1 sh ax0 l aa0 rh ax0 r ax0
-zwëschegelagert	ts w ax1 sh ax0 zz ax0 l a0 rh er0 t
+zwëschegelagert	ts w ax1 sh ax0 g ax0 l a0 rh er0 t
 zwëschelager	ts w ax1 sh ax0 l aa0 rh er0
 zwëschelagers	ts w ax1 sh ax0 l aa0 rh er0 s
 zwëschelagert	ts w ax1 sh ax0 l aa0 rh er0 t
@@ -68302,7 +68055,7 @@ beschten	b ae1 sh t ax0 n
 bestanen	b ax0 sh t aa1 n ax0 n
 blesséierte	b l ae0 s ei1 er0 t ax0
 blesséierten	b l ae0 s ei1 er0 t ax0 n
-brillanten	b r i1 l j a0 n t ax0 n
+brillanten	b r i0 l j a1 n t ax0 n
 brooch	b r oo1 xh
 brëscht	b r ax1 sh t
 bueddicher	b ue1 t d i0 ch er0
@@ -68400,7 +68153,7 @@ gestëmmt	g ax0 sh t ax1 m t
 geuecht	g ax0 ue1 ch t
 geuelegt	g ax0 ue1 l ax0 ch t
 geäert	g ax0 aer1 t
-geäussert	g ax0 oi1 s ax0 r t
+geäussert	g ax0 oi1 s er0 t
 gottseidank	g o0 ts ai0 d a1 ng k
 goungen	g o1 w ng ax0 n
 groussgaass	g r o1 w s g aa0 s
@@ -68457,9 +68210,8 @@ poivronen	p w a1 v r on0 ax0 n
 poursuivéiert	p u0 r s jw i0 v ei1 er0 t
 pouvoiren	p u1 v w aa0 r ax0 n
 premièren	p r ax1 m j aae0 r ax0 n
-prouesse	p r o0 ue1 s ax0
+prouesse	p rh u0 aae1 s
 päerdercher	p aer1 d er0 ch er0
-r	aae1 r
 regimmer	r e0 zh i1 m er0
 repertoiren	r ax0 p aae0 r t w aa1 r ax0 n
 responsabelen	r ae0 s p on0 s aa1 b ax0 l ax0 n
@@ -68480,7 +68232,7 @@ technique	t ae1 k n i0 k
 theorien	t e0 o0 r ii0 ax1 n
 toiletten	t w a1 l ae0 t ax0 n
 toilettendieren	t w a1 l ae0 t ax0 n d ier0 r ax0 n
-turbot	t y1 r b oo0
+turbot	t u1 r b oo0
 veilercher	f ai1 l er0 ch er0
 verben	v aae1 r b ax0 n
 verbuede	f er0 b ue1 d ax0
@@ -68521,6 +68273,45 @@ Xray	i0 k s r e1 j
 yankee	j e1 n k i
 zulu	z u1 l u0
 
+# Added 2026-12: words in lex.txt that had no lex.lex entry
+ausgestreckt	aeu1 s g ax0 sh t r ae0 k t
+belibege	b ax0 l ii1 b ax0 zz ax0
+belibegen	b ax0 l ii1 b ax0 zz ax0 n
+chef-d'	sh aae0 d
+coronaapps	k o0 r oo1 n aa0 ae0 p s
+dueller	d u0 ae1 l er0
+geodräieck	zh ee1 o0 d r aei0 ae0 k
+geodräiecke	zh ee1 o0 d r aei0 ae0 k ax0
+geodräiecken	zh ee1 o0 d r aei0 ae0 k ax0 n
+geodräiecker	zh ee1 o0 d r aei0 ae0 k er0
+gesteppt	g ax0 sh t ae1 p t
+individuume	i0 n d i0 v ii1 d u0 u0 m ax0
+individuumen	i0 n d i0 v ii1 d u0 u0 m ax0 n
+jeepe	d zh ii1 p ax0
+jeepen	d zh ii1 p ax0 n
+mosaicker	m o0 z a0 i1 k er0
+motzecker	m o1 d z ae0 k er0
+mëssuecht	m ax1 z ue0 ch t
+mëssuechte	m ax1 z ue0 ch t ax0
+mëssuechten	m ax1 z ue0 ch t ax0 n
+oeuvre	ooe1 v r ax0
+playoffe	p l ei1 o0 f ax0
+ragoûte	r a1 g uu0 ax0
+ragoûten	r a1 g uu0 ax0 n
+shirt	sh ooe1 r t
+shirte	sh ooe1 r t ax0
+shirten	sh ooe1 r t ax0 n
+spellcheckeren	s p ae1 l t sh ae0 k ax0 r ax0 n
+sprayer	s p r ei1 er0
+turbote	t u1 r b oo0 ax0
+turboten	t u1 r b oo0 ax0 n
+urenkel	uer1 ae0 ng k ax0 l
+urenkele	uer1 ae0 ng k ax0 l ax0
+urenkelen	uer1 ae0 ng k ax0 l ax0 n
+urenkelin	uer1 ae0 ng k ax0 l i0 n
+urenkelinne	uer1 ae0 ng k ax0 l i0 n ax0
+urenkelinnen	uer1 ae0 ng k ax0 l i0 n ax0 n
+ënnergegruewen	ax1 n er0 g ax0 g r ue0 v ax0 n
 # German words
 mit	m i0 t
 # French words
@@ -70775,17 +70566,17 @@ accouriez	a0 k u0 rh j e1
 accourions	a0 k u0 rh j on1
 accourir	a0 k u0 rh i1 rh
 accourons	a0 k u0 rh on1
-accourra	a0 k u0 rh ː a1
-accourrai	a0 k u0 rh ː aae1
-accourraient	a0 k u0 rh ː aae1
-accourrais	a0 k u0 rh ː aae1
-accourrait	a0 k u0 rh ː aae1
-accourras	a0 k u0 rh ː a1
-accourrez	a0 k u0 rh ː e1
-accourriez	a0 k u0 rh ː j e1
-accourrions	a0 k u0 rh ː j on1
-accourrons	a0 k u0 rh ː on1
-accourront	a0 k u0 rh ː on1
+accourra	a0 k u0 rh a1
+accourrai	a0 k u0 rh aae1
+accourraient	a0 k u0 rh aae1
+accourrais	a0 k u0 rh aae1
+accourrait	a0 k u0 rh aae1
+accourras	a0 k u0 rh a1
+accourrez	a0 k u0 rh e1
+accourriez	a0 k u0 rh j e1
+accourrions	a0 k u0 rh j on1
+accourrons	a0 k u0 rh on1
+accourront	a0 k u0 rh on1
 accours	a0 k u1 rh
 accourt	a0 k u1 rh
 accouru	a0 k u0 rh y1
@@ -98368,7 +98159,7 @@ broutilles	b rh u0 t i1 j
 broutions	b rh u0 t j on1
 broutons	b rh u0 t on1
 brownie	b rh o0 n i1
-browser	b rh a0 ʊ z ooe1 rh
+browser	b rh au0 z ooe1 rh
 broya	b rh w a0 j a1
 broyai	b rh w a0 j aae1
 broyaient	b rh w a0 j aae1
@@ -115609,17 +115400,17 @@ concouriez	k on0 k u0 rh j e1
 concourions	k on0 k u0 rh j on1
 concourir	k on0 k u0 rh i1 rh
 concourons	k on0 k u0 rh on1
-concourra	k on0 k u0 rh ː a1
-concourrai	k on0 k u0 rh ː aae1
-concourraient	k on0 k u0 rh ː aae1
-concourrais	k on0 k u0 rh ː aae1
-concourrait	k on0 k u0 rh ː aae1
-concourras	k on0 k u0 rh ː a1
-concourrez	k on0 k u0 rh ː e1
-concourriez	k on0 k u0 rh ː j e1
-concourrions	k on0 k u0 rh ː j on1
-concourrons	k on0 k u0 rh ː on1
-concourront	k on0 k u0 rh ː on1
+concourra	k on0 k u0 rh a1
+concourrai	k on0 k u0 rh aae1
+concourraient	k on0 k u0 rh aae1
+concourrais	k on0 k u0 rh aae1
+concourrait	k on0 k u0 rh aae1
+concourras	k on0 k u0 rh a1
+concourrez	k on0 k u0 rh e1
+concourriez	k on0 k u0 rh j e1
+concourrions	k on0 k u0 rh j on1
+concourrons	k on0 k u0 rh on1
+concourront	k on0 k u0 rh on1
 concours	k on0 k u1 rh
 concourt	k on0 k u1 rh
 concouru	k on0 k u0 rh y1
@@ -122114,24 +121905,24 @@ couronniez	k u0 rh o0 n j e1
 couronnions	k u0 rh o0 n j on1
 couronnons	k u0 rh o0 n on1
 courons	k u0 rh on1
-courra	k u0 rh ː a1
-courrai	k u0 rh ː aae1
-courraient	k u0 rh ː aae1
-courrais	k u0 rh ː aae1
-courrait	k u0 rh ː aae1
-courras	k u0 rh ː a1
+courra	k u0 rh a1
+courrai	k u0 rh aae1
+courraient	k u0 rh aae1
+courrais	k u0 rh aae1
+courrait	k u0 rh aae1
+courras	k u0 rh a1
 courre	k u1 rh
-courrez	k u0 rh ː e1
+courrez	k u0 rh e1
 courriel	k u0 rh j aae1 l
 courrier	k u0 rh j e1
 courriériste	k u0 rh j e0 rh i1 s t
 courriers	k u0 rh j e1
-courriez	k u0 rh ː j e1
-courrions	k u0 rh ː j on1
+courriez	k u0 rh j e1
+courrions	k u0 rh j on1
 courroie	k u0 rh w a1
 courroies	k u0 rh w a1
-courrons	k u0 rh ː on1
-courront	k u0 rh ː on1
+courrons	k u0 rh on1
+courront	k u0 rh on1
 courrouça	k u0 rh u0 s a1
 courrouçai	k u0 rh u0 s aae1
 courrouçaient	k u0 rh u0 s aae1
@@ -148975,17 +148766,17 @@ discouriez	d i0 s k u0 rh j e1
 discourions	d i0 s k u0 rh j on1
 discourir	d i0 s k u0 rh i1 rh
 discourons	d i0 s k u0 rh on1
-discourra	d i0 s k u0 rh ː a1
-discourrai	d i0 s k u0 rh ː aae1
-discourraient	d i0 s k u0 rh ː aae1
-discourrais	d i0 s k u0 rh ː aae1
-discourrait	d i0 s k u0 rh ː aae1
-discourras	d i0 s k u0 rh ː a1
-discourrez	d i0 s k u0 rh ː e1
-discourriez	d i0 s k u0 rh ː j e1
-discourrions	d i0 s k u0 rh ː j on1
-discourrons	d i0 s k u0 rh ː on1
-discourront	d i0 s k u0 rh ː on1
+discourra	d i0 s k u0 rh a1
+discourrai	d i0 s k u0 rh aae1
+discourraient	d i0 s k u0 rh aae1
+discourrais	d i0 s k u0 rh aae1
+discourrait	d i0 s k u0 rh aae1
+discourras	d i0 s k u0 rh a1
+discourrez	d i0 s k u0 rh e1
+discourriez	d i0 s k u0 rh j e1
+discourrions	d i0 s k u0 rh j on1
+discourrons	d i0 s k u0 rh on1
+discourront	d i0 s k u0 rh on1
 discours	d i0 s k u1 rh
 discourt	d i0 s k u1 rh
 discourtois	d i0 s k u0 rh t w a1
@@ -162117,17 +161908,17 @@ encouriez	an0 k u0 rh j e1
 encourions	an0 k u0 rh j on1
 encourir	an0 k u0 rh i1 rh
 encourons	an0 k u0 rh on1
-encourra	an0 k u0 rh ː a1
-encourrai	an0 k u0 rh ː aae1
-encourraient	an0 k u0 rh ː aae1
-encourrais	an0 k u0 rh ː aae1
-encourrait	an0 k u0 rh ː aae1
-encourras	an0 k u0 rh ː a1
-encourrez	an0 k u0 rh ː e1
-encourriez	an0 k u0 rh ː j e1
-encourrions	an0 k u0 rh ː j on1
-encourrons	an0 k u0 rh ː on1
-encourront	an0 k u0 rh ː on1
+encourra	an0 k u0 rh a1
+encourrai	an0 k u0 rh aae1
+encourraient	an0 k u0 rh aae1
+encourrais	an0 k u0 rh aae1
+encourrait	an0 k u0 rh aae1
+encourras	an0 k u0 rh a1
+encourrez	an0 k u0 rh e1
+encourriez	an0 k u0 rh j e1
+encourrions	an0 k u0 rh j on1
+encourrons	an0 k u0 rh on1
+encourront	an0 k u0 rh on1
 encours	an0 k u1 rh
 encourt	an0 k u1 rh
 encouru	an0 k u0 rh y1
@@ -224427,17 +224218,17 @@ mouron	m u0 rh on1
 mouronne	m u0 rh o1 n
 mouronnes	m u0 rh o1 n
 mourons	m u0 rh on1
-mourra	m u0 rh ː a1
-mourrai	m u0 rh ː aae1
-mourraient	m u0 rh ː aae1
-mourrais	m u0 rh ː aae1
-mourrait	m u0 rh ː aae1
-mourras	m u0 rh ː a1
-mourrez	m u0 rh ː e1
-mourriez	m u0 rh ː j e1
-mourrions	m u0 rh ː j on1
-mourrons	m u0 rh ː on1
-mourront	m u0 rh ː on1
+mourra	m u0 rh a1
+mourrai	m u0 rh aae1
+mourraient	m u0 rh aae1
+mourrais	m u0 rh aae1
+mourrait	m u0 rh aae1
+mourras	m u0 rh a1
+mourrez	m u0 rh e1
+mourriez	m u0 rh j e1
+mourrions	m u0 rh j on1
+mourrons	m u0 rh on1
+mourront	m u0 rh on1
 mourûmes	m u0 rh y1 m
 moururent	m u0 rh y1 rh
 mourus	m u0 rh y1
@@ -234591,17 +234382,17 @@ parcouriez	p a0 rh k u0 rh j e1
 parcourions	p a0 rh k u0 rh j on1
 parcourir	p a0 rh k u0 rh i1 rh
 parcourons	p a0 rh k u0 rh on1
-parcourra	p a0 rh k u0 rh ː a1
-parcourrai	p a0 rh k u0 rh ː aae1
-parcourraient	p a0 rh k u0 rh ː aae1
-parcourrais	p a0 rh k u0 rh ː aae1
-parcourrait	p a0 rh k u0 rh ː aae1
-parcourras	p a0 rh k u0 rh ː a1
-parcourrez	p a0 rh k u0 rh ː e1
-parcourriez	p a0 rh k u0 rh ː j e1
-parcourrions	p a0 rh k u0 rh ː j on1
-parcourrons	p a0 rh k u0 rh ː on1
-parcourront	p a0 rh k u0 rh ː on1
+parcourra	p a0 rh k u0 rh a1
+parcourrai	p a0 rh k u0 rh aae1
+parcourraient	p a0 rh k u0 rh aae1
+parcourrais	p a0 rh k u0 rh aae1
+parcourrait	p a0 rh k u0 rh aae1
+parcourras	p a0 rh k u0 rh a1
+parcourrez	p a0 rh k u0 rh e1
+parcourriez	p a0 rh k u0 rh j e1
+parcourrions	p a0 rh k u0 rh j on1
+parcourrons	p a0 rh k u0 rh on1
+parcourront	p a0 rh k u0 rh on1
 parcours	p a0 rh k u1 rh
 parcourt	p a0 rh k u1 rh
 parcouru	p a0 rh k u0 rh y1
@@ -261131,17 +260922,17 @@ recouriez	rh ax0 k u0 rh j e1
 recourions	rh ax0 k u0 rh j on1
 recourir	rh ax0 k u0 rh i1 rh
 recourons	rh ax0 k u0 rh on1
-recourra	rh ax0 k u0 rh ː a1
-recourrai	rh ax0 k u0 rh ː aae1
-recourraient	rh ax0 k u0 rh ː aae1
-recourrais	rh ax0 k u0 rh ː aae1
-recourrait	rh ax0 k u0 rh ː aae1
-recourras	rh ax0 k u0 rh ː a1
-recourrez	rh ax0 k u0 rh ː e1
-recourriez	rh ax0 k u0 rh ː j e1
-recourrions	rh ax0 k u0 rh ː j on1
-recourrons	rh ax0 k u0 rh ː on1
-recourront	rh ax0 k u0 rh ː on1
+recourra	rh ax0 k u0 rh a1
+recourrai	rh ax0 k u0 rh aae1
+recourraient	rh ax0 k u0 rh aae1
+recourrais	rh ax0 k u0 rh aae1
+recourrait	rh ax0 k u0 rh aae1
+recourras	rh ax0 k u0 rh a1
+recourrez	rh ax0 k u0 rh e1
+recourriez	rh ax0 k u0 rh j e1
+recourrions	rh ax0 k u0 rh j on1
+recourrons	rh ax0 k u0 rh on1
+recourront	rh ax0 k u0 rh on1
 recours	rh ax0 k u1 rh
 recourt	rh ax0 k u1 rh
 recouru	rh ax0 k u0 rh y1
@@ -281925,17 +281716,17 @@ secourismes	s ax0 k u0 rh i1 s m
 secouriste	s ax0 k u0 rh i1 s t
 secouristes	s ax0 k u0 rh i1 s t
 secourons	s ax0 k u0 rh on1
-secourra	s ax0 k u0 rh ː a1
-secourrai	s ax0 k u0 rh ː aae1
-secourraient	s ax0 k u0 rh ː aae1
-secourrais	s ax0 k u0 rh ː aae1
-secourrait	s ax0 k u0 rh ː aae1
-secourras	s ax0 k u0 rh ː a1
-secourrez	s ax0 k u0 rh ː e1
-secourriez	s ax0 k u0 rh ː j e1
-secourrions	s ax0 k u0 rh ː j on1
-secourrons	s ax0 k u0 rh ː on1
-secourront	s ax0 k u0 rh ː on1
+secourra	s ax0 k u0 rh a1
+secourrai	s ax0 k u0 rh aae1
+secourraient	s ax0 k u0 rh aae1
+secourrais	s ax0 k u0 rh aae1
+secourrait	s ax0 k u0 rh aae1
+secourras	s ax0 k u0 rh a1
+secourrez	s ax0 k u0 rh e1
+secourriez	s ax0 k u0 rh j e1
+secourrions	s ax0 k u0 rh j on1
+secourrons	s ax0 k u0 rh on1
+secourront	s ax0 k u0 rh on1
 secours	s ax0 k u1 rh
 secourt	s ax0 k u1 rh
 secouru	s ax0 k u0 rh y1

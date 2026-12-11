@@ -1,0 +1,29 @@
+; User dictionary entries for the Luxembourgish voices (same format as userdict/src/dict.txt of the language pack).
+; 2026-12-09: abbreviations from LOD that have no lexicon entry. A lex.txt key cannot handle them: in running text the
+; tokenizer spells them, and an all-caps key makes the voice fail. Source: LOD IPA (tools/reports/abbreviations_for_dict.tsv).
+; word/i = initialism, said with the voice's own letter names (lseq.foma).
+; word:[X-SAMPA] = explicit pronunciation, used when LOD gives other letter names (French V [ve:], C [se:])
+; and for the plural forms (an initialism would also spell the ending -en).
+
+; INITIALISMS
+ads/i
+asbl/i
+ba/i
+ekg/i
+orl/i
+who/i
+
+; LETTER NAMES DIFFERENT FROM THE VOICE (French V and C; H as in LOD [hAZ])
+adhs:[a:de:hAZ"{s]
+avc:[a:ve:s"e:]
+csa:[se:{z"a:]
+tva:[te:ve:"a:]
+
+; PLURALS (LOD)
+asblen:[a:Esbe:"El@n]
+avcen:[a:ve:s"e:@n]
+baen:[be:"a:@n]
+csaen:[se:{z"a:@n]
+ekgen:[e:ka:g"e:@n]
+orlen:[o:E:R\"{l@n]
+tvaen:[te:ve:"a:@n]
