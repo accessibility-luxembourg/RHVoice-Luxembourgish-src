@@ -47,26 +47,56 @@ g2pSingleVowel -> || _ consonantLetter* .#. ;
 define g2pPenultimateVowel 
 g2pLongVowelGroup1 -> || .#. [\stressMark]* _ consonantLetter pVowel consonantLetter* .#. ; 
 
+# Stress patterns learned from LOD (validated on held-out words, see tools/stress_mine.py).
+# They use their own mark, learnedMark, and take precedence: the default stress guesses below skip words that carry it.
+define learnedMark "<S>" ;
+
+# Suffixes that carry the stress themselves. Letter level: the vowel is emitted directly with a stress mark.
+define FinalStressSuffix 
+[i -> ["/ii0" learnedMark] || _ v .#. ] 
+.o. [e -> ["/aae0" learnedMark] || lcVowelLetter lcConsonantLetter* _ {ll} .#. ] 
+.o. [a -> ["/a0" learnedMark] || lcVowelLetter lcConsonantLetter* _ {nt} .#. ] 
+.o. [ä -> ["/ae0" learnedMark] || lcVowelLetter lcConsonantLetter* _ r .#. ] 
+ ; 
+
+define NoMarkAfter [? - stressMark - learnedMark]* .#. ; 
+
+# Native unstressed prefixes ver-, er-, be-, ze-, ge-: the stress falls on the first vowel after the prefix.
+define UnstressedPrefix 
+["/v" "/ax0" "/r"] | ["/ax0" "/r"] | ["/b" "/ax0"] | ["/ts" "/ax0"] | ["/g?" "/ax0"] ; 
+
+define PrefixStressAfter 
+[..] -> learnedMark || .#. UnstressedPrefix pConsonant* pVowel _ NoMarkAfter ; 
+
+# Separable particles (of-, op-, ub-, uf-, uk-, ug-, aus-, zou-) are stressed.
+define ParticleStress 
+[..] -> learnedMark || 
+.#. "/au0" _ "/s" NoMarkAfter ,, 
+.#. "/o0" _ ["/f" | "/p"] NoMarkAfter ,, 
+.#. "/u0" _ ["/b" | "/f" | "/k" | "/g?"] NoMarkAfter ,, 
+.#. "/ts" "/o0" _ "/w" NoMarkAfter ; 
+
 # This is a guess: move the stress to the left from the penultimate schwa.
 define AvoidSchwaStress 
 [..] -> stressMark || 
-[pVowel - schwa] _ pConsonant* schwa pConsonant* pVowel pConsonant* .#. ; 
+.#. [? - learnedMark]* [pVowel - schwa] _ pConsonant* schwa pConsonant* pVowel pConsonant* .#. ; 
 
 define StressPenultimateSyllable 
 [..] -> stressMark || 
-.#. [\stressMark]* pVowel _ pConsonant* pVowel pConsonant* .#. ; 
+.#. [? - stressMark - learnedMark]* pVowel _ pConsonant* pVowel pConsonant* .#. ; 
 
 define StressOnlySyllable 
 [..] -> stressMark || 
 .#. pConsonant* pVowel _ pConsonant* .#. ; 
 
 define ApplyStressMark 
-stressVowelMap -> || _ stressMark ; 
+stressVowelMap -> || _ [stressMark | learnedMark] ; 
 
 define GRule 
 # Initial or before a stressed vowel, according to https://luxembourgishwithanne.lu/2018/09/09/5-pronunciation-mistakes-of-the-luxembourgish-letter-g/
-["/g?" -> "/g" || .#. _ , _ stressVowelMap.l] 
-.o. ["/g?" -> "/g" || _ "/ax0"]  
+# gr- and gl- are onset clusters, so g is a plosive there (immigrant, Grupp). The old rule "g before schwa is [g]" was
+# wrong after front vowels (Wegen) and was dropped: it caused many mistakes against LOD.
+["/g?" -> "/g" || .#. _ , _ stressVowelMap.l , _ ["/r" | "/l"] pVowel] 
 # G-rules on the internet are very confusing. For unstressed vowels just going on this bit from the 2023 paper: The voiced plosive [g] is restricted to occur only in syllable onsets, whereas in medial and final positions, it has been spirantized, ... into the four fricatives ... the velar fricatives only occur after back vowels and the alveolo-palatals only after front vowels and consonants.
 .o. ["/g?" -> "/rh" || backVowel _ ] 
 .o. ["/g?" -> "/zz"] ; 
@@ -85,18 +115,32 @@ _ .#. | pConsonant ,,
 "/aa0" | "/aa1" _ pConsonant 
  ; 
 
+# s before t or p is [sh] at the start of a morpheme (stellen, sprangen) and [s] elsewhere (ist, Kaste, exhaustiv).
+# These contexts were checked against the LOD pronunciations (see tools/cons_mine.py and tools/variants.py).
 define SRule 
 [{ss} -> "/s"] 
+# after r or f: zerstoussen, ofspullen, Wuerscht
+.o. [s -> "/sh" || [r | f] _ [t | p] ] 
+# after a prefix or particle: bestellen, gestalt-, ze-, anstellen, abstoen, opsprangen, ustëmmen, astiechen
+.o. [s -> "/sh" || .#. [ b "/ax0" | g "/ax0" | z "/ax0" | "/a0" n | "/a0" b | "/o0" p | "/u0" | "/a0" ] _ [t | p] ] 
+# between p/k and a vowel s is not voiced: Kapsel, Gips-
+.o. [s -> "/s" || [p | k] _ pVowel] 
 .o. [s -> "/z" ||  _ pVowel] 
-.o. [s -> "/sh" || [.#. | pVowel]  _ [t | p] [r | pVowel]] 
 .o. [s -> "/sh" || .#.  _ [t | p] ] 
  ; 
 
 # catch prefixed verbs with -ge-
 define prefixGe 
-  g -> "/g" || .#. [ [u] | [o n] | [a u s]]  _   ,,
+  g -> "/g" || .#. [ [u] | [o n] | [a u s] | [z o u] | [o f] | [o p] | [e r a u s]]  _   ,,
   [v i r g] -> ["/f" "/ier1" "/g"] || .#.  _  
 	;
+
+# Some loanword spellings with [zh] (checked against LOD, small but clean families).
+define frenchZh 
+  [g -> "/zh" || _ i e (n) .#. ] 
+.o. [g -> "/zh" || d _ e ] 
+.o. [j -> "/zh" || d _ ] 
+.o. [j -> "/zh" || a _ o r ] ; 
 
 define misc1 
   [c h a n c]:["/sh" "/an0" "/s"] [e:0|ë] -> || _ ,,
@@ -113,8 +157,10 @@ define G2pRules
  .o. [hyphen|apos]:0 -> || _ 
 .o. prefixGe 
 .o. misc1 
+.o. frenchZh 
 .o. quRule 
-.o. [shortShortExceptionWord -> || .#. _ .#. ] 
+.o. [shortShortExceptionWord -> || .#. _ .#. ]
+.o. FinalStressSuffix
 # Consume unambiguous vowels and diphthongs first, so later rules can work with the last two syllables.
 .o. G2pUnambigVowels 
 .o. g2pOnlyVowel 
@@ -124,11 +170,13 @@ define G2pRules
 .o. ChRule 
 .o. SRule 
 .o. [g2pConsonant @->] 
+.o. PrefixStressAfter 
+.o. ParticleStress 
 .o. AvoidSchwaStress 
 .o. StressPenultimateSyllable 
 .o. StressOnlySyllable 
 .o. ApplyStressMark 
-.o. [stressMark -> 0] 
+.o. [[stressMark | learnedMark] -> 0] 
 # As this rule refers to stress, apply it this late.
 .o. GRule 
 .o. FinalDevoicing 
